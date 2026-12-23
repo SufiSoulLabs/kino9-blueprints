@@ -1,0 +1,41 @@
+{
+  "id": "007",
+  "slug": "submerged-caustics",
+  "name": "Submerged Caustics",
+  "family": "water-caustics-stone",
+  "typography": "T5",
+  "anchorImage": "007-submerged-caustics.jpg",
+  "medium": "Crystal-clear shallow Mediterranean turquoise pool water over pale limestone steps with three floating ruby petals",
+  "lighting": "Brilliant overhead midday sunlight refracting into shimmering golden-white caustic webs and crisp double petal shadows",
+  "framing": "Angled downward aquatic geometry across submerged stone steps with rhythmic water surface movement",
+  "transition": "Gentle surface water ripple surge carrying the frame cleanly into an underwater Act 2 angle",
+  "pacingFocus": "Continuous dancing sunlit caustic webs, slow floating petal drift, concentric ripple pulses every 3s",
+  "worldSummary": "Luminous crystal-clear water over pale stone steps alive with sunlit golden caustic webs and floating crimson petals.",
+  "palette": {
+    "shadow": "#2D4850",
+    "base": "#B9C5BE",
+    "highlight": "#EAF0E8",
+    "accent1": "#1E7A8C",
+    "accent2": "#B81D34"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crystal-clear shallow Mediterranean turquoise pool water over pale limestone steps with three floating ruby petals. Brilliant overhead midday sunlight refracting into shimmering golden-white caustic webs and crisp double petal shadows. Angled downward aquatic geometry across submerged stone steps with rhythmic water surface movement. Rich non-monotone 60/30/10 palette anchored in #B9C5BE and #EAF0E8 with colored shadows #2D4850 and jewel accents #1E7A8C and #B81D34. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep water crystal-transparent so submerged stone texture and double shadows read sharply",
+    "Use ruby petals sparingly (2–3 max) so they act as jewel anchors"
+  ],
+  "neverRules": [
+    "Never muddy the water into murky green pond gloom"
+  ],
+  "oklabHueSpreadDeg": 166.21,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

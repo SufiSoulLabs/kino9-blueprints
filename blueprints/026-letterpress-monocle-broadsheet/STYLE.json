@@ -1,0 +1,41 @@
+{
+  "id": "026",
+  "slug": "letterpress-monocle-broadsheet",
+  "name": "Press Table Broadsheet",
+  "family": "sunprint-riso-collage",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Sunlit cream newsprint-cotton broadsheet layered with a crisp cobalt halftone engraving cutout, thin vermilion registration rule, and subtle brass paper weight edge",
+  "lighting": "Warm morning sunlight sliding obliquely across crisp folded paper creases and sharp 2mm cutout shadows",
+  "framing": "Editorial overhead broadsheet spread with generous top headline zone and clean single-hero lower cutout",
+  "transition": "Clean ember-edge burn or crisp broadsheet fold-over revealing a cobalt-and-ochre Act 2 sheet",
+  "pacingFocus": "Paper-fold shadow glide, cobalt halftone split, clean 3-second editorial visual beats",
+  "worldSummary": "Signature sunlit Press Table editorial collage pairing crisp cream rag stock, cobalt halftone engraving, and razor-thin vermilion rules.",
+  "palette": {
+    "shadow": "#1A2842",
+    "base": "#E3DBCC",
+    "highlight": "#F6F0E4",
+    "accent1": "#1D4E9E",
+    "accent2": "#D14632"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Sunlit cream newsprint-cotton broadsheet layered with a crisp cobalt halftone engraving cutout, thin vermilion registration rule, and subtle brass paper weight edge. Warm morning sunlight sliding obliquely across crisp folded paper creases and sharp 2mm cutout shadows. Editorial overhead broadsheet spread with generous top headline zone and clean single-hero lower cutout. Rich non-monotone 60/30/10 palette anchored in #E3DBCC and #F6F0E4 with colored shadows #1A2842 and jewel accents #1D4E9E and #D14632. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep Scene 1 strictly single-hero and uncluttered with crisp 2mm paper drop shadows",
+    "Honor exact Press Table craft: sunlit rag stock, rotated halftones, zero fake HUD labels"
+  ],
+  "neverRules": [
+    "Never add extra competing props into the opening frame"
+  ],
+  "oklabHueSpreadDeg": 131.18,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

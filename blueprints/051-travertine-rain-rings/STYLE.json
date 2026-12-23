@@ -1,0 +1,41 @@
+{
+  "id": "051",
+  "slug": "travertine-rain-rings",
+  "name": "Sunshower Rings on Pale Stone",
+  "family": "water-caustics-stone",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Sunlit pale warm-cream travertine courtyard pavers covered in a thin glistening sheen of sunshower water with crisp expanding concentric rings reflecting bright blue sky",
+  "lighting": "Sudden golden sunbreak lighting glistening water rings with warm amber edges and vivid sky-blue reflections",
+  "framing": "Clean overhead architectural stone grid broken by poetic geometric water ripples",
+  "transition": "Expanding luminous sunshower ring wiping smoothly into a sunlit Act 2 stone detail",
+  "pacingFocus": "Crisp concentric raindrop rings every 3s, warm amber-vs-sky-blue reflection glint, editorial serif overlay",
+  "worldSummary": "Poetic sunshower study where golden sunbreaks illuminate concentric water rings and sky-blue reflections on pale travertine.",
+  "palette": {
+    "shadow": "#2E3B4A",
+    "base": "#D8D1C4",
+    "highlight": "#F4EFE6",
+    "accent1": "#3E7EB0",
+    "accent2": "#D9963A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Sunlit pale warm-cream travertine courtyard pavers covered in a thin glistening sheen of sunshower water with crisp expanding concentric rings reflecting bright blue sky. Sudden golden sunbreak lighting glistening water rings with warm amber edges and vivid sky-blue reflections. Clean overhead architectural stone grid broken by poetic geometric water ripples. Rich non-monotone 60/30/10 palette anchored in #D8D1C4 and #F4EFE6 with colored shadows #2E3B4A and jewel accents #3E7EB0 and #D9963A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the stone bright, sunlit, and glistening — never gray stormy asphalt",
+    "Let crisp concentric rings carry rhythmic visual motion every 3 seconds"
+  ],
+  "neverRules": [
+    "Never drift into dark wet city street grime"
+  ],
+  "oklabHueSpreadDeg": 173.48,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

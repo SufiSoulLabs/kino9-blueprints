@@ -1,0 +1,41 @@
+{
+  "id": "030",
+  "slug": "sicilian-majolica-citrus",
+  "name": "Sicilian Majolica Band",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Sunlit Sicilian hand-painted majolica ceramic tiles in crisp Mediterranean lemon-saffron, cobalt blue, and emerald leaf bands over clean ivory glaze",
+  "lighting": "Bright coastal morning sunlight casting delicate olive-branch shadow silhouettes diagonally over the glossy tiles",
+  "framing": "Structured horizontal ceramic frieze with clean sunlit plaster upper band for bold poster typography",
+  "transition": "Smooth vertical camera tilt gliding down from sunlit ivory plaster into vibrant majolica tile bands",
+  "pacingFocus": "Olive-shadow sway every 3s, bright lemon-and-cobalt glaze sparkle, bold display headlines above",
+  "worldSummary": "Joyful sunlit Sicilian majolica tilework pairing lemon-saffron, cobalt, and emerald ceramic bands beneath a clean sunlit plaster header.",
+  "palette": {
+    "shadow": "#183566",
+    "base": "#E7E1D3",
+    "highlight": "#F8F4EA",
+    "accent1": "#DFAC22",
+    "accent2": "#2C7348"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Sunlit Sicilian hand-painted majolica ceramic tiles in crisp Mediterranean lemon-saffron, cobalt blue, and emerald leaf bands over clean ivory glaze. Bright coastal morning sunlight casting delicate olive-branch shadow silhouettes diagonally over the glossy tiles. Structured horizontal ceramic frieze with clean sunlit plaster upper band for bold poster typography. Rich non-monotone 60/30/10 palette anchored in #E7E1D3 and #F8F4EA with colored shadows #183566 and jewel accents #DFAC22 and #2C7348. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Balance lively lemon-and-cobalt majolica detail with a calm sunlit ivory plaster breathing zone",
+    "Keep sunlight crisp and coastal rather than flat overcast"
+  ],
+  "neverRules": [
+    "Never oversaturate into garish cartoon yellow"
+  ],
+  "oklabHueSpreadDeg": 174.44,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

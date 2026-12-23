@@ -1,0 +1,41 @@
+{
+  "id": "033",
+  "slug": "andalusian-ochre-plaster-tile",
+  "name": "Andalusian Courtyard Dado",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Clean warm cream limewashed courtyard wall meeting a waist-high geometric dado of emerald, saffron, and cobalt hand-cut zellige tiles",
+  "lighting": "Crisp angled courtyard sunlight slicing diagonally across the smooth upper wall and glittering on the lower glaze",
+  "framing": "Classic editorial 60/40 horizontal split: serene sunlit plaster upper canvas above rich jewel tile base",
+  "transition": "Diagonal sunlight shaft widening downward to reveal full zellige geometric courtyard pattern",
+  "pacingFocus": "Slow diagonal sun-line crawl every 3s, lower glaze shimmer, airy editorial serif in upper plaster",
+  "worldSummary": "Balanced Andalusian architectural split pairing serene sunlit cream wall space above a vibrant emerald-saffron-cobalt zellige dado.",
+  "palette": {
+    "shadow": "#1B3740",
+    "base": "#E4DBCA",
+    "highlight": "#F6F0E4",
+    "accent1": "#1F785A",
+    "accent2": "#D4982A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean warm cream limewashed courtyard wall meeting a waist-high geometric dado of emerald, saffron, and cobalt hand-cut zellige tiles. Crisp angled courtyard sunlight slicing diagonally across the smooth upper wall and glittering on the lower glaze. Classic editorial 60/40 horizontal split: serene sunlit plaster upper canvas above rich jewel tile base. Rich non-monotone 60/30/10 palette anchored in #E4DBCA and #F6F0E4 with colored shadows #1B3740 and jewel accents #1F785A and #D4982A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Use the generous sunlit upper wall cleanly for T1 magazine serif typography",
+    "Keep the transition line between smooth plaster and glossy tile razor-clean"
+  ],
+  "neverRules": [
+    "Never age the plaster into dirty peeling stucco"
+  ],
+  "oklabHueSpreadDeg": 143.55,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

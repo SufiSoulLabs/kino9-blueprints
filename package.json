@@ -1,0 +1,16 @@
+{
+  "name": "kino9-blueprints",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "100 taste-calibrated 9:16 faceless reel Style Blueprints (STYLE.md, STYLE.json, 33^3 .cube LUTs, and 13 pinned anchors) for Claude and Antigravity.",
+  "scripts": {
+    "test": "node --test tests/verify.test.mjs",
+    "build": "node src/cli.mjs build",
+    "validate": "node src/cli.mjs validate",
+    "list": "node src/cli.mjs list"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

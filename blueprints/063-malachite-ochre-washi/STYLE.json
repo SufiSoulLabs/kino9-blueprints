@@ -1,0 +1,41 @@
+{
+  "id": "063",
+  "slug": "malachite-ochre-washi",
+  "name": "Malachite & Ochre Stone Wash",
+  "family": "ink-wash-gold-washi",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Handmade warm cream kozo washi paper carrying a disciplined lower diagonal wash of mineral malachite green, deep indigo, and luminous yellow-ochre stone pigment with crisp gold flecks",
+  "lighting": "Soft studio daylight illuminating mineral pigment granulation and delicate metallic gold glints",
+  "framing": "Minimalist editorial fine-art sheet with 45% calm untouched cream washi at top for poised serif headlines",
+  "transition": "Fresh mineral pigment bloom gently expanding along a wet horizon edge into Act 2 palette",
+  "pacingFocus": "Slow capillary pigment bleed every 3s, mineral sparkle shift, crisp editorial serif cadence",
+  "worldSummary": "Refined Japanese mineral-pigment wash uniting velvety malachite green, ochre, and gold flecks beneath serene untouched cream washi.",
+  "palette": {
+    "shadow": "#163834",
+    "base": "#E4DDD0",
+    "highlight": "#F6F1E6",
+    "accent1": "#238068",
+    "accent2": "#CE9532"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Handmade warm cream kozo washi paper carrying a disciplined lower diagonal wash of mineral malachite green, deep indigo, and luminous yellow-ochre stone pigment with crisp gold flecks. Soft studio daylight illuminating mineral pigment granulation and delicate metallic gold glints. Minimalist editorial fine-art sheet with 45% calm untouched cream washi at top for poised serif headlines. Rich non-monotone 60/30/10 palette anchored in #E4DDD0 and #F6F1E6 with colored shadows #163834 and jewel accents #238068 and #CE9532. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Preserve at least 40% spotless open cream washi paper above the organic wash",
+    "Show real granulated mineral pigment texture with clean wet-edge boundaries"
+  ],
+  "neverRules": [
+    "Never let pigment cover the whole sheet in chaotic swirls"
+  ],
+  "oklabHueSpreadDeg": 108.18,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "005",
+  "slug": "airy-twilight-lantern",
+  "name": "Airy Twilight Lantern",
+  "family": "airy-twilight-lantern",
+  "typography": "T2",
+  "anchorImage": "005-airy-twilight-lantern.jpg",
+  "medium": "Smooth pale periwinkle-cream arched plaster window framing a warm saffron washi paper lantern and single emerald bud vase",
+  "lighting": "Luminous cobalt-to-apricot blue-hour twilight sky balanced by gentle warm saffron internal lantern glow",
+  "framing": "Centered architectural window arch framing pastel twilight horizon and calm sill breathing space",
+  "transition": "Lantern glow swell warming the plaster arch into a deeper twilight Act 2 frame",
+  "pacingFocus": "Subtle twilight sky shift every 3s, warm lantern breath pulse, gentle botanical stem sway",
+  "worldSummary": "Quiet pastel dusk threshold pairing periwinkle-apricot sky light with a single warm glowing saffron paper lantern.",
+  "palette": {
+    "shadow": "#2D3242",
+    "base": "#B7A6A4",
+    "highlight": "#F2DEC8",
+    "accent1": "#E6A84C",
+    "accent2": "#2C6A58"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Smooth pale periwinkle-cream arched plaster window framing a warm saffron washi paper lantern and single emerald bud vase. Luminous cobalt-to-apricot blue-hour twilight sky balanced by gentle warm saffron internal lantern glow. Centered architectural window arch framing pastel twilight horizon and calm sill breathing space. Rich non-monotone 60/30/10 palette anchored in #B7A6A4 and #F2DEC8 with colored shadows #2D3242 and jewel accents #E6A84C and #2C6A58. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep plaster shadows airy violet-slate rather than heavy dark brown",
+    "Use whispered wide-tracked cinema subtitles in calm negative space so the arch breathes"
+  ],
+  "neverRules": [
+    "Never crush twilight walls into murky dark-brown pub gloom"
+  ],
+  "oklabHueSpreadDeg": 101.45,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

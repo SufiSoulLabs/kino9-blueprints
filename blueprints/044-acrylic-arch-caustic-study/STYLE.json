@@ -1,0 +1,41 @@
+{
+  "id": "044",
+  "slug": "acrylic-arch-caustic-study",
+  "name": "Sunlit Crystal Arch Caustics",
+  "family": "optical-fluted-glass",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Clean architectural clear-and-cobalt sculpted optical glass block standing on sunlit ivory stone projecting sweeping fan-shaped caustic rainbows across the wall behind",
+  "lighting": "Razor-crisp midday sunlight creating intricate bright white-and-sapphire caustic fans and crisp geometric shadows",
+  "framing": "Clean architectural gallery framing with expansive sunlit cream wall space above the optical light fan",
+  "transition": "Caustic fan sweep rotating across the stone wall to illuminate a crisp Act 2 geometric angle",
+  "pacingFocus": "Slow sun-angle shift fanning caustics every 3s, sapphire refraction shimmer, bold upper display type",
+  "worldSummary": "Crisp sculptural optical study where sunlit cobalt-and-clear glass projects intricate caustic light fans across ivory stone.",
+  "palette": {
+    "shadow": "#1B2E4A",
+    "base": "#E3DDD2",
+    "highlight": "#F7F3EA",
+    "accent1": "#1F62B5",
+    "accent2": "#D69438"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean architectural clear-and-cobalt sculpted optical glass block standing on sunlit ivory stone projecting sweeping fan-shaped caustic rainbows across the wall behind. Razor-crisp midday sunlight creating intricate bright white-and-sapphire caustic fans and crisp geometric shadows. Clean architectural gallery framing with expansive sunlit cream wall space above the optical light fan. Rich non-monotone 60/30/10 palette anchored in #E3DDD2 and #F7F3EA with colored shadows #1B2E4A and jewel accents #1F62B5 and #D69438. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the projected caustic light fan crisp and luminous across the clean stone canvas",
+    "Treat as sleek gallery graphic geometry, never a cluttered trinket shelf"
+  ],
+  "neverRules": [
+    "Never add extra decor props around the glass arch"
+  ],
+  "oklabHueSpreadDeg": 175.22,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

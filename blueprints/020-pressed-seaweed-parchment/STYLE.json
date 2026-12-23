@@ -1,0 +1,41 @@
+{
+  "id": "020",
+  "slug": "pressed-seaweed-parchment",
+  "name": "Coastal Herbarium Parchment",
+  "family": "paper-vellum-flatlay",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Delicate Victorian-modern pressed ruby-red and emerald marine algae specimen mounted cleanly on luminous warm cream watercolor paper",
+  "lighting": "Soft coastal morning sunlight with gentle sea-breeze shadow movement across heavy cold-press paper grain",
+  "framing": "Centered lower-two-thirds organic botanical silhouette surrounded by expansive sunlit paper margins",
+  "transition": "Soft sunlit water-reflection shimmer sweeping across the paper to unveil a fresh marine specimen",
+  "pacingFocus": "Subtle cold-press paper light sweep, macro detail push into delicate crimson fronds every 3s",
+  "worldSummary": "Luminous coastal herbarium plate showcasing delicate crimson-and-emerald sea fronds on sunlit cold-press cotton paper.",
+  "palette": {
+    "shadow": "#282D32",
+    "base": "#E3DDD0",
+    "highlight": "#F6F2E9",
+    "accent1": "#B82E42",
+    "accent2": "#2B746B"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Delicate Victorian-modern pressed ruby-red and emerald marine algae specimen mounted cleanly on luminous warm cream watercolor paper. Soft coastal morning sunlight with gentle sea-breeze shadow movement across heavy cold-press paper grain. Centered lower-two-thirds organic botanical silhouette surrounded by expansive sunlit paper margins. Rich non-monotone 60/30/10 palette anchored in #E3DDD0 and #F6F2E9 with colored shadows #282D32 and jewel accents #B82E42 and #2B746B. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Preserve razor-delicate organic branching fronds against calm luminous cream paper",
+    "Keep watercolor paper grain crisp and clean without yellow age stains"
+  ],
+  "neverRules": [
+    "Never age or stain the paper into muddy sepia"
+  ],
+  "oklabHueSpreadDeg": 166.1,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

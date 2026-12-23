@@ -1,0 +1,41 @@
+{
+  "id": "011",
+  "slug": "moroccan-geometric-mosaic",
+  "name": "Moroccan Geometric Mosaic",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T5",
+  "anchorImage": "011-moroccan-geometric-mosaic.jpg",
+  "medium": "Authentic hand-cut Moroccan star-and-polygon glazed ceramic tile mosaic in warm ivory, terracotta, teal, ochre, and cobalt",
+  "lighting": "Balanced luminous gallery daylight with gentle micro-glaze highlights across hand-chiseled ceramic facets",
+  "framing": "Full-frame symmetrical geometric mosaic surface providing rich rhythmic craft backdrop for crisp paper-strip typography",
+  "transition": "Geometric tile ripple shift gliding cleanly across a complementary sunlit tile band",
+  "pacingFocus": "Slow architectural vertical glide across geometric symmetry with soft traveling light sheen every 3s",
+  "worldSummary": "Timeless full-frame Moroccan hand-cut geometric mosaic balancing warm ivory, cobalt, teal, saffron, and terracotta in calm editorial symmetry.",
+  "palette": {
+    "shadow": "#1F3558",
+    "base": "#D6CEBE",
+    "highlight": "#F2ECE0",
+    "accent1": "#1E7874",
+    "accent2": "#C88A24"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Authentic hand-cut Moroccan star-and-polygon glazed ceramic tile mosaic in warm ivory, terracotta, teal, ochre, and cobalt. Balanced luminous gallery daylight with gentle micro-glaze highlights across hand-chiseled ceramic facets. Full-frame symmetrical geometric mosaic surface providing rich rhythmic craft backdrop for crisp paper-strip typography. Rich non-monotone 60/30/10 palette anchored in #D6CEBE and #F2ECE0 with colored shadows #1F3558 and jewel accents #1E7874 and #C88A24. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Pair full-frame geometric tilework with T5 tactile paper-strip typography so text pops cleanly",
+    "Preserve authentic slight glaze reflections and warm balanced color harmony"
+  ],
+  "neverRules": [
+    "Never use harsh heavy black outlines or clashing neon primaries"
+  ],
+  "oklabHueSpreadDeg": 174.79,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

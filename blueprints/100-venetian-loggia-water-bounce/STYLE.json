@@ -1,0 +1,41 @@
+{
+  "id": "100",
+  "slug": "venetian-loggia-water-bounce",
+  "name": "Canal Light Bounce on Plaster",
+  "family": "daylight-noir-shadow",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Smooth sunlit pale-apricot and ivory Venetian plaster ceiling arch illuminated from below by dancing turquoise-and-gold sunlight caustics reflected upward from a quiet sunlit canal",
+  "lighting": "Magical upward-bouncing liquid sunlight ripples shimmering continuously across clean architectural plaster curves",
+  "framing": "Minimalist upward architectural plaster vault alive with gentle liquid golden-turquoise light webs",
+  "transition": "Shimmering bounced water-light intensifying gently into a serene Act 2 sunlit arch silhouette",
+  "pacingFocus": "Continuous gentle liquid caustic reflection dance on clean plaster every 3s, whispered cinema subtitles",
+  "worldSummary": "Poetic Venetian architectural sanctuary where sunlit canal water bounces dancing turquoise-and-gold light webs across smooth ivory plaster.",
+  "palette": {
+    "shadow": "#243B46",
+    "base": "#E2D6C6",
+    "highlight": "#F7EFE2",
+    "accent1": "#268A94",
+    "accent2": "#DF963C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Smooth sunlit pale-apricot and ivory Venetian plaster ceiling arch illuminated from below by dancing turquoise-and-gold sunlight caustics reflected upward from a quiet sunlit canal. Magical upward-bouncing liquid sunlight ripples shimmering continuously across clean architectural plaster curves. Minimalist upward architectural plaster vault alive with gentle liquid golden-turquoise light webs. Rich non-monotone 60/30/10 palette anchored in #E2D6C6 and #F7EFE2 with colored shadows #243B46 and jewel accents #268A94 and #DF963C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Make the dancing upward-bounced water caustics on smooth clean plaster unmistakably luminous",
+    "Keep plaster spotless and poetic with wide calm framing for whispered T2 cinema titles"
+  ],
+  "neverRules": [
+    "Never decay the plaster into damp peeling Venetian wall grime"
+  ],
+  "oklabHueSpreadDeg": 136.9,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

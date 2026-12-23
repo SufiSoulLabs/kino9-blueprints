@@ -1,0 +1,41 @@
+{
+  "id": "067",
+  "slug": "sumi-saffron-botanical-stroke",
+  "name": "Sumi Ink & Saffron Wash",
+  "family": "ink-wash-gold-washi",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Crisp handmade ivory rice paper featuring one sweeping disciplined botanical ink-wash arc in deep blue-black sumi paired with a translucent warm saffron wash and delicate gold-leaf fleck",
+  "lighting": "Soft raking studio light revealing subtle translucent handmade paper pulp fibers and delicate metallic gold glint",
+  "framing": "Serene minimalist Zen-editorial sheet with expansive untouched ivory space framing one decisive calligraphic gesture",
+  "transition": "Single fluid translucent ink stroke gliding gracefully across fresh paper into Act 2",
+  "pacingFocus": "Controlled ink absorption bloom every 3s, gold-fleck highlight catch, refined serif typography",
+  "worldSummary": "Disciplined modern ink-wash sheet pairing a single blue-black sumi botanical sweep with warm saffron pigment and gleaming gold leaf.",
+  "palette": {
+    "shadow": "#1B2736",
+    "base": "#E5DFD2",
+    "highlight": "#F6F1E7",
+    "accent1": "#D89A2E",
+    "accent2": "#2C587A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crisp handmade ivory rice paper featuring one sweeping disciplined botanical ink-wash arc in deep blue-black sumi paired with a translucent warm saffron wash and delicate gold-leaf fleck. Soft raking studio light revealing subtle translucent handmade paper pulp fibers and delicate metallic gold glint. Serene minimalist Zen-editorial sheet with expansive untouched ivory space framing one decisive calligraphic gesture. Rich non-monotone 60/30/10 palette anchored in #E5DFD2 and #F6F1E7 with colored shadows #1B2736 and jewel accents #D89A2E and #2C587A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the ink gesture singular, intentional, and surrounded by calm open ivory paper",
+    "Pair cool blue-black sumi with luminous saffron wash so the frame stays vibrant"
+  ],
+  "neverRules": [
+    "Never clutter with fake illegible faux-calligraphy characters"
+  ],
+  "oklabHueSpreadDeg": 167.57,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

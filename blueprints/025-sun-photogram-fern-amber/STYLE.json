@@ -1,0 +1,41 @@
+{
+  "id": "025",
+  "slug": "sun-photogram-fern-amber",
+  "name": "Amber Glass Photogram",
+  "family": "sunprint-riso-collage",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Luminous camera-less silver-and-amber botanical photogram printed on glossy baryta fiber paper showing translucent fern fronds and refracted glass caustic arcs",
+  "lighting": "Crisp gallery spotlight glancing off smooth baryta paper surface with clean warm-vs-cool toning",
+  "framing": "Full-bleed fine-art print sheet framed neatly by narrow warm-white museum mat border",
+  "transition": "Optical light flash exposure smoothly inverting tones into a cool cobalt Act 2 photogram",
+  "pacingFocus": "Subtle caustic glow shimmer, macro botanical scan every 3s, tactile cream paper-strip captions",
+  "worldSummary": "Luminous botanical photogram capturing glowing translucent fern skeletons and amber-blue light arcs on fine baryta fiber paper.",
+  "palette": {
+    "shadow": "#162A3E",
+    "base": "#C9B99F",
+    "highlight": "#F2EAD9",
+    "accent1": "#D48B2C",
+    "accent2": "#2A6B8A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Luminous camera-less silver-and-amber botanical photogram printed on glossy baryta fiber paper showing translucent fern fronds and refracted glass caustic arcs. Crisp gallery spotlight glancing off smooth baryta paper surface with clean warm-vs-cool toning. Full-bleed fine-art print sheet framed neatly by narrow warm-white museum mat border. Rich non-monotone 60/30/10 palette anchored in #C9B99F and #F2EAD9 with colored shadows #162A3E and jewel accents #D48B2C and #2A6B8A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep translucent botanical veining razor-sharp with luminous tonal glow",
+    "Use T5 cream paper strip labels so headlines pop cleanly over rich dark-blue areas"
+  ],
+  "neverRules": [
+    "Never crush dark areas into flat featureless black"
+  ],
+  "oklabHueSpreadDeg": 178.4,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

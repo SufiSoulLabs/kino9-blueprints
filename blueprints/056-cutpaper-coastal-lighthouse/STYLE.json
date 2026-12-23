@@ -1,0 +1,41 @@
+{
+  "id": "056",
+  "slug": "cutpaper-coastal-lighthouse",
+  "name": "Cut-Paper Coastal Cove",
+  "family": "cut-paper-shadowbox",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Receding sculpted matte cotton paper cliffs and stylized curved ocean swells in Prussian indigo, turquoise, coral-apricot, and cream illuminated from behind",
+  "lighting": "Glowing golden-coral horizon backlight casting crisp terraced rim shadows across every layered paper wave",
+  "framing": "Clean layered vertical diorama with generous warm-apricot backlit paper sky in the upper third",
+  "transition": "Curved foreground indigo paper wave sweeping upward to reveal a moonlit Act 2 cove",
+  "pacingFocus": "Gentle multi-plane wave parallax every 3s, subtle horizon glow swell, whispered cinema subtitles",
+  "worldSummary": "Sculpted 3D cut-paper coastal theatre uniting layered indigo-turquoise paper swells with a glowing golden-coral backlit sky.",
+  "palette": {
+    "shadow": "#152940",
+    "base": "#4A7D8C",
+    "highlight": "#F6E2C8",
+    "accent1": "#23788A",
+    "accent2": "#DF7652"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Receding sculpted matte cotton paper cliffs and stylized curved ocean swells in Prussian indigo, turquoise, coral-apricot, and cream illuminated from behind. Glowing golden-coral horizon backlight casting crisp terraced rim shadows across every layered paper wave. Clean layered vertical diorama with generous warm-apricot backlit paper sky in the upper third. Rich non-monotone 60/30/10 palette anchored in #4A7D8C and #F6E2C8 with colored shadows #152940 and jewel accents #23788A and #DF7652. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show crisp matte paper tooth and real physical gaps casting soft colored shadows",
+    "Keep upper third wide glowing apricot paper sky for clean typography"
+  ],
+  "neverRules": [
+    "Never add cute cartoon boats or flat clip-art seagulls"
+  ],
+  "oklabHueSpreadDeg": 179.27,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

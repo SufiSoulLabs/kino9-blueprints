@@ -1,0 +1,41 @@
+{
+  "id": "001",
+  "slug": "saffron-courtyard",
+  "name": "Saffron Courtyard",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T1",
+  "anchorImage": "001-saffron-courtyard.jpg",
+  "medium": "Clean limestone courtyard arch, hand-glazed cobalt & emerald zellige tiles, flowing raw saffron silk",
+  "lighting": "Crisp afternoon Mediterranean sun with dappled palm-leaf shadows and cool cobalt bounce",
+  "framing": "Architectural stone arch framing recessed tilework and draped silk on a travertine sill",
+  "transition": "Sunlit raw silk curtain sweep across the stone archway into Act 2",
+  "pacingFocus": "Palm shadow drift every 3s, silk ripple, glazed tile specular shimmer, citrus detail cut",
+  "worldSummary": "Sun-drenched Moroccan courtyard sanctuary pairing glazed indigo-emerald zellige tile with flowing saffron silk and bright blood-orange ceramic accent.",
+  "palette": {
+    "shadow": "#1A2633",
+    "base": "#DFD3C0",
+    "highlight": "#F3EADF",
+    "accent1": "#1A4C7A",
+    "accent2": "#D29B34"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean limestone courtyard arch, hand-glazed cobalt & emerald zellige tiles, flowing raw saffron silk. Crisp afternoon Mediterranean sun with dappled palm-leaf shadows and cool cobalt bounce. Architectural stone arch framing recessed tilework and draped silk on a travertine sill. Rich non-monotone 60/30/10 palette anchored in #DFD3C0 and #F3EADF with colored shadows #1A2633 and jewel accents #1A4C7A and #D29B34. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep travertine stonework spotless and luminous with crisp leaf shadows",
+    "Let the saffron silk and cobalt tile carry color contrast while stone holds calm text"
+  ],
+  "neverRules": [
+    "Never distress or crumble the limestone arch into dirty grunge"
+  ],
+  "oklabHueSpreadDeg": 170.74,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "018",
+  "slug": "waxed-mulberry-vellum",
+  "name": "Mulberry Fiber & Saffron Seal",
+  "family": "paper-vellum-flatlay",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Handmade Japanese mulberry paper with visible silky golden plant fibers layered over a deep cobalt card and sealed with warm saffron-ochre wax",
+  "lighting": "Warm backlit-plus-side sunlit glow making delicate translucent mulberry fibers illuminate against cobalt beneath",
+  "framing": "Diagonal layered paper sheet meeting clean cobalt border with open sunlit upper space",
+  "transition": "Mulberry overlay gently peeling back along the diagonal to expose full cobalt cardstock",
+  "pacingFocus": "Fiber backlighting pulse, subtle overlay peel, warm saffron seal sheen every 3s",
+  "worldSummary": "Backlit handmade mulberry fibers floating over deep cobalt cardstock with a clean saffron-ochre wax seal.",
+  "palette": {
+    "shadow": "#172C4F",
+    "base": "#DDD6C7",
+    "highlight": "#F5EFE2",
+    "accent1": "#224E8C",
+    "accent2": "#D6942A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Handmade Japanese mulberry paper with visible silky golden plant fibers layered over a deep cobalt card and sealed with warm saffron-ochre wax. Warm backlit-plus-side sunlit glow making delicate translucent mulberry fibers illuminate against cobalt beneath. Diagonal layered paper sheet meeting clean cobalt border with open sunlit upper space. Rich non-monotone 60/30/10 palette anchored in #DDD6C7 and #F5EFE2 with colored shadows #172C4F and jewel accents #224E8C and #D6942A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Let real translucent mulberry plant fibers glow cleanly against the deep cobalt layer",
+    "Balance warm saffron wax against deep cobalt so palette stays vibrant and crisp"
+  ],
+  "neverRules": [
+    "Never turn fibers into dusty scratches or noisy film dirt"
+  ],
+  "oklabHueSpreadDeg": 176.23,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

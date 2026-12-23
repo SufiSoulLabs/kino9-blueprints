@@ -1,0 +1,41 @@
+{
+  "id": "092",
+  "slug": "cloister-sundial-arch",
+  "name": "Cloister Sundial Shadow Arc",
+  "family": "daylight-noir-shadow",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Smooth cream-ochre travertine stone cloister corner where a curved overhead arch casts a crisp sweeping geometric sundial shadow arc across the wall beside a vivid triangle of cobalt sky",
+  "lighting": "Brilliant late-afternoon golden sun carving bold luminous amber-cream vs. cool slate-violet architectural shadows",
+  "framing": "Sculptural architectural geometry balancing warm sunlit stone, crisp curved shadow, and clean upper sky slice",
+  "transition": "Slow sweeping sundial shadow arc rotating across the cream stone to unveil Act 2 colonnade depth",
+  "pacingFocus": "Real-time poetic sundial shadow crawl every 3s, warm-to-cool shadow contrast, refined serif headlines",
+  "worldSummary": "Sculptural daylight-noir cloister wall carved by a sweeping curved arch shadow against warm travertine and vivid cobalt sky.",
+  "palette": {
+    "shadow": "#283044",
+    "base": "#DFCEB8",
+    "highlight": "#F7EFE2",
+    "accent1": "#2564AD",
+    "accent2": "#D48838"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Smooth cream-ochre travertine stone cloister corner where a curved overhead arch casts a crisp sweeping geometric sundial shadow arc across the wall beside a vivid triangle of cobalt sky. Brilliant late-afternoon golden sun carving bold luminous amber-cream vs. cool slate-violet architectural shadows. Sculptural architectural geometry balancing warm sunlit stone, crisp curved shadow, and clean upper sky slice. Rich non-monotone 60/30/10 palette anchored in #DFCEB8 and #F7EFE2 with colored shadows #283044 and jewel accents #2564AD and #D48838. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Make the sweeping curved shadow arc and crisp architectural lighting the entire visual drama",
+    "Ensure rich multi-hue warmth (cream stone, slate shadow, cobalt sky, warm ochre light)"
+  ],
+  "neverRules": [
+    "Never look like a flat tourist pink-wall cactus postcard"
+  ],
+  "oklabHueSpreadDeg": 179.81,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

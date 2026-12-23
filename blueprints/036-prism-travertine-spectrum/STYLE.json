@@ -1,0 +1,41 @@
+{
+  "id": "036",
+  "slug": "prism-travertine-spectrum",
+  "name": "Prism Shafts on Travertine",
+  "family": "optical-fluted-glass",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Smooth honed pale-ivory travertine wall crossed by two razor-sharp rainbow optical prism beams and cool cobalt glass refraction bands",
+  "lighting": "Brilliant golden afternoon sun refracting cleanly through an off-camera crystal bar onto warm stone",
+  "framing": "Minimalist architectural stone plane divided diagonally by living spectral light and soft natural shadows",
+  "transition": "Prism spectrum fanning wider across the travertine to unveil an Act 2 backlit glass angle",
+  "pacingFocus": "Slow spectrum crawl every 3s, crisp cyan-amber-rose dispersion shimmer, editorial serif above the beam",
+  "worldSummary": "Pure luminous optical sanctuary where crisp rainbow prism shafts and sapphire refractions glide across spotless honed travertine.",
+  "palette": {
+    "shadow": "#2B323A",
+    "base": "#DED6C6",
+    "highlight": "#F5F0E4",
+    "accent1": "#247CA8",
+    "accent2": "#E07A38"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Smooth honed pale-ivory travertine wall crossed by two razor-sharp rainbow optical prism beams and cool cobalt glass refraction bands. Brilliant golden afternoon sun refracting cleanly through an off-camera crystal bar onto warm stone. Minimalist architectural stone plane divided diagonally by living spectral light and soft natural shadows. Rich non-monotone 60/30/10 palette anchored in #DED6C6 and #F5F0E4 with colored shadows #2B323A and jewel accents #247CA8 and #E07A38. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep spectral rainbow edges natural and optically accurate rather than artificial neon gradients",
+    "Leave spotless warm travertine open for effortless T1 serif typography"
+  ],
+  "neverRules": [
+    "Never pit or grime the travertine into rough concrete"
+  ],
+  "oklabHueSpreadDeg": 174.93,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

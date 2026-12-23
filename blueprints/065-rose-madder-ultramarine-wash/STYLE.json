@@ -1,0 +1,41 @@
+{
+  "id": "065",
+  "slug": "rose-madder-ultramarine-wash",
+  "name": "Rose Madder & Ultramarine Edge",
+  "family": "ink-wash-gold-washi",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Heavy cold-press cotton watercolor sheet with two crisp translucent overlapping washes of rose madder and ultramarine meeting in a luminous violet wet-edge bloom",
+  "lighting": "Bright diffused morning light emphasizing crisp white paper deckle texture and jewel watercolor translucency",
+  "framing": "Asymmetric lower-left watercolor bloom leaving a wide luminous sunlit cream canvas across top and right",
+  "transition": "Clean wet-on-wet pigment bloom flowing diagonally across fresh cotton paper into Act 2",
+  "pacingFocus": "Delicate wet-edge feathering every 3s, subtle sunlit paper tilt, clean magazine serif headlines",
+  "worldSummary": "Luminous transparent watercolor study where rose madder and ultramarine bloom cleanly on crisp cold-press cotton beneath wide calm sky.",
+  "palette": {
+    "shadow": "#28244A",
+    "base": "#E6DFD6",
+    "highlight": "#F7F3EC",
+    "accent1": "#C23E5B",
+    "accent2": "#2658A6"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Heavy cold-press cotton watercolor sheet with two crisp translucent overlapping washes of rose madder and ultramarine meeting in a luminous violet wet-edge bloom. Bright diffused morning light emphasizing crisp white paper deckle texture and jewel watercolor translucency. Asymmetric lower-left watercolor bloom leaving a wide luminous sunlit cream canvas across top and right. Rich non-monotone 60/30/10 palette anchored in #E6DFD6 and #F7F3EC with colored shadows #28244A and jewel accents #C23E5B and #2658A6. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep watercolor edges crisp, wet-bloomed, and luminous — never muddy purple",
+    "Preserve generous spotless cotton paper across upper half for effortless T1 serif type"
+  ],
+  "neverRules": [
+    "Never cover the whole page in busy swirling patterns"
+  ],
+  "oklabHueSpreadDeg": 112.26,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

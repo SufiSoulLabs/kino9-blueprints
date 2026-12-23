@@ -1,0 +1,41 @@
+{
+  "id": "010",
+  "slug": "vellum-wax-botanical",
+  "name": "Vellum, Botanicals & Wax Seal",
+  "family": "paper-vellum-flatlay",
+  "typography": "T1",
+  "anchorImage": "010-vellum-wax-botanical.jpg",
+  "medium": "Frosted translucent vellum sheet layered over a pressed olive sprig and warm orange poppy petal on cream rag paper, sealed with ruby-gold wax",
+  "lighting": "Warm late-afternoon side sunlight casting crisp long botanical and wax-seal shadows across textured cotton rag",
+  "framing": "Overhead editorial flat-lay anchored in the lower two-thirds with generous open sunlit cream space above",
+  "transition": "Translucent frosted vellum sheet sliding gently sideways to reveal the unblurred botanical underneath",
+  "pacingFocus": "Soft vellum parallax lift, sunlit shadow sweep, gleaming gold-fleck wax seal shimmer every 3s",
+  "worldSummary": "Tactile editorial flat-lay combining frosted translucent vellum, pressed olive & poppy botanicals, and a ruby-gold wax seal.",
+  "palette": {
+    "shadow": "#3B191A",
+    "base": "#DFD7C8",
+    "highlight": "#F3EDE1",
+    "accent1": "#8C1E24",
+    "accent2": "#3D613A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Frosted translucent vellum sheet layered over a pressed olive sprig and warm orange poppy petal on cream rag paper, sealed with ruby-gold wax. Warm late-afternoon side sunlight casting crisp long botanical and wax-seal shadows across textured cotton rag. Overhead editorial flat-lay anchored in the lower two-thirds with generous open sunlit cream space above. Rich non-monotone 60/30/10 palette anchored in #DFD7C8 and #F3EDE1 with colored shadows #3B191A and jewel accents #8C1E24 and #3D613A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Let the frosted vellum softly diffuse the under-petal while keeping the top olive sprig razor sharp",
+    "Preserve generous open sunlit cotton rag in the upper half for typography"
+  ],
+  "neverRules": [
+    "Never overcrowd with stamps, envelopes, or antique pocketwatches"
+  ],
+  "oklabHueSpreadDeg": 122.9,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

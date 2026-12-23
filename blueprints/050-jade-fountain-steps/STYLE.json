@@ -1,0 +1,41 @@
+{
+  "id": "050",
+  "slug": "jade-fountain-steps",
+  "name": "Jade Ceramic Fountain Steps",
+  "family": "water-caustics-stone",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Stepped courtyard fountain cascade made of glossy hand-glazed jade-emerald and warm cream ceramic tiles sheeted in a thin sparkling veil of sunlit clear water",
+  "lighting": "Golden afternoon sunlight glittering off falling water ridges and projecting warm dancing caustics onto pale stone",
+  "framing": "Rhythmic horizontal stepped tiers descending cleanly through the 9:16 frame with bright sunlit top lip",
+  "transition": "Sparkling water veil sweep gliding seamlessly down a tier into Act 2 macro jade glaze",
+  "pacingFocus": "Continuous glassy water-veil shimmer every 3s, golden highlight dance on step edges, crisp paper-strip titles",
+  "worldSummary": "Luminous stepped jade-and-cream ceramic fountain veiled in sunlit sparkling water and golden dancing caustics.",
+  "palette": {
+    "shadow": "#1A423A",
+    "base": "#D8D6C8",
+    "highlight": "#F4F2EA",
+    "accent1": "#23806B",
+    "accent2": "#D69A32"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Stepped courtyard fountain cascade made of glossy hand-glazed jade-emerald and warm cream ceramic tiles sheeted in a thin sparkling veil of sunlit clear water. Golden afternoon sunlight glittering off falling water ridges and projecting warm dancing caustics onto pale stone. Rhythmic horizontal stepped tiers descending cleanly through the 9:16 frame with bright sunlit top lip. Rich non-monotone 60/30/10 palette anchored in #D8D6C8 and #F4F2EA with colored shadows #1A423A and jewel accents #23806B and #D69A32. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Capture crisp glassy water thickness flowing evenly over smooth glazed ceramic edges",
+    "Keep sunlit amber glints warm against rich emerald-jade ceramic"
+  ],
+  "neverRules": [
+    "Never darken into mossy damp concrete"
+  ],
+  "oklabHueSpreadDeg": 101.64,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

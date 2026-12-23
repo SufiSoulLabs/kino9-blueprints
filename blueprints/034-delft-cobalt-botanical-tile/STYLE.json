@@ -1,0 +1,41 @@
+{
+  "id": "034",
+  "slug": "delft-cobalt-botanical-tile",
+  "name": "Sunlit Delft Botanical Wall",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Crisp tin-glazed warm-white Dutch tiles hand-painted in airy cobalt-blue botanical sprigs paired with warm terracotta architectural trim edge",
+  "lighting": "Bright golden window sunlight casting soft elongated window-mullion shadows across the clean white glaze",
+  "framing": "Clean architectural ceramic wall with rhythmic cobalt sprigs and warm sunlit window geometry",
+  "transition": "Window-mullion shadow glide shifting cleanly into a macro single-tile botanical detail",
+  "pacingFocus": "Gentle sunlit mullion drift every 3s, glossy tin-glaze sparkle, tactile cream paper-strip captions",
+  "worldSummary": "Airy tin-glazed Delft botanical tiles brightened by warm terracotta trim and golden sunlit window-mullion shadows.",
+  "palette": {
+    "shadow": "#1A3666",
+    "base": "#E6E2D8",
+    "highlight": "#F7F5EE",
+    "accent1": "#2457A6",
+    "accent2": "#C4623C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crisp tin-glazed warm-white Dutch tiles hand-painted in airy cobalt-blue botanical sprigs paired with warm terracotta architectural trim edge. Bright golden window sunlight casting soft elongated window-mullion shadows across the clean white glaze. Clean architectural ceramic wall with rhythmic cobalt sprigs and warm sunlit window geometry. Rich non-monotone 60/30/10 palette anchored in #E6E2D8 and #F7F5EE with colored shadows #1A3666 and jewel accents #2457A6 and #C4623C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Include warm sunlit mullions and subtle terracotta trim so cobalt-and-white stays rich and non-monotone",
+    "Preserve clean airy negative space inside each hand-painted tile"
+  ],
+  "neverRules": [
+    "Never crowd tiles with busy heavy borders"
+  ],
+  "oklabHueSpreadDeg": 142.04,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

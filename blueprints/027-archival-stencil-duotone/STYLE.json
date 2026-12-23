@@ -1,0 +1,41 @@
+{
+  "id": "027",
+  "slug": "archival-stencil-duotone",
+  "name": "Pochoir Stencil & Gold Ink",
+  "family": "sunprint-riso-collage",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "French Art Deco pochoir hand-stenciled gouache print on matte cream Arches paper featuring clean cobalt, coral, and metallic gold botanical geometry",
+  "lighting": "Even crisp daylight catching velvet matte gouache ink contrast against gleaming brushed metallic gold",
+  "framing": "Balanced editorial exhibition poster with clean open upper third and crisp lower geometric motif",
+  "transition": "Crisp stencil mask sliding laterally to paint a fresh emerald-and-saffron Act 2 layer",
+  "pacingFocus": "Layered stencil reveal every 3s, metallic gold sheen catch, crisp bold poster typography",
+  "worldSummary": "Velvety French pochoir stencil print pairing matte cobalt and coral gouache planes with crisp metallic gold geometry on Arches rag.",
+  "palette": {
+    "shadow": "#1B2E4E",
+    "base": "#E6DFD2",
+    "highlight": "#F7F2E8",
+    "accent1": "#235AA8",
+    "accent2": "#DE6449"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. French Art Deco pochoir hand-stenciled gouache print on matte cream Arches paper featuring clean cobalt, coral, and metallic gold botanical geometry. Even crisp daylight catching velvet matte gouache ink contrast against gleaming brushed metallic gold. Balanced editorial exhibition poster with clean open upper third and crisp lower geometric motif. Rich non-monotone 60/30/10 palette anchored in #E6DFD2 and #F7F2E8 with colored shadows #1B2E4E and jewel accents #235AA8 and #DE6449. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show the velvety matte contrast between hand-brushed gouache ink and crisp paper fiber",
+    "Keep shapes sleek, adult, and architectural rather than childish craft cutouts"
+  ],
+  "neverRules": [
+    "Never crowd the margins or lose the clean open top third"
+  ],
+  "oklabHueSpreadDeg": 136.05,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

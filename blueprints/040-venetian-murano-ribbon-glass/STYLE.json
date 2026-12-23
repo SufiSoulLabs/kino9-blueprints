@@ -1,0 +1,41 @@
+{
+  "id": "040",
+  "slug": "venetian-murano-ribbon-glass",
+  "name": "Murano Glass Light Ribbons",
+  "family": "optical-fluted-glass",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Architectural panel of translucent hand-pulled Venetian glass striped in airy milky ivory, luminous cobalt, and warm apricot filigree catching direct sunlight",
+  "lighting": "Crisp sunlit backlighting revealing glowing translucent silk-like color threads suspended inside clear glass",
+  "framing": "Clean graphic vertical glass plane with airy light-filled rhythm and crisp geometric cadence",
+  "transition": "Refractive light wave gliding smoothly horizontally across glass filigree into Act 2",
+  "pacingFocus": "Subtle vertical optical shimmer every 3s, backlit apricot-to-cobalt glow shift, bold exhibition typography",
+  "worldSummary": "Translucent Venetian filigree glass glowing with suspended ribbons of milky ivory, sapphire, and warm apricot sunlight.",
+  "palette": {
+    "shadow": "#1B3258",
+    "base": "#E4DDD3",
+    "highlight": "#F8F3EA",
+    "accent1": "#2865B5",
+    "accent2": "#E0874B"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Architectural panel of translucent hand-pulled Venetian glass striped in airy milky ivory, luminous cobalt, and warm apricot filigree catching direct sunlight. Crisp sunlit backlighting revealing glowing translucent silk-like color threads suspended inside clear glass. Clean graphic vertical glass plane with airy light-filled rhythm and crisp geometric cadence. Rich non-monotone 60/30/10 palette anchored in #E4DDD3 and #F8F3EA with colored shadows #1B3258 and jewel accents #2865B5 and #E0874B. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the glass light, airy, and translucent with generous milky-ivory breathing stripes",
+    "Preserve subtle real glass bubbles and crisp backlit sheen"
+  ],
+  "neverRules": [
+    "Never let stripes become heavy opaque candy-cane bars"
+  ],
+  "oklabHueSpreadDeg": 156.23,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

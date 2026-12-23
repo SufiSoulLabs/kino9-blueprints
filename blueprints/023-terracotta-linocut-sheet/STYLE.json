@@ -1,0 +1,41 @@
+{
+  "id": "023",
+  "slug": "terracotta-linocut-sheet",
+  "name": "Terracotta & Indigo Linocut",
+  "family": "sunprint-riso-collage",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Hand-carved relief linocut print in rich burnt terracotta and deep indigo ink stamped onto warm ivory handmade cotton paper",
+  "lighting": "Warm directional studio light revealing subtle embossed ink impression depth along carved edges",
+  "framing": "Clean framed relief block positioned in lower two-thirds beneath wide untouched ivory header space",
+  "transition": "Fresh inked linoleum block pressing down cleanly to reveal Act 2 carved botanical motif",
+  "pacingFocus": "Crisp ink-press micro-settle every 3s, carving-edge light glide, bold display typography reveals",
+  "worldSummary": "Tactile hand-carved relief print pairing crisp terracotta and indigo block inks on luminous ivory cotton rag.",
+  "palette": {
+    "shadow": "#1B2B4B",
+    "base": "#E4DDD0",
+    "highlight": "#F6F1E7",
+    "accent1": "#C65232",
+    "accent2": "#264B82"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Hand-carved relief linocut print in rich burnt terracotta and deep indigo ink stamped onto warm ivory handmade cotton paper. Warm directional studio light revealing subtle embossed ink impression depth along carved edges. Clean framed relief block positioned in lower two-thirds beneath wide untouched ivory header space. Rich non-monotone 60/30/10 palette anchored in #E4DDD0 and #F6F1E7 with colored shadows #1B2B4B and jewel accents #C65232 and #264B82. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Preserve authentic hand-carved crisp edges and subtle paper embossing without sloppy smears",
+    "Leave wide untouched ivory margin at top for T4 graphic headlines"
+  ],
+  "neverRules": [
+    "Never let carving lines become noisy chaotic hatching"
+  ],
+  "oklabHueSpreadDeg": 137.97,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

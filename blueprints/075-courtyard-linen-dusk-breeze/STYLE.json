@@ -1,0 +1,41 @@
+{
+  "id": "075",
+  "slug": "courtyard-linen-dusk-breeze",
+  "name": "Twilight Silk & Limestone Arch",
+  "family": "airy-twilight-lantern",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Airy pale-ivory limestone courtyard portal draped with sheer glowing apricot-tinted silk catching gentle evening breeze against a vivid periwinkle-blue twilight sky",
+  "lighting": "Luminous blue-hour sky light glowing through sheer wind-lifted apricot silk with subtle warm candle reflection below",
+  "framing": "Graceful diagonal silk movement sweeping across clean architectural arch with open twilight breathing space",
+  "transition": "Sheer sunlit-apricot silk drifting gracefully across the lens to reveal Act 2 evening courtyard",
+  "pacingFocus": "Slow rhythmic sheer silk billow every 3s, luminous periwinkle sky shift, whispered subtitles",
+  "worldSummary": "Airy twilight courtyard portal where sheer glowing apricot silk drifts across pale limestone against a vivid periwinkle dusk sky.",
+  "palette": {
+    "shadow": "#242E4C",
+    "base": "#C7C2CA",
+    "highlight": "#F4E1D0",
+    "accent1": "#5579B8",
+    "accent2": "#E39864"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Airy pale-ivory limestone courtyard portal draped with sheer glowing apricot-tinted silk catching gentle evening breeze against a vivid periwinkle-blue twilight sky. Luminous blue-hour sky light glowing through sheer wind-lifted apricot silk with subtle warm candle reflection below. Graceful diagonal silk movement sweeping across clean architectural arch with open twilight breathing space. Rich non-monotone 60/30/10 palette anchored in #C7C2CA and #F4E1D0 with colored shadows #242E4C and jewel accents #5579B8 and #E39864. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the limestone crisp and luminous even at twilight — never gloomy",
+    "Make sheer silk translucency the hero optical movement"
+  ],
+  "neverRules": [
+    "Never turn into a messy bedroom decor photo"
+  ],
+  "oklabHueSpreadDeg": 153.76,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

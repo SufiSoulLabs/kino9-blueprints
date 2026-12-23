@@ -1,0 +1,41 @@
+{
+  "id": "059",
+  "slug": "terracotta-paper-arches",
+  "name": "Sunlit Terracotta Paper Relief",
+  "family": "cut-paper-shadowbox",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Daylight-lit layered heavy cotton cardstock arches in warm terracotta, blush ochre, ivory, and deep cobalt shadow recesses casting crisp angled architectural shadows",
+  "lighting": "Bright diagonal museum spotlight casting sharp geometric shadow slices across stacked 3mm paper relief tiers",
+  "framing": "Minimalist geometric depth frame opening cleanly into a luminous cobalt-and-ivory inner heart",
+  "transition": "Layered cardstock arch panels sliding horizontally like architectural screens into Act 2",
+  "pacingFocus": "Crisp diagonal shadow angle sweep every 3s, subtle depth-layer parallax, bold poster typography",
+  "worldSummary": "Daylight sculptural cut-paper relief pairing warm terracotta, ivory, and deep cobalt arches under razor-sharp gallery light.",
+  "palette": {
+    "shadow": "#1A3359",
+    "base": "#DFCBB9",
+    "highlight": "#F5ECE0",
+    "accent1": "#C86240",
+    "accent2": "#26589E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Daylight-lit layered heavy cotton cardstock arches in warm terracotta, blush ochre, ivory, and deep cobalt shadow recesses casting crisp angled architectural shadows. Bright diagonal museum spotlight casting sharp geometric shadow slices across stacked 3mm paper relief tiers. Minimalist geometric depth frame opening cleanly into a luminous cobalt-and-ivory inner heart. Rich non-monotone 60/30/10 palette anchored in #DFCBB9 and #F5ECE0 with colored shadows #1A3359 and jewel accents #C86240 and #26589E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep cardstock matte, thick, and crisp with sharp geometric shadows (zero Etsy boho hills)",
+    "Use pure architectural arches and crisp negative space"
+  ],
+  "neverRules": [
+    "Never turn into generic Pinterest boho rainbow clipart"
+  ],
+  "oklabHueSpreadDeg": 141.38,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

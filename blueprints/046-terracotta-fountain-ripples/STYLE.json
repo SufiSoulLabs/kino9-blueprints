@@ -1,0 +1,41 @@
+{
+  "id": "046",
+  "slug": "terracotta-fountain-ripples",
+  "name": "Terracotta Channel & Gold Sun",
+  "family": "water-caustics-stone",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Narrow Andalusian courtyard water channel lined with smooth glazed turquoise tiles bordered by clean warm terracotta stone steps under dancing golden ripples",
+  "lighting": "Late-afternoon golden sunlight skimming concentric water rings and glittering off submerged turquoise glaze",
+  "framing": "Strong vertical architectural leading lines channeling calm reflective water down the 9:16 frame",
+  "transition": "Forward ripple glide sliding smoothly along the turquoise water channel into Act 2 archway light",
+  "pacingFocus": "Rhythmic concentric water ripples every 3s, golden specular glints, tactile cream paper-strip titles",
+  "worldSummary": "Geometric courtyard water channel pairing warm sunlit terracotta edges with shimmering turquoise glazed ripples.",
+  "palette": {
+    "shadow": "#2A3236",
+    "base": "#D9B9A2",
+    "highlight": "#F4EADF",
+    "accent1": "#1B828C",
+    "accent2": "#CC643C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Narrow Andalusian courtyard water channel lined with smooth glazed turquoise tiles bordered by clean warm terracotta stone steps under dancing golden ripples. Late-afternoon golden sunlight skimming concentric water rings and glittering off submerged turquoise glaze. Strong vertical architectural leading lines channeling calm reflective water down the 9:16 frame. Rich non-monotone 60/30/10 palette anchored in #D9B9A2 and #F4EADF with colored shadows #2A3236 and jewel accents #1B828C and #CC643C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Use crisp vertical architectural symmetry along the sunlit water channel",
+    "Keep terracotta stone spotless and warm-hued, zero crumbling decay"
+  ],
+  "neverRules": [
+    "Never let water look stagnant or dark"
+  ],
+  "oklabHueSpreadDeg": 164.13,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

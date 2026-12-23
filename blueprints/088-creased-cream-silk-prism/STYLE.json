@@ -1,0 +1,41 @@
+{
+  "id": "088",
+  "slug": "creased-cream-silk-prism",
+  "name": "Sunlit Silk Folds & Prism",
+  "family": "woven-silk-linen",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Sculptural smooth heavy cream-ivory raw silk draped in two calm sweeping architectural folds crossed by a delicate sunlit sapphire-and-apricot rainbow prism refraction",
+  "lighting": "Brilliant late-afternoon window sun painting soft pearlescent highlights on silk ridges and crisp cool-indigo fold shadows",
+  "framing": "Serene minimalist draped silk canvas with generous luminous breathing space and crisp optical light accents",
+  "transition": "Gentle breeze wave gliding across the smooth silk fold to catch a fresh emerald-gold prism beam",
+  "pacingFocus": "Slow luminous silk-fold light glide every 3s, crisp rainbow prism shimmer, whispered cinema captions",
+  "worldSummary": "Luminous architectural raw-silk canvas sculpted by calm sunlit folds and crisp sapphire-and-apricot rainbow prism light.",
+  "palette": {
+    "shadow": "#29344C",
+    "base": "#E2DBD0",
+    "highlight": "#F8F3EA",
+    "accent1": "#3276B5",
+    "accent2": "#E08D4C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Sculptural smooth heavy cream-ivory raw silk draped in two calm sweeping architectural folds crossed by a delicate sunlit sapphire-and-apricot rainbow prism refraction. Brilliant late-afternoon window sun painting soft pearlescent highlights on silk ridges and crisp cool-indigo fold shadows. Serene minimalist draped silk canvas with generous luminous breathing space and crisp optical light accents. Rich non-monotone 60/30/10 palette anchored in #E2DBD0 and #F8F3EA with colored shadows #29344C and jewel accents #3276B5 and #E08D4C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep silk folds architectural, calm, and clean — zero messy rumpled bedding look",
+    "Make the sharp optical prism spectrum the crisp chromatic counterpoint"
+  ],
+  "neverRules": [
+    "Never desaturate into flat white-on-white monotone"
+  ],
+  "oklabHueSpreadDeg": 167.32,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "041",
+  "slug": "sunlit-conservatory-clerestory",
+  "name": "Glasshouse Prism Dome",
+  "family": "optical-fluted-glass",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Upward architectural view of clean cream-painted Victorian iron glasshouse ribs with pastel turquoise, amber, and rose clerestory panes casting rainbow prisms across sunlit ferns",
+  "lighting": "Radiant golden-hour skylight streaming through tall glass panes with soft prism streaks across cream arches",
+  "framing": "Upward architectural dome with open luminous glass canopy in the upper third and calm fern rim below",
+  "transition": "Gentle upward camera tilt along sunlit cream glass ribs into a glowing rainbow-lit dome section",
+  "pacingFocus": "Traveling prism rainbow drift every 3s, soft sunlit mist shimmer, whispered cinema captions",
+  "worldSummary": "Airy golden-hour botanical conservatory where turquoise, amber, and rose clerestory panes project soft rainbows over cream arches.",
+  "palette": {
+    "shadow": "#2B3824",
+    "base": "#D8CEBC",
+    "highlight": "#F5EFE3",
+    "accent1": "#2A8C96",
+    "accent2": "#D98C36"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Upward architectural view of clean cream-painted Victorian iron glasshouse ribs with pastel turquoise, amber, and rose clerestory panes casting rainbow prisms across sunlit ferns. Radiant golden-hour skylight streaming through tall glass panes with soft prism streaks across cream arches. Upward architectural dome with open luminous glass canopy in the upper third and calm fern rim below. Rich non-monotone 60/30/10 palette anchored in #D8CEBC and #F5EFE3 with colored shadows #2B3824 and jewel accents #2A8C96 and #D98C36. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep upper glass canopy open and airy so framing stays calmer than cluttered foliage walls",
+    "Highlight delicate rainbow light shafts across crisp cream architectural ironwork"
+  ],
+  "neverRules": [
+    "Never let dark green foliage choke more than the bottom third"
+  ],
+  "oklabHueSpreadDeg": 140.19,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

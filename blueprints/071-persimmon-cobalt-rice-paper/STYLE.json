@@ -1,0 +1,41 @@
+{
+  "id": "071",
+  "slug": "persimmon-cobalt-rice-paper",
+  "name": "Persimmon & Cobalt Ink Wash",
+  "family": "ink-wash-gold-washi",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Vibrant translucent persimmon-orange and deep cobalt-blue ink washes meeting cleanly on bright warm-white handmade washi with tiny brushed gold accents",
+  "lighting": "Crisp bright studio light emphasizing luminous complementary pigment vibrance and fibrous washi texture",
+  "framing": "Graphic modern fine-art layout anchored in lower half leaving bold open white-washi poster space above",
+  "transition": "Bold translucent persimmon ink wave gliding diagonally to reveal cobalt-dominant Act 2 sheet",
+  "pacingFocus": "Dynamic complementary pigment reveal every 3s, delicate gold glint, bold two-color poster display",
+  "worldSummary": "High-contrast modern ink wash pairing glowing translucent persimmon and deep cobalt ink on crisp fibrous white washi.",
+  "palette": {
+    "shadow": "#172F5E",
+    "base": "#E6E0D6",
+    "highlight": "#F8F4EC",
+    "accent1": "#E0632E",
+    "accent2": "#1F58A8"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Vibrant translucent persimmon-orange and deep cobalt-blue ink washes meeting cleanly on bright warm-white handmade washi with tiny brushed gold accents. Crisp bright studio light emphasizing luminous complementary pigment vibrance and fibrous washi texture. Graphic modern fine-art layout anchored in lower half leaving bold open white-washi poster space above. Rich non-monotone 60/30/10 palette anchored in #E6E0D6 and #F8F4EC with colored shadows #172F5E and jewel accents #E0632E and #1F58A8. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep persimmon and cobalt clean and separated so they sing instead of mixing into mud",
+    "Use T4 bold poster display in matching cobalt & persimmon inks in the clean upper third"
+  ],
+  "neverRules": [
+    "Never let washes become messy wall-to-wall splatters"
+  ],
+  "oklabHueSpreadDeg": 143.6,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "052",
+  "slug": "gold-inlaid-water-channel",
+  "name": "Brass-Inlaid Marble Rill",
+  "family": "water-caustics-stone",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Thin gleaming brushed-brass architectural strip inlaid cleanly along the center of a pale cream marble water rill carrying crystal teal-tinted flowing water",
+  "lighting": "Crisp morning sun reflecting dazzling golden ribbons off submerged brass and clear water ripples",
+  "framing": "Centered minimalist vertical architectural axis uniting pale marble, gleaming brass, and crystal turquoise flow",
+  "transition": "Golden specular water wave gliding down the inlaid brass spine into Act 2 perspective",
+  "pacingFocus": "Submerged golden shimmer pulse every 3s, delicate turquoise ripple refraction, poised magazine serif",
+  "worldSummary": "Architectural pale-marble water rill bisected by a gleaming submerged brass line dancing beneath crystal sunlit ripples.",
+  "palette": {
+    "shadow": "#223D44",
+    "base": "#DFDAD0",
+    "highlight": "#F6F2EA",
+    "accent1": "#26808A",
+    "accent2": "#CFA03C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Thin gleaming brushed-brass architectural strip inlaid cleanly along the center of a pale cream marble water rill carrying crystal teal-tinted flowing water. Crisp morning sun reflecting dazzling golden ribbons off submerged brass and clear water ripples. Centered minimalist vertical architectural axis uniting pale marble, gleaming brass, and crystal turquoise flow. Rich non-monotone 60/30/10 palette anchored in #DFDAD0 and #F6F2EA with colored shadows #223D44 and jewel accents #26808A and #CFA03C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep geometry razor-clean and architectural with gleaming underwater gold reflections",
+    "Preserve generous calm pale marble along both sides for clean typography"
+  ],
+  "neverRules": [
+    "Never oxidize the brass into rusty corrosion"
+  ],
+  "oklabHueSpreadDeg": 133.3,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

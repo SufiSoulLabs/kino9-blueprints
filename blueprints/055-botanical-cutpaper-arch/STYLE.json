@@ -1,0 +1,41 @@
+{
+  "id": "055",
+  "slug": "botanical-cutpaper-arch",
+  "name": "Backlit Paper Fern Conservatory",
+  "family": "cut-paper-shadowbox",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Delicately laser-and-hand-cut matte cotton fern fronds layered in four receding shades of deep emerald, sage, teal, and cream around a glowing sunlit paper arch",
+  "lighting": "Radiant warm saffron-ivory backlighting shining from behind the innermost arch, illuminating crisp paper cut edges",
+  "framing": "Framed botanical theatre depth with calm luminous glowing oval center for poised headlines",
+  "transition": "Layered paper frond curtains gently parting left and right to open Act 2 backlit pavilion",
+  "pacingFocus": "Parallax frond drift every 3s, subtle warm edge-rim light pulse, clean serif reveals in glowing center",
+  "worldSummary": "Luminous 3D cut-paper botanical shadowbox framing crisp emerald, sage, and cream layered ferns around a glowing saffron core.",
+  "palette": {
+    "shadow": "#15362E",
+    "base": "#8FB0A2",
+    "highlight": "#F5EAD4",
+    "accent1": "#247A66",
+    "accent2": "#DE9E3C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Delicately laser-and-hand-cut matte cotton fern fronds layered in four receding shades of deep emerald, sage, teal, and cream around a glowing sunlit paper arch. Radiant warm saffron-ivory backlighting shining from behind the innermost arch, illuminating crisp paper cut edges. Framed botanical theatre depth with calm luminous glowing oval center for poised headlines. Rich non-monotone 60/30/10 palette anchored in #8FB0A2 and #F5EAD4 with colored shadows #15362E and jewel accents #247A66 and #DE9E3C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Preserve razor-clean cut-paper botanical silhouettes and genuine cast shadows between tiers",
+    "Keep central glowing aperture wide and serene for effortless headline legibility"
+  ],
+  "neverRules": [
+    "Never turn into cluttered jungle foliage or childish scrapbooking"
+  ],
+  "oklabHueSpreadDeg": 101.22,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

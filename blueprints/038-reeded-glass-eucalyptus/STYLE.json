@@ -1,0 +1,41 @@
+{
+  "id": "038",
+  "slug": "reeded-glass-eucalyptus",
+  "name": "Reeded Glass & Emerald Leaves",
+  "family": "optical-fluted-glass",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Clear vertical reeded glass screen diffusing sunlit silver-emerald eucalyptus stems and a single coral blossom silhouette behind crisp vertical ribs",
+  "lighting": "Bright morning backlight creating luminous vertical painterly color streaks and pearlescent glass highlights",
+  "framing": "Full-height vertical optical screen with serene airy cream-white upper glass band for headlines",
+  "transition": "Smooth lateral glass pan refracting emerald leaves into glowing golden sunlit streaks",
+  "pacingFocus": "Gentle botanical breeze sway behind crisp fixed glass ribs every 3s, refined magazine serif in upper light",
+  "worldSummary": "Airy sunlit reeded glass transforming swaying emerald eucalyptus and coral petals into soft vertical optical ribbons.",
+  "palette": {
+    "shadow": "#253B30",
+    "base": "#DCDAD0",
+    "highlight": "#F5F3EC",
+    "accent1": "#2E7B5B",
+    "accent2": "#D9664C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clear vertical reeded glass screen diffusing sunlit silver-emerald eucalyptus stems and a single coral blossom silhouette behind crisp vertical ribs. Bright morning backlight creating luminous vertical painterly color streaks and pearlescent glass highlights. Full-height vertical optical screen with serene airy cream-white upper glass band for headlines. Rich non-monotone 60/30/10 palette anchored in #DCDAD0 and #F5F3EC with colored shadows #253B30 and jewel accents #2E7B5B and #D9664C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Contrast razor-sharp foreground glass ribs with dreamy refracted botanical color behind",
+    "Maintain an airy sunlit cream upper band for clean T1 serif readability"
+  ],
+  "neverRules": [
+    "Never darken the background into muddy olive gloom"
+  ],
+  "oklabHueSpreadDeg": 128.7,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

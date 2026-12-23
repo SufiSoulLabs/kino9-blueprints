@@ -1,0 +1,41 @@
+{
+  "id": "015",
+  "slug": "linen-bookbinders-thread",
+  "name": "Linen Bookbinder's Thread",
+  "family": "paper-vellum-flatlay",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Unbound creamy laid-paper book signatures stitched neatly with cobalt and vermilion waxed linen bookbinding thread",
+  "lighting": "Clean diffused north-window daylight accentuating delicate laid-paper ribs and crisp stitch shadows",
+  "framing": "Overhead editorial alignment along the left spine with expansive pale laid-paper field to the right",
+  "transition": "Crisp book signature page turn revealing a dyed indigo end-sheet in Act 2",
+  "pacingFocus": "Page-edge shadow lift, stitched spine macro focus pull, bold cobalt poster headlines every 3s",
+  "worldSummary": "Spotless fine bookbinding flat-lay contrasting crisp laid cotton signatures with cobalt and vermilion linen thread.",
+  "palette": {
+    "shadow": "#1D2C44",
+    "base": "#E2DDD1",
+    "highlight": "#F5F1E7",
+    "accent1": "#23549A",
+    "accent2": "#C94A38"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Unbound creamy laid-paper book signatures stitched neatly with cobalt and vermilion waxed linen bookbinding thread. Clean diffused north-window daylight accentuating delicate laid-paper ribs and crisp stitch shadows. Overhead editorial alignment along the left spine with expansive pale laid-paper field to the right. Rich non-monotone 60/30/10 palette anchored in #E2DDD1 and #F5F1E7 with colored shadows #1D2C44 and jewel accents #23549A and #C94A38. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show sharp parallel laid-paper wire lines and taut hand-sewn thread geometry",
+    "Anchor bold T4 poster typography cleanly opposite the stitched spine"
+  ],
+  "neverRules": [
+    "Never fray or dirty the paper into grungy antique decay"
+  ],
+  "oklabHueSpreadDeg": 132.88,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "093",
+  "slug": "brise-soleil-shadow-grid",
+  "name": "Brise-Soleil Sun Grid",
+  "family": "daylight-noir-shadow",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Clean architectural warm-ivory stucco wall crossed by crisp geometric diamond shadows cast from an off-camera concrete brise-soleil screen, accented by one sunlit terracotta architectural step",
+  "lighting": "Sharp golden-hour architectural sunlight slicing geometric diamond highlights and cool indigo-tinted shadow lattices",
+  "framing": "Graphic mid-century architectural light grid providing rhythmic breathing structure for bold poster display",
+  "transition": "Traveling sun angle stretching geometric diamond light patches smoothly into Act 2 perspective",
+  "pacingFocus": "Crisp geometric light-grid elongation every 3s, warm terracotta accent glow, bold poster typography",
+  "worldSummary": "Mid-century architectural daylight-noir canvas where crisp brise-soleil shadow diamonds dance across sunlit ivory and terracotta.",
+  "palette": {
+    "shadow": "#222E44",
+    "base": "#DFD6C8",
+    "highlight": "#F6F0E6",
+    "accent1": "#C85A3A",
+    "accent2": "#2E6099"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean architectural warm-ivory stucco wall crossed by crisp geometric diamond shadows cast from an off-camera concrete brise-soleil screen, accented by one sunlit terracotta architectural step. Sharp golden-hour architectural sunlight slicing geometric diamond highlights and cool indigo-tinted shadow lattices. Graphic mid-century architectural light grid providing rhythmic breathing structure for bold poster display. Rich non-monotone 60/30/10 palette anchored in #DFD6C8 and #F6F0E6 with colored shadows #222E44 and jewel accents #C85A3A and #2E6099. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep stucco smooth and spotless so projected geometric shadow diamonds read razor-sharp",
+    "Anchor bold T4 poster headlines aligned cleanly to the geometric light rhythm"
+  ],
+  "neverRules": [
+    "Never roughen into crumbling concrete grunge"
+  ],
+  "oklabHueSpreadDeg": 143.51,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

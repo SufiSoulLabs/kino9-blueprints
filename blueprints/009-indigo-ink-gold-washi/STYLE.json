@@ -1,0 +1,41 @@
+{
+  "id": "009",
+  "slug": "indigo-ink-gold-washi",
+  "name": "Indigo Ink & Gold Washi",
+  "family": "ink-wash-gold-washi",
+  "typography": "T1",
+  "anchorImage": "009-indigo-ink-gold-washi.jpg",
+  "medium": "Spotless warm cream handmade kozo washi paper with a single serene sweeping bloom of Prussian-indigo, emerald-teal, and warm amber ink plus 24k gold-leaf shards",
+  "lighting": "Soft diffused studio gallery daylight grazing paper fibers and catching micro-specular glint off gold leaf",
+  "framing": "Overhead minimalist editorial sheet with wide untouched cream upper half and disciplined lower diagonal pigment flow",
+  "transition": "Wet-edge translucent ink bleed expanding gracefully across a fresh dry washi sheet",
+  "pacingFocus": "Slow capillary pigment bloom every 3s, gold-leaf specular catch, crisp editorial serif reveal in open cream sky",
+  "worldSummary": "Serene museum washi canvas where translucent Prussian-indigo, teal, and ochre watercolor bloom cleanly beneath wide open editorial sky.",
+  "palette": {
+    "shadow": "#133540",
+    "base": "#E3DAC8",
+    "highlight": "#F4EFE2",
+    "accent1": "#1E6B70",
+    "accent2": "#C98D3B"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Spotless warm cream handmade kozo washi paper with a single serene sweeping bloom of Prussian-indigo, emerald-teal, and warm amber ink plus 24k gold-leaf shards. Soft diffused studio gallery daylight grazing paper fibers and catching micro-specular glint off gold leaf. Overhead minimalist editorial sheet with wide untouched cream upper half and disciplined lower diagonal pigment flow. Rich non-monotone 60/30/10 palette anchored in #E3DAC8 and #F4EFE2 with colored shadows #133540 and jewel accents #1E6B70 and #C98D3B. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Maintain at least 40% clean untouched cream washi paper for effortless serif legibility",
+    "Show natural wet-edge pigment granulation rather than flat digital gradients"
+  ],
+  "neverRules": [
+    "Never fill the entire frame edge-to-edge with chaotic paint smears"
+  ],
+  "oklabHueSpreadDeg": 150.74,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

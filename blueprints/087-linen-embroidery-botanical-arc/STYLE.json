@@ -1,0 +1,41 @@
+{
+  "id": "087",
+  "slug": "linen-embroidery-botanical-arc",
+  "name": "Silk-Stitched Linen Folio",
+  "family": "woven-silk-linen",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Stretched warm oatmeal raw linen panel featuring a single crisp minimalist geometric botanical arc hand-embroidered in glossy emerald, cobalt, and saffron silk thread",
+  "lighting": "Crisp low raking morning sunlight casting tiny raised 1mm shadows beneath every lustrous silk stitch",
+  "framing": "Gallery-flat textile panel with generous untouched sunlit raw linen across the entire upper half",
+  "transition": "Soft sunlit beam sweeping cleanly across raised silk stitches into a closer Act 2 embroidery detail",
+  "pacingFocus": "Micro-shadow shift along glossy silk stitches every 3s, warm sunlit linen breath, editorial serif headlines",
+  "worldSummary": "Minimalist gallery linen panel accented by a single sculptural emerald, cobalt, and saffron silk-embroidered botanical arc.",
+  "palette": {
+    "shadow": "#1F3542",
+    "base": "#DDD5C6",
+    "highlight": "#F5EFE4",
+    "accent1": "#22785E",
+    "accent2": "#D9982C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Stretched warm oatmeal raw linen panel featuring a single crisp minimalist geometric botanical arc hand-embroidered in glossy emerald, cobalt, and saffron silk thread. Crisp low raking morning sunlight casting tiny raised 1mm shadows beneath every lustrous silk stitch. Gallery-flat textile panel with generous untouched sunlit raw linen across the entire upper half. Rich non-monotone 60/30/10 palette anchored in #DDD5C6 and #F5EFE4 with colored shadows #1F3542 and jewel accents #22785E and #D9982C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the embroidery sleek, modern, and restrained — museum fiber art rather than folk craft kit",
+    "Preserve generous clean raw linen space above for T1 serif headlines"
+  ],
+  "neverRules": [
+    "Never turn into cutesy cartoonish felt or hoop-art clichés"
+  ],
+  "oklabHueSpreadDeg": 160.66,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

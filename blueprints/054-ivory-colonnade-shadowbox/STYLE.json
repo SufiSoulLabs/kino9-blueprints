@@ -1,0 +1,41 @@
+{
+  "id": "054",
+  "slug": "ivory-colonnade-shadowbox",
+  "name": "Layered Paper Colonnade",
+  "family": "cut-paper-shadowbox",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Six receding layers of precision-cut warm ivory, pale sage, and deep Prussian-indigo matte cotton arches arranged inside a museum paper lightbox",
+  "lighting": "Warm glowing golden-apricot interior backlight washing up through recessed paper arches and sculpting crisp 3D depth shadows",
+  "framing": "Symmetrical multi-depth architectural paper colonnade framing a luminous open glowing arch core",
+  "transition": "Foreground cut-paper arch sliding gently outward like theatre flats to reveal a glowing teal Act 2 court",
+  "pacingFocus": "Smooth multi-plane parallax push every 3s, warm backlight swell, crisp serif titles in upper arch space",
+  "worldSummary": "Sculptural 3D cut-paper architectural shadowbox where receding ivory, sage, and indigo arches glow with golden backlight.",
+  "palette": {
+    "shadow": "#1B2E42",
+    "base": "#C9D0C6",
+    "highlight": "#F6E9D2",
+    "accent1": "#2F6C73",
+    "accent2": "#DB9542"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Six receding layers of precision-cut warm ivory, pale sage, and deep Prussian-indigo matte cotton arches arranged inside a museum paper lightbox. Warm glowing golden-apricot interior backlight washing up through recessed paper arches and sculpting crisp 3D depth shadows. Symmetrical multi-depth architectural paper colonnade framing a luminous open glowing arch core. Rich non-monotone 60/30/10 palette anchored in #C9D0C6 and #F6E9D2 with colored shadows #1B2E42 and jewel accents #2F6C73 and #DB9542. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show genuine layered paper thickness and soft graduated backlight glow between every depth plane",
+    "Keep arch geometry crisp, sleek, and adult-architectural"
+  ],
+  "neverRules": [
+    "Never flatten into 2D vector gradients"
+  ],
+  "oklabHueSpreadDeg": 176.89,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

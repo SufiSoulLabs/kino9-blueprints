@@ -1,0 +1,41 @@
+{
+  "id": "083",
+  "slug": "sheer-organza-botanical-shadow",
+  "name": "Sheer Organza & Leaf Shadow",
+  "family": "woven-silk-linen",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Taut sunlit panel of translucent ivory-and-apricot silk organza catching razor-crisp dappled eucalyptus leaf shadows and a faint cobalt-teal color reflection behind",
+  "lighting": "Brilliant golden afternoon backlighting turning translucent silk organza threads into a glowing luminous screen",
+  "framing": "Clean minimalist backlit textile screen with serene open upper organza space and graceful diagonal leaf shadow",
+  "transition": "Soft breeze billowing the sunlit silk organza to unveil a vivid cobalt-and-emerald Act 2 layer behind",
+  "pacingFocus": "Slow poetic botanical shadow sway across glowing silk every 3s, delicate weave shimmer, editorial serif",
+  "worldSummary": "Luminous backlit silk organza screen alive with crisp swaying botanical leaf shadows and subtle apricot-cobalt translucency.",
+  "palette": {
+    "shadow": "#29383C",
+    "base": "#E4D7C8",
+    "highlight": "#F7EFE4",
+    "accent1": "#367E8C",
+    "accent2": "#DE8A52"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Taut sunlit panel of translucent ivory-and-apricot silk organza catching razor-crisp dappled eucalyptus leaf shadows and a faint cobalt-teal color reflection behind. Brilliant golden afternoon backlighting turning translucent silk organza threads into a glowing luminous screen. Clean minimalist backlit textile screen with serene open upper organza space and graceful diagonal leaf shadow. Rich non-monotone 60/30/10 palette anchored in #E4D7C8 and #F7EFE4 with colored shadows #29383C and jewel accents #367E8C and #DE8A52. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Let the delicate translucent silk weave glow visibly in golden backlight",
+    "Keep leaf shadows crisp and graphic against clean sunlit fabric"
+  ],
+  "neverRules": [
+    "Never turn into a generic cluttered bedroom window shot"
+  ],
+  "oklabHueSpreadDeg": 159.34,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

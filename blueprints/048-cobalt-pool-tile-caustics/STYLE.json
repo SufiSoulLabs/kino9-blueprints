@@ -1,0 +1,41 @@
+{
+  "id": "048",
+  "slug": "cobalt-pool-tile-caustics",
+  "name": "Cobalt Tile Pool & Citrus Light",
+  "family": "water-caustics-stone",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Crystal-clear turquoise pool corner lined in crisp square cobalt-and-ivory mosaic tiles with bright sunlit caustic ribbons and a single floating bright orange blossom",
+  "lighting": "High crisp summer sun creating dazzling bright white caustic networks and sparkling azure reflections",
+  "framing": "Graphic geometric corner of crisp underwater tilework with generous bright caustic plane for bold display type",
+  "transition": "Bright caustic wave shimmer expanding cleanly across the cobalt tiles into an Act 2 angle",
+  "pacingFocus": "Vibrant sunlit caustic dance every 3s, geometric tile refraction wobble, bold exhibition headlines",
+  "worldSummary": "Graphic sunlit cobalt-and-ivory pool corner refracting summer sunlight into crisp dancing caustic ribbons.",
+  "palette": {
+    "shadow": "#163866",
+    "base": "#B9D4DC",
+    "highlight": "#F2F5F2",
+    "accent1": "#1E6AB5",
+    "accent2": "#E07D26"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crystal-clear turquoise pool corner lined in crisp square cobalt-and-ivory mosaic tiles with bright sunlit caustic ribbons and a single floating bright orange blossom. High crisp summer sun creating dazzling bright white caustic networks and sparkling azure reflections. Graphic geometric corner of crisp underwater tilework with generous bright caustic plane for bold display type. Rich non-monotone 60/30/10 palette anchored in #B9D4DC and #F2F5F2 with colored shadows #163866 and jewel accents #1E6AB5 and #E07D26. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the geometric tile lines crisp and distorted naturally by clear water ripples",
+    "Use bold T4 poster headlines cleanly aligned to the geometric tile rhythm"
+  ],
+  "neverRules": [
+    "Never make it look like a generic vacation hotel pool ad"
+  ],
+  "oklabHueSpreadDeg": 163.81,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

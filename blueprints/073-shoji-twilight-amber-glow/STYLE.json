@@ -1,0 +1,41 @@
+{
+  "id": "073",
+  "slug": "shoji-twilight-amber-glow",
+  "name": "Blue-Hour Shoji Threshold",
+  "family": "airy-twilight-lantern",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Half-open pale cypress-and-washi sliding shoji door looking onto a serene pastel cobalt-blue twilight veranda while warm saffron interior light illuminates the translucent rice paper",
+  "lighting": "Crisp poetic split between cool luminous blue-hour twilight outside and warm glowing honey-amber washi paper inside",
+  "framing": "Clean geometric vertical split: glowing warm paper lattice left, airy pastel dusk sky right",
+  "transition": "Shoji panel sliding smoothly sideways to open full airy pastel dusk view in Act 2",
+  "pacingFocus": "Gentle shoji screen glide every 3s, warm-vs-cool luminance pulse, crisp serif typography on calm plane",
+  "worldSummary": "Architectural blue-hour threshold contrasting warm honey-lit translucent washi shoji panels against luminous pastel cobalt dusk.",
+  "palette": {
+    "shadow": "#202D48",
+    "base": "#C8C6CC",
+    "highlight": "#F5E5CC",
+    "accent1": "#4C7BB5",
+    "accent2": "#E3A342"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Half-open pale cypress-and-washi sliding shoji door looking onto a serene pastel cobalt-blue twilight veranda while warm saffron interior light illuminates the translucent rice paper. Crisp poetic split between cool luminous blue-hour twilight outside and warm glowing honey-amber washi paper inside. Clean geometric vertical split: glowing warm paper lattice left, airy pastel dusk sky right. Rich non-monotone 60/30/10 palette anchored in #C8C6CC and #F5E5CC with colored shadows #202D48 and jewel accents #4C7BB5 and #E3A342. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep timber frames pale natural cypress rather than heavy dark mahogany",
+    "Highlight genuine translucent paper fiber warmth against airy blue twilight"
+  ],
+  "neverRules": [
+    "Never crush interior corners into murky pitch-black voids"
+  ],
+  "oklabHueSpreadDeg": 179.74,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

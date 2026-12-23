@@ -1,0 +1,41 @@
+{
+  "id": "017",
+  "slug": "botanical-petal-grid",
+  "name": "Botanical Specimen Index",
+  "family": "paper-vellum-flatlay",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Four neatly spaced pressed Mediterranean petals (crimson poppy, saffron marigold, cobalt delphinium, sage leaf) mounted with thin translucent rice-paper hinges on ivory bristol",
+  "lighting": "Even crisp gallery sunlight casting subtle 1mm hinge shadows across matte museum board",
+  "framing": "Structured 2×2 lower specimen grid leaving the entire upper third calm untouched cream board",
+  "transition": "Translucent rice-paper tissue veil sweeping downward to reveal a single macro hero petal",
+  "pacingFocus": "Sequential highlight focus moving across each specimen every 3s with crisp paper-strip captions",
+  "worldSummary": "Crisp museum herbarium plate displaying four jewel-bright pressed petals hinged cleanly with translucent tissue on warm cream board.",
+  "palette": {
+    "shadow": "#292B2F",
+    "base": "#E6E0D3",
+    "highlight": "#F6F2E8",
+    "accent1": "#C4343B",
+    "accent2": "#2C5CA6"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Four neatly spaced pressed Mediterranean petals (crimson poppy, saffron marigold, cobalt delphinium, sage leaf) mounted with thin translucent rice-paper hinges on ivory bristol. Even crisp gallery sunlight casting subtle 1mm hinge shadows across matte museum board. Structured 2×2 lower specimen grid leaving the entire upper third calm untouched cream board. Rich non-monotone 60/30/10 palette anchored in #E6E0D3 and #F6F2E8 with colored shadows #292B2F and jewel accents #C4343B and #2C5CA6. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Maintain strict Swiss-grid spacing and identical translucent hinge craft across all 4 petals",
+    "Keep upper third empty for clean T5 paper-strip title cards"
+  ],
+  "neverRules": [
+    "Never scatter petals randomly or crowd the corners"
+  ],
+  "oklabHueSpreadDeg": 124.16,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

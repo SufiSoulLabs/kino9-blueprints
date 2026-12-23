@@ -1,0 +1,41 @@
+{
+  "id": "076",
+  "slug": "terracotta-roof-pastel-dusk",
+  "name": "Pastel Dusk Cloister Parapet",
+  "family": "airy-twilight-lantern",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Minimalist clean pale-terracotta and cream architectural parapet meeting a vast luminous turquoise-to-coral-pink sunset sky with a crisp glowing warm-white crescent moon",
+  "lighting": "Pure luminous golden-to-pastel dusk sky glow casting soft warm-lavender highlights across smooth clean stone",
+  "framing": "Clean minimalist 70/30 sky-to-architecture split providing expansive luminous pastel canvas for bold poster display",
+  "transition": "Slow vertical tilt gliding cleanly from glowing turquoise-coral sky down to warm illuminated cloister arches",
+  "pacingFocus": "Smooth pastel sunset hue progression every 3s, crisp architectural silhouette push, bold upper typography",
+  "worldSummary": "Expansive minimalist twilight parapet framing a radiant turquoise-to-coral sky and crisp crescent moon over spotless cream stonework.",
+  "palette": {
+    "shadow": "#283044",
+    "base": "#D8C2BC",
+    "highlight": "#F6E2D4",
+    "accent1": "#3E89A6",
+    "accent2": "#E3846C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Minimalist clean pale-terracotta and cream architectural parapet meeting a vast luminous turquoise-to-coral-pink sunset sky with a crisp glowing warm-white crescent moon. Pure luminous golden-to-pastel dusk sky glow casting soft warm-lavender highlights across smooth clean stone. Clean minimalist 70/30 sky-to-architecture split providing expansive luminous pastel canvas for bold poster display. Rich non-monotone 60/30/10 palette anchored in #D8C2BC and #F6E2D4 with colored shadows #283044 and jewel accents #3E89A6 and #E3846C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the pastel twilight sky spacious (65%+) and genuinely luminous",
+    "Use clean architectural lines without distracting telephone wires or buildings"
+  ],
+  "neverRules": [
+    "Never drift into roadside Americana or asphalt parking lots"
+  ],
+  "oklabHueSpreadDeg": 168.67,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

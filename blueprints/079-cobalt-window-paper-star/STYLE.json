@@ -1,0 +1,41 @@
+{
+  "id": "079",
+  "slug": "cobalt-window-paper-star",
+  "name": "Twilight Window & Paper Fold",
+  "family": "airy-twilight-lantern",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Minimalist recessed cream plaster window opening onto a glowing indigo-to-apricot twilight sky with a single crisp geometric folded white cotton-paper lantern glowing warm gold inside",
+  "lighting": "Soft glowing saffron light radiating through crisp folded geometric paper creases against luminous pastel-cobalt sky",
+  "framing": "Clean architectural window frame with generous glowing twilight sky and crisp tactile paper-strip captions",
+  "transition": "Warm lantern fold glow expanding smoothly as sky deepens into luminous sapphire Act 2",
+  "pacingFocus": "Subtle geometric lantern glow breath every 3s, smooth twilight sky shift, crisp cream paper-strip titles",
+  "worldSummary": "Minimalist twilight window framing a luminous indigo-apricot sky and a crisp geometric folded cotton-paper lantern.",
+  "palette": {
+    "shadow": "#212D4A",
+    "base": "#C4BCC4",
+    "highlight": "#F5E4CC",
+    "accent1": "#426FA8",
+    "accent2": "#E3A648"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Minimalist recessed cream plaster window opening onto a glowing indigo-to-apricot twilight sky with a single crisp geometric folded white cotton-paper lantern glowing warm gold inside. Soft glowing saffron light radiating through crisp folded geometric paper creases against luminous pastel-cobalt sky. Clean architectural window frame with generous glowing twilight sky and crisp tactile paper-strip captions. Rich non-monotone 60/30/10 palette anchored in #C4BCC4 and #F5E4CC with colored shadows #212D4A and jewel accents #426FA8 and #E3A648. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the folded paper lantern crisp, geometric, and minimalist — zero cutesy stars",
+    "Maintain airy luminous colored twilight shadows across the smooth plaster frame"
+  ],
+  "neverRules": [
+    "Never darken into heavy night-room shadows"
+  ],
+  "oklabHueSpreadDeg": 179.96,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "081",
+  "slug": "sunlit-raw-linen-silk-band",
+  "name": "Raw Linen & Dyed Silk Band",
+  "family": "woven-silk-linen",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Spotless warm cream handwoven raw linen canvas crossed cleanly by two flat parallel hand-dyed raw silk ribbons in vivid cobalt blue and vermilion under golden afternoon window light",
+  "lighting": "Warm angled late-afternoon sunlight raking across crisp woven linen slubs and glowing translucent raw silk sheen",
+  "framing": "Overhead editorial textile canvas with bold diagonal ribbon geometry and generous sunlit cream linen top half",
+  "transition": "Cobalt-and-vermilion silk band drifting smoothly sideways across sunlit linen to reveal Act 2 weave",
+  "pacingFocus": "Slow diagonal window-light sweep every 3s, raw silk sheen ripple, poised editorial serif headlines",
+  "worldSummary": "Tactile sunlit handloom flat-lay contrasting warm raw cream linen against crisp cobalt and vermilion hand-dyed silk ribbons.",
+  "palette": {
+    "shadow": "#22324A",
+    "base": "#DFD6C7",
+    "highlight": "#F5EFE4",
+    "accent1": "#28589C",
+    "accent2": "#D6563E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Spotless warm cream handwoven raw linen canvas crossed cleanly by two flat parallel hand-dyed raw silk ribbons in vivid cobalt blue and vermilion under golden afternoon window light. Warm angled late-afternoon sunlight raking across crisp woven linen slubs and glowing translucent raw silk sheen. Overhead editorial textile canvas with bold diagonal ribbon geometry and generous sunlit cream linen top half. Rich non-monotone 60/30/10 palette anchored in #DFD6C7 and #F5EFE4 with colored shadows #22324A and jewel accents #28589C and #D6563E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the textile layout crisp and graphic as an editorial design canvas (no cluttered coffee cups)",
+    "Show real woven linen slub grain and luminous natural silk sheen"
+  ],
+  "neverRules": [
+    "Never fray or distress the fabric into ragged grunge"
+  ],
+  "oklabHueSpreadDeg": 134.98,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "008",
+  "slug": "riso-editorial-collage",
+  "name": "Riso Editorial Collage",
+  "family": "sunprint-riso-collage",
+  "typography": "T4",
+  "anchorImage": "008-riso-editorial-collage.jpg",
+  "medium": "Warm sunlit cream cotton card with cobalt Risograph halftone marble arch, torn vermilion leaf cutout, and translucent saffron tape",
+  "lighting": "Clean directional morning studio daylight casting crisp 2mm physical drop shadows beneath every cut paper layer",
+  "framing": "Centered museum-poster collage card on pale studio tabletop with generous top cream headline margin",
+  "transition": "Crisp paper slip peel revealing a fresh two-ink Risograph graphic plate beneath",
+  "pacingFocus": "Two-ink registration micro-shift, torn cutout settle, translucent tape sheen sweep every 3s",
+  "worldSummary": "Crisp Criterion-grade tactile Risograph collage pairing cobalt halftone marble, torn vermilion leaf, and golden tape on sunlit rag card.",
+  "palette": {
+    "shadow": "#223C63",
+    "base": "#E2DDD2",
+    "highlight": "#F4EFE4",
+    "accent1": "#3264A8",
+    "accent2": "#DF5D44"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Warm sunlit cream cotton card with cobalt Risograph halftone marble arch, torn vermilion leaf cutout, and translucent saffron tape. Clean directional morning studio daylight casting crisp 2mm physical drop shadows beneath every cut paper layer. Centered museum-poster collage card on pale studio tabletop with generous top cream headline margin. Rich non-monotone 60/30/10 palette anchored in #E2DDD2 and #F4EFE4 with colored shadows #223C63 and jewel accents #3264A8 and #DF5D44. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep physical paper shadow depth crisp (2–3mm) and upper margin wide open for bold poster display",
+    "Use authentic halftone dot texture inside the cobalt print pass"
+  ],
+  "neverRules": [
+    "Never clutter the card with more than 3 cut elements"
+  ],
+  "oklabHueSpreadDeg": 135.97,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

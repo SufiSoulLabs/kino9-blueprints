@@ -1,0 +1,41 @@
+{
+  "id": "069",
+  "slug": "celadon-coral-wet-bloom",
+  "name": "Celadon & Coral Wet-Edge Wash",
+  "family": "ink-wash-gold-washi",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Crisp handmade archival rag paper hosting delicate overlapping translucent washes of luminous celadon green, warm coral-apricot, and soft Prussian-blue outlines",
+  "lighting": "Bright airy daylight highlighting clean cold-press watercolor valleys and luminous pigment transparency",
+  "framing": "Balanced poetic fine-art layout with calm upper diagonal cream expanse and crisp lower botanical-abstract wash",
+  "transition": "Translucent coral-and-celadon watercolor tide blooming cleanly into Act 2 framing",
+  "pacingFocus": "Gentle translucent color overlap shift every 3s, crisp paper fiber light, refined serif headlines",
+  "worldSummary": "Airy translucent watercolor canvas uniting celadon green, coral-apricot, and Prussian-blue accents on sunlit cold-press rag.",
+  "palette": {
+    "shadow": "#1E3D4B",
+    "base": "#E2DFD6",
+    "highlight": "#F7F4EC",
+    "accent1": "#3A8C7A",
+    "accent2": "#E07258"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crisp handmade archival rag paper hosting delicate overlapping translucent washes of luminous celadon green, warm coral-apricot, and soft Prussian-blue outlines. Bright airy daylight highlighting clean cold-press watercolor valleys and luminous pigment transparency. Balanced poetic fine-art layout with calm upper diagonal cream expanse and crisp lower botanical-abstract wash. Rich non-monotone 60/30/10 palette anchored in #E2DFD6 and #F7F4EC with colored shadows #1E3D4B and jewel accents #3A8C7A and #E07258. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep every wash transparent enough that the luminous cream rag glows straight through",
+    "Maintain clear negative space so typography breathes effortlessly"
+  ],
+  "neverRules": [
+    "Never overwork layers into dull brownish mud"
+  ],
+  "oklabHueSpreadDeg": 165.2,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

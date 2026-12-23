@@ -1,0 +1,41 @@
+{
+  "id": "074",
+  "slug": "lavender-plaster-paper-moon",
+  "name": "Lavender Arch & Paper Lantern",
+  "family": "airy-twilight-lantern",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Clean smooth pale-lavender plaster veranda doorway framed against a luminous soft-turquoise and warm-peach twilight sky with a single cylindrical warm cream washi pendant glowing softly",
+  "lighting": "Even airy pastel dusk atmosphere accented by a soft golden-cream luminous lantern halo",
+  "framing": "Symmetrical clean arched threshold with serene turquoise-peach gradient sky in upper center",
+  "transition": "Warm glowing lantern dimming gently as luminous twilight deepens into glowing indigo Act 2",
+  "pacingFocus": "Subtle dusk gradient transition every 3s, warm pendant glow breath, editorial serif headlines",
+  "worldSummary": "Serene lavender-plaster architectural doorway framing a luminous turquoise-and-peach twilight sky and glowing cylindrical washi lantern.",
+  "palette": {
+    "shadow": "#2A304A",
+    "base": "#C6BFD0",
+    "highlight": "#F3E2D2",
+    "accent1": "#478FA6",
+    "accent2": "#E6AC56"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean smooth pale-lavender plaster veranda doorway framed against a luminous soft-turquoise and warm-peach twilight sky with a single cylindrical warm cream washi pendant glowing softly. Even airy pastel dusk atmosphere accented by a soft golden-cream luminous lantern halo. Symmetrical clean arched threshold with serene turquoise-peach gradient sky in upper center. Rich non-monotone 60/30/10 palette anchored in #C6BFD0 and #F3E2D2 with colored shadows #2A304A and jewel accents #478FA6 and #E6AC56. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Use a clean cylindrical paper lantern (never a brass armillary globe) for refined modern calm",
+    "Preserve airy pastel transparency across plaster and sky"
+  ],
+  "neverRules": [
+    "Never let shadows turn muddy brown"
+  ],
+  "oklabHueSpreadDeg": 161.49,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

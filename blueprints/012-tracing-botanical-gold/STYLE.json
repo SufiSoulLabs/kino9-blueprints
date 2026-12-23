@@ -1,0 +1,41 @@
+{
+  "id": "012",
+  "slug": "tracing-botanical-gold",
+  "name": "Tracing Paper & Botanical Etching",
+  "family": "paper-vellum-flatlay",
+  "typography": "T1",
+  "anchorImage": "012-tracing-botanical-gold.jpg",
+  "medium": "Crisp translucent pale-sage tracing paper layered over a cobalt-blue botanical line etching on ivory cotton rag, pinned with a tiny 24k gold-leaf semicircle",
+  "lighting": "Diagonal warm studio sunlight beams casting soft angled architectural shadows across layered matte paper",
+  "framing": "Overhead flat-lay tilted slightly on sunlit cream rag paper with serene open upper-right breathing space",
+  "transition": "Translucent tracing sheet sliding gently to align a fresh cobalt etching plate underneath",
+  "pacingFocus": "Soft diagonal shadow drift every 3s, gold semicircle glint, delicate tracing-paper transparency shift",
+  "worldSummary": "Refined architectural-botanical flat-lay pairing cobalt line etching, sage tracing paper, and a gleaming gold-leaf semicircle.",
+  "palette": {
+    "shadow": "#1F3D68",
+    "base": "#D8D9CF",
+    "highlight": "#F2ECE0",
+    "accent1": "#2A5A9E",
+    "accent2": "#B69142"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crisp translucent pale-sage tracing paper layered over a cobalt-blue botanical line etching on ivory cotton rag, pinned with a tiny 24k gold-leaf semicircle. Diagonal warm studio sunlight beams casting soft angled architectural shadows across layered matte paper. Overhead flat-lay tilted slightly on sunlit cream rag paper with serene open upper-right breathing space. Rich non-monotone 60/30/10 palette anchored in #D8D9CF and #F2ECE0 with colored shadows #1F3D68 and jewel accents #2A5A9E and #B69142. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the cobalt etching lines fine and delicate beneath the soft sage tracing overlay",
+    "Leave the upper third clean sunlit cream rag for magazine-serif headlines"
+  ],
+  "neverRules": [
+    "Never add fake typewriter metadata or cluttered stationery props"
+  ],
+  "oklabHueSpreadDeg": 173.62,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

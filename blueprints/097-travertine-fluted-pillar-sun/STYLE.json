@@ -1,0 +1,41 @@
+{
+  "id": "097",
+  "slug": "travertine-fluted-pillar-sun",
+  "name": "Fluted Travertine & Cobalt Sky",
+  "family": "daylight-noir-shadow",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Close architectural study of smooth sunlit vertically fluted pale travertine stone columns carving rhythmic parallel light-and-shadow channels against a razor-crisp wedge of vivid cobalt sky",
+  "lighting": "Strong lateral golden morning sunlight illuminating every curved stone flute edge in warm amber while grooves hold cool slate-blue shadows",
+  "framing": "Bold rhythmic vertical architectural flutes on left two-thirds meeting clean vivid cobalt sky slice at upper right",
+  "transition": "Smooth lateral glide across crisp fluted stone channels revealing an sunlit arched Act 2 loggia",
+  "pacingFocus": "Rhythmic light-and-shadow flute glide every 3s, crisp cobalt sky contrast, bold poster display headlines",
+  "worldSummary": "Sculptural daylight-noir study pairing sunlit vertically fluted pale travertine grooves against a crisp wedge of vivid cobalt sky.",
+  "palette": {
+    "shadow": "#1E324E",
+    "base": "#DFD6C6",
+    "highlight": "#F6EFE2",
+    "accent1": "#2260AD",
+    "accent2": "#D49238"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Close architectural study of smooth sunlit vertically fluted pale travertine stone columns carving rhythmic parallel light-and-shadow channels against a razor-crisp wedge of vivid cobalt sky. Strong lateral golden morning sunlight illuminating every curved stone flute edge in warm amber while grooves hold cool slate-blue shadows. Bold rhythmic vertical architectural flutes on left two-thirds meeting clean vivid cobalt sky slice at upper right. Rich non-monotone 60/30/10 palette anchored in #DFD6C6 and #F6EFE2 with colored shadows #1E324E and jewel accents #2260AD and #D49238. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the vertical stone flutes crisp, smooth, and rhythmically lit with warm-vs-cool contrast",
+    "Contrast pale sunlit stone against deep clear cobalt sky for bold graphic impact"
+  ],
+  "neverRules": [
+    "Never weather or crack the columns into ruins"
+  ],
+  "oklabHueSpreadDeg": 174.91,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

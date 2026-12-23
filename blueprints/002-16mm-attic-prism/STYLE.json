@@ -1,0 +1,41 @@
+{
+  "id": "002",
+  "slug": "16mm-attic-prism",
+  "name": "16mm Attic Prism",
+  "family": "paper-vellum-flatlay",
+  "typography": "T1",
+  "anchorImage": "002-16mm-attic-prism.jpg",
+  "medium": "Stretched raw cream linen canvas on cedar molding, single pressed crimson dahlia taped with translucent archival tape",
+  "lighting": "Diagonal warm marigold-and-violet rainbow prism light beam cutting through glowing studio dust motes",
+  "framing": "Angled gallery-wall raw linen plane with single botanical centerpiece and ample open breathing room",
+  "transition": "Slow diagonal prism beam sweep illuminating a fresh pinned botanical plate",
+  "pacingFocus": "Prism dispersion drift, floating sunlit dust motes, gentle macro rack-focus to archival tape",
+  "worldSummary": "Poetic A24 indie studio linen canvas cut by a diagonal rainbow sunbeam illuminating a single pressed crimson dahlia.",
+  "palette": {
+    "shadow": "#2B1C14",
+    "base": "#C9BCAA",
+    "highlight": "#EFE5D6",
+    "accent1": "#9E2A33",
+    "accent2": "#D89A52"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Stretched raw cream linen canvas on cedar molding, single pressed crimson dahlia taped with translucent archival tape. Diagonal warm marigold-and-violet rainbow prism light beam cutting through glowing studio dust motes. Angled gallery-wall raw linen plane with single botanical centerpiece and ample open breathing room. Rich non-monotone 60/30/10 palette anchored in #C9BCAA and #EFE5D6 with colored shadows #2B1C14 and jewel accents #9E2A33 and #D89A52. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Preserve generous untouched cream linen around the hero flower for clean editorial serif lines",
+    "Keep dust motes delicate and motivated strictly inside the diagonal light shaft"
+  ],
+  "neverRules": [
+    "Never crowd Scene 1 with multiple flowers or competing props"
+  ],
+  "oklabHueSpreadDeg": 47.15,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

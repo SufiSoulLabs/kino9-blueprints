@@ -1,0 +1,41 @@
+{
+  "id": "082",
+  "slug": "shibori-indigo-pleat-sunlight",
+  "name": "Shibori Pleated Indigo Linen",
+  "family": "woven-silk-linen",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Authentic Japanese arashi-shibori hand-dyed crisp ivory and deep Prussian-indigo pleated cotton fabric paired with a thin warm saffron woven selvedge border",
+  "lighting": "Crisp side-raking morning sunlight sculpting delicate geometric pleated fabric folds and casting clean parallel shadows",
+  "framing": "Graphic architectural textile plane with clean rhythmic pleats and vibrant saffron edge accent",
+  "transition": "Pleated indigo textile unfolding smoothly like an accordion into a sunlit Act 2 shibori pattern",
+  "pacingFocus": "Raking sunlight fold sweep every 3s, subtle accordion pleat shift, bold poster display headlines",
+  "worldSummary": "Crisp sculptural Japanese shibori indigo-and-ivory pleated linen energized by raking daylight and a warm saffron woven border.",
+  "palette": {
+    "shadow": "#152A4A",
+    "base": "#DFDAD0",
+    "highlight": "#F6F2EA",
+    "accent1": "#1E5294",
+    "accent2": "#D89A2E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Authentic Japanese arashi-shibori hand-dyed crisp ivory and deep Prussian-indigo pleated cotton fabric paired with a thin warm saffron woven selvedge border. Crisp side-raking morning sunlight sculpting delicate geometric pleated fabric folds and casting clean parallel shadows. Graphic architectural textile plane with clean rhythmic pleats and vibrant saffron edge accent. Rich non-monotone 60/30/10 palette anchored in #DFDAD0 and #F6F2EA with colored shadows #152A4A and jewel accents #1E5294 and #D89A2E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Include warm saffron selvedge accent and crisp sunlight so indigo-and-white stays rich and non-monotone",
+    "Showcase real folded fabric architecture with sharp light/shadow rhythm"
+  ],
+  "neverRules": [
+    "Never look like messy tie-dye hippie fabric"
+  ],
+  "oklabHueSpreadDeg": 179.75,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

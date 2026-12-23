@@ -1,0 +1,41 @@
+{
+  "id": "060",
+  "slug": "cutpaper-botanical-herbarium-box",
+  "name": "Layered Paper Citrus Grove",
+  "family": "cut-paper-shadowbox",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Multi-plane backlit matte paper diorama of sculpted emerald citrus branches and glowing translucent tangerine-paper fruit framed inside a crisp cream theatre border",
+  "lighting": "Soft golden backlight shining through translucent tangerine and pale-cream paper layers while emerald leaves cast crisp shadows",
+  "framing": "Museum shadowbox framing with generous luminous cream backlit sky in upper third for paper-strip captions",
+  "transition": "Foreground paper branch gently gliding out of frame to reveal a bright sunlit Act 2 grove",
+  "pacingFocus": "Gentle multi-plane parallax sway every 3s, warm backlit citrus glow, tactile cream paper-strip captions",
+  "worldSummary": "Tactile 3D backlit paper diorama where translucent glowing tangerine fruit and emerald cut-paper leaves float inside a crisp theatre frame.",
+  "palette": {
+    "shadow": "#193B30",
+    "base": "#BFD0C2",
+    "highlight": "#F7EEDB",
+    "accent1": "#E07D24",
+    "accent2": "#2B785A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Multi-plane backlit matte paper diorama of sculpted emerald citrus branches and glowing translucent tangerine-paper fruit framed inside a crisp cream theatre border. Soft golden backlight shining through translucent tangerine and pale-cream paper layers while emerald leaves cast crisp shadows. Museum shadowbox framing with generous luminous cream backlit sky in upper third for paper-strip captions. Rich non-monotone 60/30/10 palette anchored in #BFD0C2 and #F7EEDB with colored shadows #193B30 and jewel accents #E07D24 and #2B785A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Let tangerine cutouts glow genuinely like translucent backlit colored tissue",
+    "Preserve clean cream backlit breathing space in upper third"
+  ],
+  "neverRules": [
+    "Never look like a children's pop-up picture book"
+  ],
+  "oklabHueSpreadDeg": 113.54,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

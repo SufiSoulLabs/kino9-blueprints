@@ -1,0 +1,41 @@
+{
+  "id": "096",
+  "slug": "arched-window-citrus-shadow",
+  "name": "Arched Window & Botanical Shadow",
+  "family": "daylight-noir-shadow",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Clean sunlit ivory plaster interior wall painted with a crisp arched window projection containing the delicate moving shadow of a sunlit orange-tree branch and subtle rainbow window-bevel edge",
+  "lighting": "Warm golden late-afternoon window sunlight projecting crisp arched light, delicate leaf shadows, and subtle prism bevel glow",
+  "framing": "Poetic minimalist sunlit plaster wall where the projected arched window of light IS the entire architectural frame",
+  "transition": "Projected sunlit window arch drifting smoothly across the plaster into a warmer golden-hour Act 2",
+  "pacingFocus": "Slow poetic window-light drift every 3s, swaying branch shadow, delicate prism edge shimmer",
+  "worldSummary": "Poetic minimalist daylight-noir wall canvas painted purely by a glowing projected arched window light and swaying citrus branch shadows.",
+  "palette": {
+    "shadow": "#2D3242",
+    "base": "#DFD7C8",
+    "highlight": "#F7EFE0",
+    "accent1": "#D98A36",
+    "accent2": "#3E709C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean sunlit ivory plaster interior wall painted with a crisp arched window projection containing the delicate moving shadow of a sunlit orange-tree branch and subtle rainbow window-bevel edge. Warm golden late-afternoon window sunlight projecting crisp arched light, delicate leaf shadows, and subtle prism bevel glow. Poetic minimalist sunlit plaster wall where the projected arched window of light IS the entire architectural frame. Rich non-monotone 60/30/10 palette anchored in #DFD7C8 and #F7EFE0 with colored shadows #2D3242 and jewel accents #D98A36 and #3E709C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Make the crisp projected light arch and delicate swaying branch shadow feel genuinely magical",
+    "Include subtle warm-to-cool prism edge dispersion along the window bevel light"
+  ],
+  "neverRules": [
+    "Never add furniture, frames, or room clutter around the projected light"
+  ],
+  "oklabHueSpreadDeg": 176.5,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

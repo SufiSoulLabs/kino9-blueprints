@@ -1,0 +1,41 @@
+{
+  "id": "047",
+  "slug": "tidepool-limestone-ribs",
+  "name": "Tide-Pool Limestone Ribs",
+  "family": "water-caustics-stone",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Sun-bleached coastal limestone strata submerged beneath inches of crystal cobalt-and-aquamarine seawater with sparkling golden sunlight webs and a single coral shell fragment",
+  "lighting": "Bright coastal afternoon sun projecting lacy caustic light across sculpted natural pale stone ridges",
+  "framing": "Diagonal natural stone ribs leading the eye cleanly across crystal shallow water with calm upper reflection zone",
+  "transition": "Gentle clear tide wash gliding smoothly over the limestone ribs into Act 2 macro water glint",
+  "pacingFocus": "Continuous lacy caustic drift every 3s, subtle tidal swell sheen, whispered cinema captions",
+  "worldSummary": "Crystal shallow coastal limestone carved by natural water ribs and luminous golden-turquoise sunlight caustics.",
+  "palette": {
+    "shadow": "#1C4252",
+    "base": "#C7D2CE",
+    "highlight": "#EFF3EE",
+    "accent1": "#24879E",
+    "accent2": "#D46E52"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Sun-bleached coastal limestone strata submerged beneath inches of crystal cobalt-and-aquamarine seawater with sparkling golden sunlight webs and a single coral shell fragment. Bright coastal afternoon sun projecting lacy caustic light across sculpted natural pale stone ridges. Diagonal natural stone ribs leading the eye cleanly across crystal shallow water with calm upper reflection zone. Rich non-monotone 60/30/10 palette anchored in #C7D2CE and #EFF3EE with colored shadows #1C4252 and jewel accents #24879E and #D46E52. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep submerged stone crisp and readable beneath ultra-clear turquoise-cobalt water",
+    "Balance natural turquoise water with warm sunlit stone and tiny coral accent"
+  ],
+  "neverRules": [
+    "Never clutter with messy seaweed piles or dark murky shadows"
+  ],
+  "oklabHueSpreadDeg": 178.97,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

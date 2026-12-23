@@ -1,0 +1,41 @@
+{
+  "id": "090",
+  "slug": "woven-raffia-travertine-light",
+  "name": "Sunlit Woven Raffia & Cobalt",
+  "family": "woven-silk-linen",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Clean architectural flat-woven natural pale-ochre raffia mat inlaid with crisp narrow geometric bands of deep cobalt and terracotta wool thread under warm sunlit shadows",
+  "lighting": "Crisp afternoon sunlight casting elongated diagonal window-shutter shadows across rhythmic woven natural fibers",
+  "framing": "Overhead tactile geometric weave surface paired with crisp diagonal sunlit bands and cream paper-strip captions",
+  "transition": "Traveling diagonal shutter light sweeping cleanly across the raffia bands into Act 2 close-up",
+  "pacingFocus": "Slow architectural shutter-shadow glide every 3s, warm natural fiber glint, crisp paper-strip titles",
+  "worldSummary": "Sunlit architectural flat-woven raffia canvas inlaid with crisp cobalt and terracotta bands under clean diagonal shutter shadows.",
+  "palette": {
+    "shadow": "#203048",
+    "base": "#DACCB4",
+    "highlight": "#F4ECE0",
+    "accent1": "#22559C",
+    "accent2": "#C85A3A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean architectural flat-woven natural pale-ochre raffia mat inlaid with crisp narrow geometric bands of deep cobalt and terracotta wool thread under warm sunlit shadows. Crisp afternoon sunlight casting elongated diagonal window-shutter shadows across rhythmic woven natural fibers. Overhead tactile geometric weave surface paired with crisp diagonal sunlit bands and cream paper-strip captions. Rich non-monotone 60/30/10 palette anchored in #DACCB4 and #F4ECE0 with colored shadows #203048 and jewel accents #22559C and #C85A3A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep woven raffia crisp, modern, and tight-grained with clean architectural sunlight",
+    "Use T5 cream paper-strip labels for razor-sharp readability over textured weave"
+  ],
+  "neverRules": [
+    "Never let fibers look shaggy, frayed, or rustic-cluttered"
+  ],
+  "oklabHueSpreadDeg": 177.03,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

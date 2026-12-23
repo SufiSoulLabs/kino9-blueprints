@@ -1,0 +1,41 @@
+{
+  "id": "053",
+  "slug": "sunken-saffron-mosaic-pool",
+  "name": "Sunken Saffron & Cobalt Basin",
+  "family": "water-caustics-stone",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Shallow sunlit courtyard reflection basin whose submerged floor features crisp cobalt and saffron geometric mosaic bands refracted into gentle wavy optical lines",
+  "lighting": "Direct luminous midday sun creating sparkling white caustic highlights across wavering geometric bands below",
+  "framing": "Overhead graphic water canvas where submerged geometric stripes gently ripple across the entire frame",
+  "transition": "Gentle surface wave sweeping diagonally to snap submerged geometric lines into a new Act 2 motif",
+  "pacingFocus": "Hypnotic slow optical refraction wave every 3s, dazzling white surface sparkle, bold display headlines",
+  "worldSummary": "Graphic underwater mosaic canvas where clear sunlit water ripples crisp cobalt-and-saffron geometric tilework into living optical art.",
+  "palette": {
+    "shadow": "#1A355C",
+    "base": "#CFD7D8",
+    "highlight": "#F4F1E8",
+    "accent1": "#235CA8",
+    "accent2": "#DB9626"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Shallow sunlit courtyard reflection basin whose submerged floor features crisp cobalt and saffron geometric mosaic bands refracted into gentle wavy optical lines. Direct luminous midday sun creating sparkling white caustic highlights across wavering geometric bands below. Overhead graphic water canvas where submerged geometric stripes gently ripple across the entire frame. Rich non-monotone 60/30/10 palette anchored in #CFD7D8 and #F4F1E8 with colored shadows #1A355C and jewel accents #235CA8 and #DB9626. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the submerged mosaic geometry bold, rhythmic, and clearly legible through sparkling water",
+    "Contrast warm saffron bands against cool cobalt and crisp bright white caustics"
+  ],
+  "neverRules": [
+    "Never let ripples blur the mosaic into muddy mush"
+  ],
+  "oklabHueSpreadDeg": 176.5,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

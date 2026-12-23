@@ -1,0 +1,41 @@
+{
+  "id": "066",
+  "slug": "gouache-terracotta-cobalt-band",
+  "name": "Sunlit Gouache Horizon Band",
+  "family": "ink-wash-gold-washi",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Matte velvety hand-brushed gouache paint on heavy cream cotton rag: two clean horizontal architectural color bands of vibrant cobalt and warm vermilion-terracotta with crisp visible brush edges",
+  "lighting": "Even crisp daylight revealing opaque velvety gouache pigment texture against warm uncoated cotton fiber",
+  "framing": "Bold exhibition-poster graphic composition with open cream top third and crisp two-band lower color field",
+  "transition": "Clean wide flat-brush gouache stroke sweeping horizontally across the frame to paint Act 2",
+  "pacingFocus": "Crisp horizontal brushstroke reveal every 3s, matte pigment texture focus, bold two-color display type",
+  "worldSummary": "Clean velvety hand-brushed gouache editorial canvas pairing bold cobalt and vermilion-terracotta pigment bands on heavy cream rag.",
+  "palette": {
+    "shadow": "#1B3158",
+    "base": "#E5DED1",
+    "highlight": "#F7F2E8",
+    "accent1": "#2258A8",
+    "accent2": "#D45638"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Matte velvety hand-brushed gouache paint on heavy cream cotton rag: two clean horizontal architectural color bands of vibrant cobalt and warm vermilion-terracotta with crisp visible brush edges. Even crisp daylight revealing opaque velvety gouache pigment texture against warm uncoated cotton fiber. Bold exhibition-poster graphic composition with open cream top third and crisp two-band lower color field. Rich non-monotone 60/30/10 palette anchored in #E5DED1 and #F7F2E8 with colored shadows #1B3158 and jewel accents #2258A8 and #D45638. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show honest hand-brushed gouache dry-brush end strokes rather than flat computer rectangles",
+    "Leave wide clean cream rag at top for bold T4 museum poster headlines"
+  ],
+  "neverRules": [
+    "Never turn into thick chaotic impasto smears"
+  ],
+  "oklabHueSpreadDeg": 136.16,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

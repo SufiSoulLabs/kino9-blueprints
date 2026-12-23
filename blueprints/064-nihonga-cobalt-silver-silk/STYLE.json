@@ -1,0 +1,41 @@
+{
+  "id": "064",
+  "slug": "nihonga-cobalt-silver-silk",
+  "name": "Nihonga Cobalt & Silver Silk",
+  "family": "ink-wash-gold-washi",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Stretched raw cream silk painting board washed softly with translucent mineral ultramarine-cobalt mist, warm peach horizon tint, and delicate matte silver-leaf dust",
+  "lighting": "Airy diffused gallery daylight bringing out subtle silk weave luster and delicate silver shimmer",
+  "framing": "Minimalist horizontal silk canvas with expansive luminous pale upper field and serene lower mist band",
+  "transition": "Soft horizontal silk-wash dissolve gliding smoothly into a deeper indigo Act 2 horizon",
+  "pacingFocus": "Gentle atmospheric mist drift every 3s, delicate silver-leaf sheen catch, whispered cinema captions",
+  "worldSummary": "Poetic Nihonga mineral wash on stretched raw silk blending luminous cobalt mist, warm peach tint, and fine silver leaf.",
+  "palette": {
+    "shadow": "#19345C",
+    "base": "#E2DCD2",
+    "highlight": "#F6F1E9",
+    "accent1": "#2865A8",
+    "accent2": "#DF966E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Stretched raw cream silk painting board washed softly with translucent mineral ultramarine-cobalt mist, warm peach horizon tint, and delicate matte silver-leaf dust. Airy diffused gallery daylight bringing out subtle silk weave luster and delicate silver shimmer. Minimalist horizontal silk canvas with expansive luminous pale upper field and serene lower mist band. Rich non-monotone 60/30/10 palette anchored in #E2DCD2 and #F6F1E9 with colored shadows #19345C and jewel accents #2865A8 and #DF966E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the raw silk weave visibly tactile and luminous with generous open breathing space",
+    "Balance cool mineral cobalt with warm peach-apricot tint so it stays richly non-monotone"
+  ],
+  "neverRules": [
+    "Never blur into sterile digital airbrush gradient"
+  ],
+  "oklabHueSpreadDeg": 156,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

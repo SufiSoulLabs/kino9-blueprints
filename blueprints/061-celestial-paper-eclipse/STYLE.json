@@ -1,0 +1,41 @@
+{
+  "id": "061",
+  "slug": "celestial-paper-eclipse",
+  "name": "Layered Paper Solstice",
+  "family": "cut-paper-shadowbox",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Minimalist receding concentric matte cotton-paper rings in deep Prussian blue, muted teal, warm cream, and a glowing backlit saffron-gold crescent aperture at center",
+  "lighting": "Dramatic halo backlighting radiating smoothly outward across layered matte paper steps with visible cotton grain",
+  "framing": "Poetic centered architectural ring theatre with serene symmetrical balance and whispered subtitles",
+  "transition": "Concentric paper rings expanding gently like an optical iris into a radiant sunlit Act 2 plane",
+  "pacingFocus": "Slow concentric iris parallax every 3s, warm golden halo breath, restrained cinema captions",
+  "worldSummary": "Minimalist 3D backlit cut-paper solstice rings radiating warm saffron glow across receding Prussian-blue and teal cotton layers.",
+  "palette": {
+    "shadow": "#13263E",
+    "base": "#486E7D",
+    "highlight": "#F6E6C6",
+    "accent1": "#267485",
+    "accent2": "#E09A32"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Minimalist receding concentric matte cotton-paper rings in deep Prussian blue, muted teal, warm cream, and a glowing backlit saffron-gold crescent aperture at center. Dramatic halo backlighting radiating smoothly outward across layered matte paper steps with visible cotton grain. Poetic centered architectural ring theatre with serene symmetrical balance and whispered subtitles. Rich non-monotone 60/30/10 palette anchored in #486E7D and #F6E6C6 with colored shadows #13263E and jewel accents #267485 and #E09A32. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the composition pure, geometric, and serene with rich matte paper fiber texture",
+    "Balance deep teal-indigo outer rings with warm golden backlit core"
+  ],
+  "neverRules": [
+    "Never add cheesy stars, sparkles, or zodiac clip-art"
+  ],
+  "oklabHueSpreadDeg": 177.18,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

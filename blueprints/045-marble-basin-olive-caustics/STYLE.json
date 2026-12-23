@@ -1,0 +1,41 @@
+{
+  "id": "045",
+  "slug": "marble-basin-olive-caustics",
+  "name": "Marble Basin & Olive Caustics",
+  "family": "water-caustics-stone",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Shallow sun-drenched Carrara marble courtyard basin holding crystal-clear emerald-tinted water with dancing white caustics and two floating silver-green olive leaves",
+  "lighting": "Crisp Mediterranean noon sunlight creating vivid shimmering caustic lattices and crisp sunken double shadows",
+  "framing": "Overhead architectural marble geometry with clean pale stone border framing the shimmering water plane",
+  "transition": "Gentle water ripple expanding outward from center to dissolve cleanly into a macro Act 2 stone reflection",
+  "pacingFocus": "Dancing caustic web motion every 3s, gentle floating olive-leaf drift, poised serif lines on stone margin",
+  "worldSummary": "Serene sunlit Carrara marble water basin alive with dancing caustic light webs and two drifting olive leaves.",
+  "palette": {
+    "shadow": "#2A3E3C",
+    "base": "#D5DDD9",
+    "highlight": "#F3F5F1",
+    "accent1": "#2B8078",
+    "accent2": "#C89844"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Shallow sun-drenched Carrara marble courtyard basin holding crystal-clear emerald-tinted water with dancing white caustics and two floating silver-green olive leaves. Crisp Mediterranean noon sunlight creating vivid shimmering caustic lattices and crisp sunken double shadows. Overhead architectural marble geometry with clean pale stone border framing the shimmering water plane. Rich non-monotone 60/30/10 palette anchored in #D5DDD9 and #F3F5F1 with colored shadows #2A3E3C and jewel accents #2B8078 and #C89844. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Contrast crisp sunlit dry marble framing with shimmering submerged caustic geometry",
+    "Keep leaves minimal (1–2) so floating double shadows read cleanly"
+  ],
+  "neverRules": [
+    "Never muddy the crystal water or dirty the marble"
+  ],
+  "oklabHueSpreadDeg": 107.39,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

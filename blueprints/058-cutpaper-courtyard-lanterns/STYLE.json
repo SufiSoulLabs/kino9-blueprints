@@ -1,0 +1,41 @@
+{
+  "id": "058",
+  "slug": "cutpaper-courtyard-lanterns",
+  "name": "Paper Festival Pavilion",
+  "family": "cut-paper-shadowbox",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Deep sapphire and teal layered cut-paper pavilion silhouette with translucent warm-saffron and vermilion tissue-paper windows glowing from within",
+  "lighting": "Rich internal warm-amber theatre lighting shining through translucent tissue apertures against cool indigo-teal paper walls",
+  "framing": "Balanced symmetrical architectural shadowbox with open glowing dusk paper sky at top",
+  "transition": "Twin outer sapphire paper shutters folding open to unveil a grand backlit Act 2 lantern court",
+  "pacingFocus": "Staggered window-glow ignition every 3s, slow parallax depth glide, refined cream serif headlines",
+  "worldSummary": "Signature Shadow Lightbox evolution pairing deep sapphire cut-paper architecture with glowing saffron and vermilion tissue windows.",
+  "palette": {
+    "shadow": "#112238",
+    "base": "#355C72",
+    "highlight": "#F5E2C2",
+    "accent1": "#E39B34",
+    "accent2": "#D44D36"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Deep sapphire and teal layered cut-paper pavilion silhouette with translucent warm-saffron and vermilion tissue-paper windows glowing from within. Rich internal warm-amber theatre lighting shining through translucent tissue apertures against cool indigo-teal paper walls. Balanced symmetrical architectural shadowbox with open glowing dusk paper sky at top. Rich non-monotone 60/30/10 palette anchored in #355C72 and #F5E2C2 with colored shadows #112238 and jewel accents #E39B34 and #D44D36. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep indigo-teal shadows rich and colorful (never dead pitch black) with warm glowing windows",
+    "Maintain crisp layered paper depth shadows across all 5 planes"
+  ],
+  "neverRules": [
+    "Never add steampunk globes or cluttered floating clip-art"
+  ],
+  "oklabHueSpreadDeg": 175.79,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

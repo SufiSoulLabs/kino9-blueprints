@@ -1,0 +1,41 @@
+{
+  "id": "077",
+  "slug": "alabaster-alcove-twilight",
+  "name": "Alabaster Light Alcove",
+  "family": "airy-twilight-lantern",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Recessed smooth ivory-plaster architectural niche softly illuminated from within by a thin backlit translucent honey-veined alabaster stone panel against cool periwinkle twilight fill",
+  "lighting": "Luminous warm golden glow radiating directly through translucent natural alabaster stone contrasting with cool airy blue-hour plaster",
+  "framing": "Clean architectural recessed arch composition with generous smooth plaster breathing space above",
+  "transition": "Warm backlit alabaster glow blooming outward to unveil a tranquil indigo-and-gold Act 2 alcove",
+  "pacingFocus": "Gentle internal alabaster light swell every 3s, subtle warm-cool shadow shift, poised magazine serif",
+  "worldSummary": "Architectural twilight niche where a thin backlit alabaster stone panel radiates warm honey light into cool periwinkle-ivory plaster.",
+  "palette": {
+    "shadow": "#283044",
+    "base": "#C8C6CE",
+    "highlight": "#F6E8D0",
+    "accent1": "#5876A6",
+    "accent2": "#E0A248"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Recessed smooth ivory-plaster architectural niche softly illuminated from within by a thin backlit translucent honey-veined alabaster stone panel against cool periwinkle twilight fill. Luminous warm golden glow radiating directly through translucent natural alabaster stone contrasting with cool airy blue-hour plaster. Clean architectural recessed arch composition with generous smooth plaster breathing space above. Rich non-monotone 60/30/10 palette anchored in #C8C6CE and #F6E8D0 with colored shadows #283044 and jewel accents #5876A6 and #E0A248. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Emphasize real translucent stone veining glowing softly from behind",
+    "Keep the surrounding plaster serene, airy, and completely free of clutter"
+  ],
+  "neverRules": [
+    "Never place random decorative trinkets or figurines inside the alcove"
+  ],
+  "oklabHueSpreadDeg": 178.28,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

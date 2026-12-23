@@ -1,0 +1,41 @@
+{
+  "id": "016",
+  "slug": "blind-deboss-cotton-crest",
+  "name": "Blind Deboss Cotton Plate",
+  "family": "paper-vellum-flatlay",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Heavy 600gsm cotton letterpress sheet deeply blind-debossed with minimalist geometric botanical arcs and a single emerald ink dot",
+  "lighting": "Strong 15-degree raking golden sunlight sculpting luminous cream highlights and warm violet-gray deboss shadows",
+  "framing": "Overhead architectural paper composition with sculptural blind-impression relief centered in the lower half",
+  "transition": "Raking sun angle rotating 40° to invert highlight and shadow across the sculpted paper relief",
+  "pacingFocus": "Slow raking light sweep shifting deboss depth every 3s, crisp emerald accent reveal",
+  "worldSummary": "Ultra-tactile 600gsm cotton letterpress relief sculpted solely by raking sunlight and a crisp emerald-and-gold botanical mark.",
+  "palette": {
+    "shadow": "#38333D",
+    "base": "#E5DFD2",
+    "highlight": "#F7F3EA",
+    "accent1": "#1D7058",
+    "accent2": "#C9963A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Heavy 600gsm cotton letterpress sheet deeply blind-debossed with minimalist geometric botanical arcs and a single emerald ink dot. Strong 15-degree raking golden sunlight sculpting luminous cream highlights and warm violet-gray deboss shadows. Overhead architectural paper composition with sculptural blind-impression relief centered in the lower half. Rich non-monotone 60/30/10 palette anchored in #E5DFD2 and #F7F3EA with colored shadows #38333D and jewel accents #1D7058 and #C9963A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Rely on raking side light so blind-debossed paper grooves read unmistakably in 3D",
+    "Pair with quiet T1 serif ink matching the deep violet-slate shadow tone"
+  ],
+  "neverRules": [
+    "Never flatten into gray-on-white monotone without jewel ink accents"
+  ],
+  "oklabHueSpreadDeg": 90.41,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

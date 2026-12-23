@@ -1,0 +1,41 @@
+{
+  "id": "035",
+  "slug": "kyoto-ceramic-kintsugi-wall",
+  "name": "Porcelain & Kintsugi Seam Panel",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Large smooth matte-ivory and deep-indigo porcelain slabs joined symmetrically along crisp vertical and diagonal 24k gold urushi kintsugi seams",
+  "lighting": "Directional warm gallery light catching gleaming metallic 24k gold veins while keeping matte porcelain velvety",
+  "framing": "Architectural geometric tile diptych with generous matte porcelain calm and bold golden structural lines",
+  "transition": "Warm specular light traveling cleanly along a diagonal 24k gold seam into Act 2 slab geometry",
+  "pacingFocus": "Traveling gold-seam specular glint every 3s, subtle camera push, refined serif lines in matte ivory zone",
+  "worldSummary": "Monumental porcelain-and-indigo architectural tilework united by luminous 24k gold kintsugi seams under crisp gallery light.",
+  "palette": {
+    "shadow": "#182842",
+    "base": "#DFD9CE",
+    "highlight": "#F5F1E8",
+    "accent1": "#23497A",
+    "accent2": "#D4A43C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Large smooth matte-ivory and deep-indigo porcelain slabs joined symmetrically along crisp vertical and diagonal 24k gold urushi kintsugi seams. Directional warm gallery light catching gleaming metallic 24k gold veins while keeping matte porcelain velvety. Architectural geometric tile diptych with generous matte porcelain calm and bold golden structural lines. Rich non-monotone 60/30/10 palette anchored in #DFD9CE and #F5F1E8 with colored shadows #182842 and jewel accents #23497A and #D4A43C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Make the 24k gold seams genuinely catch warm specular highlights against matte ceramic",
+    "Keep slab geometry calm, large-scale, and uncluttered"
+  ],
+  "neverRules": [
+    "Never shatter the surface into messy spiderweb cracks"
+  ],
+  "oklabHueSpreadDeg": 176.55,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

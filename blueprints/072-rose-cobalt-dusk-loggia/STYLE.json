@@ -1,0 +1,41 @@
+{
+  "id": "072",
+  "slug": "rose-cobalt-dusk-loggia",
+  "name": "Rose & Cobalt Dusk Loggia",
+  "family": "airy-twilight-lantern",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Smooth pale limestone Mediterranean arched loggia opening onto a radiant rose-apricot and deep cobalt twilight sky with a single warm glowing frosted-glass wall sconce",
+  "lighting": "Luminous airy blue-hour sky light balanced against a soft warm amber architectural sconce halo",
+  "framing": "Clean architectural arch silhouette with expansive glowing pastel dusk sky occupying the central and upper frame",
+  "transition": "Twilight sky gradually shifting from apricot-rose to luminous periwinkle-indigo into Act 2 arch angle",
+  "pacingFocus": "Smooth pastel sky shift every 3s, gentle warm sconce halo breath, whispered cinema subtitles",
+  "worldSummary": "Airy architectural dusk loggia framing a luminous rose-apricot and cobalt twilight sky beside a single warm glowing sconce.",
+  "palette": {
+    "shadow": "#252E4A",
+    "base": "#C4B4B8",
+    "highlight": "#F4D9C8",
+    "accent1": "#4A72B0",
+    "accent2": "#E39A54"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Smooth pale limestone Mediterranean arched loggia opening onto a radiant rose-apricot and deep cobalt twilight sky with a single warm glowing frosted-glass wall sconce. Luminous airy blue-hour sky light balanced against a soft warm amber architectural sconce halo. Clean architectural arch silhouette with expansive glowing pastel dusk sky occupying the central and upper frame. Rich non-monotone 60/30/10 palette anchored in #C4B4B8 and #F4D9C8 with colored shadows #252E4A and jewel accents #4A72B0 and #E39A54. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep stone arches airy pale lavender-slate — never heavy dark brown shadows",
+    "Let the luminous glowing pastel sky hold generous breathing space for captions"
+  ],
+  "neverRules": [
+    "Never introduce harsh city neon or cluttered rooftop furniture"
+  ],
+  "oklabHueSpreadDeg": 163.9,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

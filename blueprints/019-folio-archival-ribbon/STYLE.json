@@ -1,0 +1,41 @@
+{
+  "id": "019",
+  "slug": "folio-archival-ribbon",
+  "name": "Archival Folio & Cobalt Ribbon",
+  "family": "paper-vellum-flatlay",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Spotless warm ivory cotton portfolio folder tied cleanly with a flat cobalt-blue cotton twill tape and tucked sprig of silver-green eucalyptus",
+  "lighting": "Crisp afternoon window light casting a gentle diagonal parallelogram across the matte folio surface",
+  "framing": "Minimalist overhead architectural flat-lay with bold horizontal cobalt ribbon dividing the frame cleanly",
+  "transition": "Cobalt ribbon smoothly untying and parting to reveal an ochre-and-indigo graphic sheet inside",
+  "pacingFocus": "Window light parallelogram slide every 3s, ribbon tension micro-shift, bold display reveal",
+  "worldSummary": "Clean archival portfolio flat-lay anchored by a crisp cobalt cotton ribbon and silver-sage eucalyptus under sunlit geometry.",
+  "palette": {
+    "shadow": "#1E2E42",
+    "base": "#E1DACB",
+    "highlight": "#F5F0E6",
+    "accent1": "#235399",
+    "accent2": "#4A7862"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Spotless warm ivory cotton portfolio folder tied cleanly with a flat cobalt-blue cotton twill tape and tucked sprig of silver-green eucalyptus. Crisp afternoon window light casting a gentle diagonal parallelogram across the matte folio surface. Minimalist overhead architectural flat-lay with bold horizontal cobalt ribbon dividing the frame cleanly. Rich non-monotone 60/30/10 palette anchored in #E1DACB and #F5F0E6 with colored shadows #1E2E42 and jewel accents #235399 and #4A7862. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the cotton twill ribbon crisp, flat, and neatly ironed across the ivory folio",
+    "Use the clean upper ivory plane for bold T4 museum-poster headlines"
+  ],
+  "neverRules": [
+    "Never add cluttered wax drips, strings, or antique trinkets"
+  ],
+  "oklabHueSpreadDeg": 95.54,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

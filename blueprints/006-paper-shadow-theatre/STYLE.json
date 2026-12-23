@@ -1,0 +1,41 @@
+{
+  "id": "006",
+  "slug": "paper-shadow-theatre",
+  "name": "Paper Shadow Theatre",
+  "family": "cut-paper-shadowbox",
+  "typography": "T1",
+  "anchorImage": "006-paper-shadow-theatre.jpg",
+  "medium": "Five receding layers of hand-cut matte cotton paper mountain ridges and sculpted cloud arches in an indigo theatre frame",
+  "lighting": "Warm glowing saffron-gold backlight moon illuminating real 3D paper thickness and crisp stepped cast shadows",
+  "framing": "Symmetrical multi-plane 3D paper shadowbox with open glowing apricot sky in the upper third",
+  "transition": "Near-plane matte paper curtain closing gently and parting onto a deeper teal Act 2 panorama",
+  "pacingFocus": "Z-axis parallax drift across all 5 cut-paper planes every 3s plus warm moon glow breath",
+  "worldSummary": "Tactile 3D backlit cut-paper diorama combining deep indigo-teal ridges, warm coral layers, and a glowing saffron moon.",
+  "palette": {
+    "shadow": "#132332",
+    "base": "#476B78",
+    "highlight": "#F4DFC2",
+    "accent1": "#D98A4E",
+    "accent2": "#246B72"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Five receding layers of hand-cut matte cotton paper mountain ridges and sculpted cloud arches in an indigo theatre frame. Warm glowing saffron-gold backlight moon illuminating real 3D paper thickness and crisp stepped cast shadows. Symmetrical multi-plane 3D paper shadowbox with open glowing apricot sky in the upper third. Rich non-monotone 60/30/10 palette anchored in #476B78 and #F4DFC2 with colored shadows #132332 and jewel accents #D98A4E and #246B72. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Preserve visible cut-paper edge thickness and genuine cast shadows between depth planes",
+    "Keep proportions sleek and sculptural for an adult editorial theatre feel"
+  ],
+  "neverRules": [
+    "Never simplify into flat 2D storybook vector hills"
+  ],
+  "oklabHueSpreadDeg": 171.95,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

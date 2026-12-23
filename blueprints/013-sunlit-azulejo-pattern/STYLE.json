@@ -1,0 +1,41 @@
+{
+  "id": "013",
+  "slug": "sunlit-azulejo-pattern",
+  "name": "Sunlit Portuguese Azulejo",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T5",
+  "anchorImage": "013-sunlit-azulejo-pattern.jpg",
+  "medium": "Hand-painted Portuguese glazed ceramic azulejo tiles in warm ivory, cobalt blue, ochre gold, and sage botanical lattice",
+  "lighting": "Warm diagonal late-afternoon window sunlight and soft botanical leaf shadows drifting across glossy glazed tiles",
+  "framing": "Full-frame symmetrical sunlit ceramic tile wall animated by moving warm sunlight patches",
+  "transition": "Traveling golden sunlight shaft wiping diagonally across the tiles into a closer Act 2 tile detail",
+  "pacingFocus": "Slow diagonal leaf-shadow sweep every 3s, warm ceramic glaze sparkle, crisp paper-strip headline beats",
+  "worldSummary": "Luminous Portuguese hand-painted azulejo tilework crossed by warm golden window sunlight and gentle botanical shadows.",
+  "palette": {
+    "shadow": "#1B3764",
+    "base": "#DDD5C4",
+    "highlight": "#F4EFE3",
+    "accent1": "#265599",
+    "accent2": "#C8983E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Hand-painted Portuguese glazed ceramic azulejo tiles in warm ivory, cobalt blue, ochre gold, and sage botanical lattice. Warm diagonal late-afternoon window sunlight and soft botanical leaf shadows drifting across glossy glazed tiles. Full-frame symmetrical sunlit ceramic tile wall animated by moving warm sunlight patches. Rich non-monotone 60/30/10 palette anchored in #DDD5C4 and #F4EFE3 with colored shadows #1B3764 and jewel accents #265599 and #C8983E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep diagonal sunlight warm and clearly defined across the glossy ceramic grid",
+    "Use T5 cream paper strip or crisp centered display box so headlines stay effortless on patterned tile"
+  ],
+  "neverRules": [
+    "Never flatten the lighting into dull gray overcast"
+  ],
+  "oklabHueSpreadDeg": 179.31,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

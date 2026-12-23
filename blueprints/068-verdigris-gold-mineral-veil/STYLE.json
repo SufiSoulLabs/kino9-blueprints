@@ -1,0 +1,41 @@
+{
+  "id": "068",
+  "slug": "verdigris-gold-mineral-veil",
+  "name": "Azurite & Gold-Leaf Veil",
+  "family": "ink-wash-gold-washi",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Luminous translucent wash of crushed azurite turquoise, warm raw sienna, and fine 24k gold-leaf veining drifting gently along the lower edge of crisp ivory cotton rag",
+  "lighting": "Warm angled gallery light bringing out crystalline sparkle in natural crushed stone pigment and gold leaf",
+  "framing": "Editorial vertical sheet with calm sunlit ivory top 55% and rich jewel-toned mineral wash anchored below",
+  "transition": "Golden pigment ripple sweeping smoothly upward to unveil a fresh emerald-and-indigo Act 2 wash",
+  "pacingFocus": "Subtle crystalline pigment glint every 3s, slow wet-edge breath, tactile cream paper-strip captions",
+  "worldSummary": "Translucent crushed-azurite and raw-sienna mineral wash anchored cleanly at the base of spotless ivory rag with gleaming gold leaf.",
+  "palette": {
+    "shadow": "#173B46",
+    "base": "#E3DCD0",
+    "highlight": "#F6F1E7",
+    "accent1": "#1F828C",
+    "accent2": "#C88A38"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Luminous translucent wash of crushed azurite turquoise, warm raw sienna, and fine 24k gold-leaf veining drifting gently along the lower edge of crisp ivory cotton rag. Warm angled gallery light bringing out crystalline sparkle in natural crushed stone pigment and gold leaf. Editorial vertical sheet with calm sunlit ivory top 55% and rich jewel-toned mineral wash anchored below. Rich non-monotone 60/30/10 palette anchored in #E3DCD0 and #F6F1E7 with colored shadows #173B46 and jewel accents #1F828C and #C88A38. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Preserve crystalline mineral texture and clean open ivory canvas above the wash",
+    "Anchor T5 paper-strip captions effortlessly in the calm sunlit upper field"
+  ],
+  "neverRules": [
+    "Never let mineral tones oxidize into dirty rusty grunge"
+  ],
+  "oklabHueSpreadDeg": 150.45,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

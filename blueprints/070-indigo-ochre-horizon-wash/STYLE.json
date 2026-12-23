@@ -1,0 +1,41 @@
+{
+  "id": "070",
+  "slug": "indigo-ochre-horizon-wash",
+  "name": "Indigo Tide & Ochre Paper",
+  "family": "ink-wash-gold-washi",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Calm horizontal band of wet indigo-and-teal watercolor wash meeting a warm sunlit ochre shore line across heavy cream textured handmade paper",
+  "lighting": "Soft coastal studio daylight grazing rough cotton deckle fibers and illuminating crisp horizon contrast",
+  "framing": "Minimalist serene landscape-wash paper canvas with wide open cream upper sky and quiet horizontal weight",
+  "transition": "Slow horizontal watercolor tide gliding cleanly across fresh cream paper into Act 2",
+  "pacingFocus": "Gentle horizon pigment breath every 3s, subtle sunlit fiber sheen, whispered cinema subtitles",
+  "worldSummary": "Quiet minimalist watercolor horizon where translucent indigo-teal washes meet warm sunlit ochre on heavy handmade rag.",
+  "palette": {
+    "shadow": "#16334D",
+    "base": "#E4DDD0",
+    "highlight": "#F6F1E6",
+    "accent1": "#23698C",
+    "accent2": "#D4963C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Calm horizontal band of wet indigo-and-teal watercolor wash meeting a warm sunlit ochre shore line across heavy cream textured handmade paper. Soft coastal studio daylight grazing rough cotton deckle fibers and illuminating crisp horizon contrast. Minimalist serene landscape-wash paper canvas with wide open cream upper sky and quiet horizontal weight. Rich non-monotone 60/30/10 palette anchored in #E4DDD0 and #F6F1E6 with colored shadows #16334D and jewel accents #23698C and #D4963C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the horizon serene, disciplined, and unmistakably painted on real toothy cotton paper",
+    "Use restrained T2 cinema subtitles in the generous open cream sky"
+  ],
+  "neverRules": [
+    "Never add flat storybook boats or cartoonish clouds"
+  ],
+  "oklabHueSpreadDeg": 174.95,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

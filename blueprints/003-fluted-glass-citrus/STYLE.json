@@ -1,0 +1,41 @@
+{
+  "id": "003",
+  "slug": "fluted-glass-citrus",
+  "name": "Fluted Glass & Citrus",
+  "family": "optical-fluted-glass",
+  "typography": "T5",
+  "anchorImage": "003-fluted-glass-citrus.jpg",
+  "medium": "Clear vertical reeded architectural glass pane resting on pale travertine refracting bright tangerine citrus branch",
+  "lighting": "Warm golden-hour backlighting creating vertical watercolor refractions and subtle rainbow dispersion on glass ribs",
+  "framing": "Front-facing vertical fluted glass screen over clean stone sill with open luminous upper glass band",
+  "transition": "Lateral fluted-glass refraction pan sliding smoothly into a crisp unrefracted Act 2 frame",
+  "pacingFocus": "Vertical optical stripe shimmer as camera glides laterally across ribbed glass every 3s",
+  "worldSummary": "Sunlit vertical fluted glass turning a bright emerald-and-tangerine citrus branch into living painterly optical streaks.",
+  "palette": {
+    "shadow": "#2E3B25",
+    "base": "#D7CEBC",
+    "highlight": "#F3EDE1",
+    "accent1": "#E07D18",
+    "accent2": "#3F7343"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clear vertical reeded architectural glass pane resting on pale travertine refracting bright tangerine citrus branch. Warm golden-hour backlighting creating vertical watercolor refractions and subtle rainbow dispersion on glass ribs. Front-facing vertical fluted glass screen over clean stone sill with open luminous upper glass band. Rich non-monotone 60/30/10 palette anchored in #D7CEBC and #F3EDE1 with colored shadows #2E3B25 and jewel accents #E07D18 and #3F7343. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep glass ridges razor-crisp with subtle spectral edge flares in bright highlights",
+    "Place tactile paper-strip typography cleanly in the open translucent upper third"
+  ],
+  "neverRules": [
+    "Never let the glass look frosted-plastic or muddy brown"
+  ],
+  "oklabHueSpreadDeg": 87.68,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

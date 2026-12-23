@@ -1,0 +1,41 @@
+{
+  "id": "098",
+  "slug": "sunlit-courtyard-stairs-shadow",
+  "name": "Sunlit Stone Steps Chiaroscuro",
+  "family": "daylight-noir-shadow",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Minimalist pale cream limestone architectural steps sliced sharply in half by a crisp diagonal indigo shadow line, accented by a single glazed emerald ceramic planter edge catching direct sun",
+  "lighting": "Razor-crisp noon sunlight dividing sunlit warm ivory treads from cool luminous indigo-slate shadows",
+  "framing": "Strong diagonal graphic composition pairing geometric stone steps with crisp paper-strip typography",
+  "transition": "Diagonal shadow line sweeping smoothly upward across the stone treads into an Act 2 sunlit landing",
+  "pacingFocus": "Slow geometric shadow-edge crawl every 3s, crisp emerald glaze glint, tactile cream paper-strip captions",
+  "worldSummary": "Crisp architectural daylight-noir stone steps bisected by a razor-sharp diagonal indigo shadow and sunlit emerald ceramic accent.",
+  "palette": {
+    "shadow": "#223048",
+    "base": "#DFD9CC",
+    "highlight": "#F6F1E6",
+    "accent1": "#1F7A5E",
+    "accent2": "#C98D36"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Minimalist pale cream limestone architectural steps sliced sharply in half by a crisp diagonal indigo shadow line, accented by a single glazed emerald ceramic planter edge catching direct sun. Razor-crisp noon sunlight dividing sunlit warm ivory treads from cool luminous indigo-slate shadows. Strong diagonal graphic composition pairing geometric stone steps with crisp paper-strip typography. Rich non-monotone 60/30/10 palette anchored in #DFD9CC and #F6F1E6 with colored shadows #223048 and jewel accents #1F7A5E and #C98D36. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Use diagonal light-versus-shadow geometry as a bold graphic editorial canvas",
+    "Keep stone treads clean and crisp with a clear jewel emerald accent"
+  ],
+  "neverRules": [
+    "Never shoot as an empty stark pink tourist staircase"
+  ],
+  "oklabHueSpreadDeg": 171.85,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

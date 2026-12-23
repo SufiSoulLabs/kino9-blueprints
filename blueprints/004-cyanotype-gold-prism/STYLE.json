@@ -1,0 +1,41 @@
+{
+  "id": "004",
+  "slug": "cyanotype-gold-prism",
+  "name": "Cyanotype & Gold Prism",
+  "family": "sunprint-riso-collage",
+  "typography": "T1",
+  "anchorImage": "004-cyanotype-gold-prism.jpg",
+  "medium": "Deckle-edged cotton rag Prussian-blue botanical cyanotype print flecked with 24k gold leaf on sunlit pale birch",
+  "lighting": "Direct crisp morning studio sunlight passing through a clear triangular glass prism casting a razor-sharp rainbow spectrum",
+  "framing": "Overhead flat-lay cotton rag print centered cleanly on pale birch wood with wide breathing margins",
+  "transition": "Glass prism rotation sweeping a rainbow flare across the frame to unveil Act 2 print",
+  "pacingFocus": "Prism beam rotation every 3s, 24k gold-leaf glint, deckle paper shadow shift",
+  "worldSummary": "Handmade Prussian-blue fern sun-print on deckle cotton paper crossed by a real glass prism rainbow and gleaming gold leaf.",
+  "palette": {
+    "shadow": "#0E2C4E",
+    "base": "#D6C4AA",
+    "highlight": "#F2EFE6",
+    "accent1": "#164A7A",
+    "accent2": "#D4A446"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Deckle-edged cotton rag Prussian-blue botanical cyanotype print flecked with 24k gold leaf on sunlit pale birch. Direct crisp morning studio sunlight passing through a clear triangular glass prism casting a razor-sharp rainbow spectrum. Overhead flat-lay cotton rag print centered cleanly on pale birch wood with wide breathing margins. Rich non-monotone 60/30/10 palette anchored in #D6C4AA and #F2EFE6 with colored shadows #0E2C4E and jewel accents #164A7A and #D4A446. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show authentic cotton rag fiber and crisp brushed cyanotype edges",
+    "Keep the prism rainbow thin, optical, and accurately angled from the glass edge"
+  ],
+  "neverRules": [
+    "Never turn the cyanotype into flat vector blue clip-art"
+  ],
+  "oklabHueSpreadDeg": 176.71,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": "keyframe.jpg"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "089",
+  "slug": "cobalt-linen-gold-tape",
+  "name": "Cobalt Linen & Gold Thread Grid",
+  "family": "woven-silk-linen",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Crisp deep Mediterranean cobalt woven linen bookcloth crossed cleanly by two fine architectural stitched lines of gleaming gold thread and warm ivory cotton tape",
+  "lighting": "Crisp directional studio daylight revealing crisp crosshatched linen weave and warm golden thread luster",
+  "framing": "Bold structured editorial book-cover canvas with clean geometric quadrant rhythm for high-impact display type",
+  "transition": "Crisp ivory-and-gold linen bookmark ribbon gliding smoothly across the cobalt cloth into Act 2",
+  "pacingFocus": "Gold-thread sheen sweep every 3s, geometric linen-tape slide, bold cream-and-saffron poster headlines",
+  "worldSummary": "Bold architectural cobalt-linen bookcloth canvas divided cleanly by gleaming gold thread and warm ivory cotton tape.",
+  "palette": {
+    "shadow": "#14294D",
+    "base": "#254C88",
+    "highlight": "#F4EFE4",
+    "accent1": "#D8A438",
+    "accent2": "#DE6446"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crisp deep Mediterranean cobalt woven linen bookcloth crossed cleanly by two fine architectural stitched lines of gleaming gold thread and warm ivory cotton tape. Crisp directional studio daylight revealing crisp crosshatched linen weave and warm golden thread luster. Bold structured editorial book-cover canvas with clean geometric quadrant rhythm for high-impact display type. Rich non-monotone 60/30/10 palette anchored in #254C88 and #F4EFE4 with colored shadows #14294D and jewel accents #D8A438 and #DE6446. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the cobalt bookcloth rich, crisp, and vibrant with clean cream/gold poster typography",
+    "Showcase authentic woven linen bookcloth texture cleanly under raking light"
+  ],
+  "neverRules": [
+    "Never crush deep cobalt into flat dark navy gloom"
+  ],
+  "oklabHueSpreadDeg": 178.68,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "095",
+  "slug": "clerestory-linen-shafts",
+  "name": "Clerestory Light Shafts",
+  "family": "daylight-noir-shadow",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Tall minimalist pale-limestone gallery wall pierced by three diagonal shafts of warm golden clerestory sunlight illuminating floating dust motes and a slim brushed-brass architectural reveal",
+  "lighting": "Dramatic high-angle architectural sunbeams slicing clean bright trapezoids across cool airy dove-blue shadow stone",
+  "framing": "Monumental vertical daylight-noir gallery geometry with wide luminous sunlit planes for quiet cinema captions",
+  "transition": "Three diagonal sun shafts drifting smoothly downward across the limestone into Act 2 gallery arch",
+  "pacingFocus": "Slow diagonal light-trapezoid crawl every 3s, luminous dust-mote glint, whispered cinema captions",
+  "worldSummary": "Monumental sunlit limestone gallery wall sliced by three golden clerestory light shafts and cool airy dove-blue shadows.",
+  "palette": {
+    "shadow": "#2A3446",
+    "base": "#D5D4D0",
+    "highlight": "#F6EFE0",
+    "accent1": "#4A749E",
+    "accent2": "#D99B3C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Tall minimalist pale-limestone gallery wall pierced by three diagonal shafts of warm golden clerestory sunlight illuminating floating dust motes and a slim brushed-brass architectural reveal. Dramatic high-angle architectural sunbeams slicing clean bright trapezoids across cool airy dove-blue shadow stone. Monumental vertical daylight-noir gallery geometry with wide luminous sunlit planes for quiet cinema captions. Rich non-monotone 60/30/10 palette anchored in #D5D4D0 and #F6EFE0 with colored shadows #2A3446 and jewel accents #4A749E and #D99B3C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep shadow stone airy cool dove-blue so golden sun shafts sing with cinematic contrast",
+    "Use restrained T2 cinema titles inside the calm shadow zone"
+  ],
+  "neverRules": [
+    "Never darken into gloomy dungeon or concrete bunker"
+  ],
+  "oklabHueSpreadDeg": 175.24,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

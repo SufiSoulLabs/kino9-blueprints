@@ -1,0 +1,41 @@
+{
+  "id": "043",
+  "slug": "rippled-cathedral-glass-sky",
+  "name": "Cathedral Water-Glass Sky",
+  "family": "optical-fluted-glass",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Clear antique hammered water-glass windowpane glowing with soft sunlit cobalt sky and warm apricot horizon refracted into painterly luminous ripples",
+  "lighting": "Bright golden coastal backlighting turning every hammered glass dimple into glowing liquid light",
+  "framing": "Clean full-frame translucent glass surface bordered delicately by a slim warm-ivory timber frame edge",
+  "transition": "Gentle optical focus rack through the hammered glass onto glowing sunlit horizon light",
+  "pacingFocus": "Slow sunlit glass sparkle drift every 3s, subtle warmth transition, whispered centered subtitles",
+  "worldSummary": "Translucent hammered water-glass window turning bright cobalt-and-apricot sky light into calm liquid optical geometry.",
+  "palette": {
+    "shadow": "#1E3D5C",
+    "base": "#CFD7DB",
+    "highlight": "#F4EAD8",
+    "accent1": "#2B74A6",
+    "accent2": "#E3975A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clear antique hammered water-glass windowpane glowing with soft sunlit cobalt sky and warm apricot horizon refracted into painterly luminous ripples. Bright golden coastal backlighting turning every hammered glass dimple into glowing liquid light. Clean full-frame translucent glass surface bordered delicately by a slim warm-ivory timber frame edge. Rich non-monotone 60/30/10 palette anchored in #CFD7DB and #F4EAD8 with colored shadows #1E3D5C and jewel accents #2B74A6 and #E3975A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Let bright apricot-and-cobalt natural sky glow softly through authentic hammered glass ripples",
+    "Keep the composition serene and minimal with effortless legibility"
+  ],
+  "neverRules": [
+    "Never add rain gloom or dark urban city lights behind the glass"
+  ],
+  "oklabHueSpreadDeg": 175.63,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

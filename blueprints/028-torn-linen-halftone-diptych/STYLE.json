@@ -1,0 +1,41 @@
+{
+  "id": "028",
+  "slug": "torn-linen-halftone-diptych",
+  "name": "Split Halftone & Linen Folio",
+  "family": "sunprint-riso-collage",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Clean vertical split composition: left strip of raw warm oatmeal linen meeting a crisp teal-and-saffron halftone architectural print sheet with a hand-torn deckle seam",
+  "lighting": "Raking warm daylight tracing the delicate cotton fibers along the vertical torn seam",
+  "framing": "Asymmetric editorial diptych with vertical tension line and tactile paper-strip typography crossing smoothly",
+  "transition": "Torn deckle sheet sliding smoothly across the linen to unveil a new saffron print beneath",
+  "pacingFocus": "Vertical split glide every 3s, soft fiber shadow shift, crisp paper-strip caption beats",
+  "worldSummary": "Editorial split-plane collage uniting raw sunlit oatmeal linen with a crisp teal-and-saffron halftone print along a single deckle seam.",
+  "palette": {
+    "shadow": "#193B47",
+    "base": "#D8CFC0",
+    "highlight": "#F3EDE1",
+    "accent1": "#20737C",
+    "accent2": "#D9952E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean vertical split composition: left strip of raw warm oatmeal linen meeting a crisp teal-and-saffron halftone architectural print sheet with a hand-torn deckle seam. Raking warm daylight tracing the delicate cotton fibers along the vertical torn seam. Asymmetric editorial diptych with vertical tension line and tactile paper-strip typography crossing smoothly. Rich non-monotone 60/30/10 palette anchored in #D8CFC0 and #F3EDE1 with colored shadows #193B47 and jewel accents #20737C and #D9952E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the vertical deckle tear crisp and sculptural with clean directional shadow",
+    "Anchor T5 paper-strip captions bridging the seam intentionally"
+  ],
+  "neverRules": [
+    "Never make the torn edge look jagged or ripped carelessly"
+  ],
+  "oklabHueSpreadDeg": 151.24,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

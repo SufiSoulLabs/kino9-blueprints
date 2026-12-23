@@ -1,0 +1,41 @@
+{
+  "id": "062",
+  "slug": "washi-shoji-layered-dusk",
+  "name": "Backlit Washi Screen Theatre",
+  "family": "cut-paper-shadowbox",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Layered translucent handmade washi paper panels divided by slim pale cedar lattices casting soft botanical silhouette shadows in warm amber and cool periwinkle twilight",
+  "lighting": "Dual-temperature lighting: cool periwinkle dusk outside meeting warm backlit amber paper glow inside",
+  "framing": "Clean architectural shoji grid depth with generous luminous translucent paper panels for magazine serif type",
+  "transition": "Smooth horizontal shoji paper screen slide revealing a crisp illuminated Act 2 garden silhouette",
+  "pacingFocus": "Slow shoji slide every 3s, drifting soft botanical silhouette shadow, warm-to-cool glow shift",
+  "worldSummary": "Serene layered washi shoji theatre blending translucent handmade paper panels, slim cedar grids, and soft backlit botanical shadows.",
+  "palette": {
+    "shadow": "#242E42",
+    "base": "#D6CFC4",
+    "highlight": "#F6EBD8",
+    "accent1": "#4D73A6",
+    "accent2": "#DB963E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Layered translucent handmade washi paper panels divided by slim pale cedar lattices casting soft botanical silhouette shadows in warm amber and cool periwinkle twilight. Dual-temperature lighting: cool periwinkle dusk outside meeting warm backlit amber paper glow inside. Clean architectural shoji grid depth with generous luminous translucent paper panels for magazine serif type. Rich non-monotone 60/30/10 palette anchored in #D6CFC4 and #F6EBD8 with colored shadows #242E42 and jewel accents #4D73A6 and #DB963E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep cedar grid slender and light-toned (never heavy dark brown timber)",
+    "Let translucent washi fibers catch both cool periwinkle and warm amber glow"
+  ],
+  "neverRules": [
+    "Never darken into gloomy claustrophobic night interior"
+  ],
+  "oklabHueSpreadDeg": 173.22,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

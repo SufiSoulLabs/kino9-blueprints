@@ -1,0 +1,41 @@
+{
+  "id": "094",
+  "slug": "pergola-vine-terrazzo-shadow",
+  "name": "Pergola Vine on Pale Terrazzo",
+  "family": "daylight-noir-shadow",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Spotless sunlit pale-cream Venetian terrazzo speckled with subtle cobalt, emerald, and ochre marble chips crossed by crisp swaying overhead pergola slat and grape-leaf shadows",
+  "lighting": "Bright Mediterranean afternoon sun casting sharp architectural pergola bars woven with soft botanical silhouettes",
+  "framing": "Clean architectural flat-plane terrazzo canvas animated by crisp living overhead botanical shadows",
+  "transition": "Gentle breeze sweeping vine-leaf shadows cleanly across the pale terrazzo into Act 2 tile detail",
+  "pacingFocus": "Rhythmic leaf-shadow breeze sway every 3s, subtle jewel marble chip glint, editorial serif overlay",
+  "worldSummary": "Luminous pale Venetian terrazzo flecked with emerald, cobalt, and ochre stone chips beneath swaying sunlit pergola leaf shadows.",
+  "palette": {
+    "shadow": "#25353C",
+    "base": "#E2DCD0",
+    "highlight": "#F6F2EA",
+    "accent1": "#286C8C",
+    "accent2": "#C98D34"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Spotless sunlit pale-cream Venetian terrazzo speckled with subtle cobalt, emerald, and ochre marble chips crossed by crisp swaying overhead pergola slat and grape-leaf shadows. Bright Mediterranean afternoon sun casting sharp architectural pergola bars woven with soft botanical silhouettes. Clean architectural flat-plane terrazzo canvas animated by crisp living overhead botanical shadows. Rich non-monotone 60/30/10 palette anchored in #E2DCD0 and #F6F2EA with colored shadows #25353C and jewel accents #286C8C and #C98D34. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep marble terrazzo chips refined and jewel-toned inside a calm cream base",
+    "Let crisp overhead pergola + botanical shadows deliver continuous organic motion"
+  ],
+  "neverRules": [
+    "Never make terrazzo loud or cluttered like speckled confetti"
+  ],
+  "oklabHueSpreadDeg": 159.36,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

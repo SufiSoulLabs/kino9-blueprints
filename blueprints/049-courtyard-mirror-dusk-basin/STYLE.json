@@ -1,0 +1,41 @@
+{
+  "id": "049",
+  "slug": "courtyard-mirror-dusk-basin",
+  "name": "Mirror Basin at Apricot Dusk",
+  "family": "water-caustics-stone",
+  "typography": "T2",
+  "anchorImage": null,
+  "medium": "Architectural smooth travertine reflection pool mirroring a luminous pastel-cobalt and warm apricot twilight sky crossed by one delicate silver ripple ring",
+  "lighting": "Soft glowing dusk sky light reflected evenly across glass-smooth shallow water with warm stone border",
+  "framing": "Minimalist architectural reflection plane with serene glowing upper reflection and crisp stone edge below",
+  "transition": "Single slow concentric ripple expanding outward across the mirror water into deeper twilight Act 2",
+  "pacingFocus": "Slow concentric ripple propagation every 3s, gradual apricot-to-cobalt sky reflection shift",
+  "worldSummary": "Minimalist travertine reflection basin mirroring glowing pastel cobalt and apricot dusk broken by one quiet concentric ripple.",
+  "palette": {
+    "shadow": "#2A3248",
+    "base": "#C8BEC4",
+    "highlight": "#F4DEC8",
+    "accent1": "#4B76A8",
+    "accent2": "#E09662"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Architectural smooth travertine reflection pool mirroring a luminous pastel-cobalt and warm apricot twilight sky crossed by one delicate silver ripple ring. Soft glowing dusk sky light reflected evenly across glass-smooth shallow water with warm stone border. Minimalist architectural reflection plane with serene glowing upper reflection and crisp stone edge below. Rich non-monotone 60/30/10 palette anchored in #C8BEC4 and #F4DEC8 with colored shadows #2A3248 and jewel accents #4B76A8 and #E09662. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep water mirror-calm except for subtle geometric ripples so reflections feel architectural",
+    "Maintain airy pastel luminosity with zero corny floating fantasy objects"
+  ],
+  "neverRules": [
+    "Never put origami boats or hovering lanterns on the water"
+  ],
+  "oklabHueSpreadDeg": 174.23,
+  "typographySpec": {
+    "label": "T2 · Whispered Cinema Subtitle",
+    "fonts": "Small wide-tracked uppercase humanist sans (0.24em tracking) paired with a delicate italic serif line underneath",
+    "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
+    "feel": "A24 / indie film poetic stillness"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "085",
+  "slug": "gold-thread-raw-silk-border",
+  "name": "Raw Silk & Gold Zari Border",
+  "family": "woven-silk-linen",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Smooth luminous handwoven pale-celadon and warm-ivory raw tussar silk panel bordered cleanly along the lower third by a fine gleaming woven 24k gold-and-crimson geometric zari band",
+  "lighting": "Crisp angled gallery light catching real metallic woven gold threads while keeping raw silk softly luminous",
+  "framing": "Minimalist textile layout with generous calm celadon-ivory raw silk canvas above a jewel geometric lower band",
+  "transition": "Luminous specular sheen sweeping across the gold zari border to unveil a deeper indigo silk Act 2",
+  "pacingFocus": "Traveling metallic thread shimmer every 3s, subtle raw-silk luster shift, refined magazine serif above",
+  "worldSummary": "Refined handloom tussar silk canvas pairing airy pale-celadon raw silk with a gleaming geometric gold-and-crimson zari border.",
+  "palette": {
+    "shadow": "#2E2630",
+    "base": "#D6DDD4",
+    "highlight": "#F4F2EA",
+    "accent1": "#9E2836",
+    "accent2": "#CCA03A"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Smooth luminous handwoven pale-celadon and warm-ivory raw tussar silk panel bordered cleanly along the lower third by a fine gleaming woven 24k gold-and-crimson geometric zari band. Crisp angled gallery light catching real metallic woven gold threads while keeping raw silk softly luminous. Minimalist textile layout with generous calm celadon-ivory raw silk canvas above a jewel geometric lower band. Rich non-monotone 60/30/10 palette anchored in #D6DDD4 and #F4F2EA with colored shadows #2E2630 and jewel accents #9E2836 and #CCA03A. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the upper 65% calm spotless raw silk for clean editorial serif headlines",
+    "Make the woven metallic gold zari border catch authentic pinpoint light glints"
+  ],
+  "neverRules": [
+    "Never over-decorate into heavy bridal brocade clutter"
+  ],
+  "oklabHueSpreadDeg": 65.6,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

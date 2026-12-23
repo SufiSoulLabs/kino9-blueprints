@@ -1,0 +1,41 @@
+{
+  "id": "080",
+  "slug": "persian-dusk-courtyard-pool",
+  "name": "Dusk Arch & Glowing Tiles",
+  "family": "airy-twilight-lantern",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Clean arched pastel-plaster courtyard portal overlooking glazed turquoise tiles catching soft warm golden lantern reflection under an airy periwinkle-rose dusk sky",
+  "lighting": "Balanced luminous pastel twilight overhead meeting warm golden glazed-tile reflections below",
+  "framing": "Architectural portal framing calm dusk sky in upper half and softly glowing turquoise tiles below",
+  "transition": "Warm golden reflection sweeping smoothly across glazed turquoise tiles into Act 2 arch detail",
+  "pacingFocus": "Soft turquoise glaze reflection shimmer every 3s, gradual dusk sky glow, poised editorial serif",
+  "worldSummary": "Poetic dusk courtyard portal uniting airy periwinkle-rose twilight sky with warm lantern-lit turquoise glazed tile reflections.",
+  "palette": {
+    "shadow": "#1E3548",
+    "base": "#C8C2C6",
+    "highlight": "#F4E2CE",
+    "accent1": "#26828C",
+    "accent2": "#E09B42"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Clean arched pastel-plaster courtyard portal overlooking glazed turquoise tiles catching soft warm golden lantern reflection under an airy periwinkle-rose dusk sky. Balanced luminous pastel twilight overhead meeting warm golden glazed-tile reflections below. Architectural portal framing calm dusk sky in upper half and softly glowing turquoise tiles below. Rich non-monotone 60/30/10 palette anchored in #C8C2C6 and #F4E2CE with colored shadows #1E3548 and jewel accents #26828C and #E09B42. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Blend luminous turquoise tile luster with airy pastel dusk sky for rich multi-hue harmony",
+    "Keep architecture crisp and uncluttered"
+  ],
+  "neverRules": [
+    "Never muddy shadows into dark brown"
+  ],
+  "oklabHueSpreadDeg": 174.95,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

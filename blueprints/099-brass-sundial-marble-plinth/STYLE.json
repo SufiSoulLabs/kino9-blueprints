@@ -1,0 +1,41 @@
+{
+  "id": "099",
+  "slug": "brass-sundial-marble-plinth",
+  "name": "Gnomon Shadow on Warm Marble",
+  "family": "daylight-noir-shadow",
+  "typography": "T1",
+  "anchorImage": null,
+  "medium": "Overhead architectural study of a honed warm-ivory marble slab inlaid with fine matte-cobalt geometric solstice lines where a slim sunlit brass ridge casts a razor-sharp diagonal shadow",
+  "lighting": "Crisp golden directional sunlight drawing a single luminous brass highlight and crisp cool-slate shadow across inlaid marble",
+  "framing": "Clean overhead architectural geometry with expansive pale sunlit marble top half and fine inlaid arcs below",
+  "transition": "Gnomon shadow sweeping smoothly across inlaid cobalt solstice arcs into Act 2 macro stone detail",
+  "pacingFocus": "Smooth sundial shadow sweep every 3s, inlaid brass specular glint, poised magazine serif titles",
+  "worldSummary": "Refined architectural marble canvas inlaid with fine cobalt solstice lines and carved by a crisp moving sunlit brass shadow.",
+  "palette": {
+    "shadow": "#1F324E",
+    "base": "#E3DDD2",
+    "highlight": "#F7F3EA",
+    "accent1": "#235CA4",
+    "accent2": "#CFA03C"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Overhead architectural study of a honed warm-ivory marble slab inlaid with fine matte-cobalt geometric solstice lines where a slim sunlit brass ridge casts a razor-sharp diagonal shadow. Crisp golden directional sunlight drawing a single luminous brass highlight and crisp cool-slate shadow across inlaid marble. Clean overhead architectural geometry with expansive pale sunlit marble top half and fine inlaid arcs below. Rich non-monotone 60/30/10 palette anchored in #E3DDD2 and #F7F3EA with colored shadows #1F324E and jewel accents #235CA4 and #CFA03C. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep geometry ultra-minimal and museum-architectural (never an antique brass armillary globe)",
+    "Preserve wide calm honed marble space for crisp T1 serif typography"
+  ],
+  "neverRules": [
+    "Never add steampunk clock gears or ornate dials"
+  ],
+  "oklabHueSpreadDeg": 175.07,
+  "typographySpec": {
+    "label": "T1 · Editorial Magazine Serif",
+    "fonts": "Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line",
+    "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
+    "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

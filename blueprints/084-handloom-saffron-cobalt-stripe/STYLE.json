@@ -1,0 +1,41 @@
+{
+  "id": "084",
+  "slug": "handloom-saffron-cobalt-stripe",
+  "name": "Handloom Saffron & Cobalt Weave",
+  "family": "woven-silk-linen",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Spotless architectural handwoven cotton-and-silk textile featuring crisp rhythmic woven stripes of warm ivory, vivid cobalt blue, saffron gold, and thin emerald threads",
+  "lighting": "Warm directional studio daylight accentuating crisp tactile warp-and-weft thread intersections",
+  "framing": "Full-frame structured architectural weave canvas paired cleanly with tactile cream paper-strip typography",
+  "transition": "Smooth vertical textile glide moving cleanly across rhythmic handloom stripes into a macro weft Act 2",
+  "pacingFocus": "Gentle directional light sheen sweep every 3s, crisp architectural stripe glide, tactile paper-strip captions",
+  "worldSummary": "Architectural handwoven textile canvas balancing warm ivory, cobalt, saffron, and emerald woven threads under crisp raking daylight.",
+  "palette": {
+    "shadow": "#1B3154",
+    "base": "#E2DACB",
+    "highlight": "#F5EFE4",
+    "accent1": "#2258A4",
+    "accent2": "#D99828"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Spotless architectural handwoven cotton-and-silk textile featuring crisp rhythmic woven stripes of warm ivory, vivid cobalt blue, saffron gold, and thin emerald threads. Warm directional studio daylight accentuating crisp tactile warp-and-weft thread intersections. Full-frame structured architectural weave canvas paired cleanly with tactile cream paper-strip typography. Rich non-monotone 60/30/10 palette anchored in #E2DACB and #F5EFE4 with colored shadows #1B3154 and jewel accents #2258A4 and #D99828. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show crisp individual handwoven warp and weft threads in spotless geometric rhythm",
+    "Pair full-frame woven pattern with crisp T5 paper-strip captions for 1-second legibility"
+  ],
+  "neverRules": [
+    "Never fray edges or add dusty aged stains"
+  ],
+  "oklabHueSpreadDeg": 177.62,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

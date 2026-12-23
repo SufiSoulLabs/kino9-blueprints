@@ -1,0 +1,41 @@
+{
+  "id": "057",
+  "slug": "origami-light-pleats",
+  "name": "Backlit Origami Paper Pleats",
+  "family": "cut-paper-shadowbox",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Architectural folded heavy Japanese cotton paper tessellation lit from behind with shifting warm amber-coral and cool cerulean-blue light gradients",
+  "lighting": "Crisp raking directional light plus translucent warm backlighting sculpting alternating luminous and shaded geometric paper facets",
+  "framing": "Full-frame sculptural folded-paper geometric architecture with crisp rhythmic diagonals and glowing center band",
+  "transition": "Geometric paper pleats smoothly unfolding to reveal a calm open sunlit Act 2 paper plane",
+  "pacingFocus": "Traveling light-gradient shift across folded facets every 3s, micro-fold breath, bold display typography",
+  "worldSummary": "Architectural backlit origami paper sculpture where warm amber and cerulean light play across crisp folded cotton facets.",
+  "palette": {
+    "shadow": "#1D3354",
+    "base": "#D8D2C6",
+    "highlight": "#F7EFE2",
+    "accent1": "#2872AD",
+    "accent2": "#DF7E3E"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Architectural folded heavy Japanese cotton paper tessellation lit from behind with shifting warm amber-coral and cool cerulean-blue light gradients. Crisp raking directional light plus translucent warm backlighting sculpting alternating luminous and shaded geometric paper facets. Full-frame sculptural folded-paper geometric architecture with crisp rhythmic diagonals and glowing center band. Rich non-monotone 60/30/10 palette anchored in #D8D2C6 and #F7EFE2 with colored shadows #1D3354 and jewel accents #2872AD and #DF7E3E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Ensure crisp folded paper creases and genuine translucent paper thickness glow",
+    "Keep geometric folding elevated, museum-modern, and balanced"
+  ],
+  "neverRules": [
+    "Never look like shiny digital 3D CGI plastic"
+  ],
+  "oklabHueSpreadDeg": 164.74,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

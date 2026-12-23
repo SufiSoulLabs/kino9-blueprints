@@ -1,0 +1,41 @@
+{
+  "id": "029",
+  "slug": "iznik-cobalt-tulip-tile",
+  "name": "Iznik Cobalt & Coral Tile",
+  "family": "ceramic-tile-mosaic",
+  "typography": "T5",
+  "anchorImage": null,
+  "medium": "Hand-painted Ottoman Iznik glazed ceramic tile panel featuring flowing cobalt-blue, turquoise, and vibrant coral-red tulip scrollwork on luminous quartz-white glaze",
+  "lighting": "Warm angled gallery sunlight skimming glossy quartz glaze and casting soft arched window light across the panel",
+  "framing": "Full-frame luminous glazed ceramic panel animated by traveling warm sunlight and crisp paper-strip headlines",
+  "transition": "Diagonal warm sunbeam sweep revealing a crisp macro detail of turquoise-and-coral ceramic brushwork",
+  "pacingFocus": "Slow architectural pan across rhythmic floral glaze, warm light reflection glide every 3s",
+  "worldSummary": "Radiant Ottoman Iznik glazed ceramic tilework uniting quartz-white luster with cobalt, turquoise, and coral-red floral artistry.",
+  "palette": {
+    "shadow": "#153058",
+    "base": "#E4DFD4",
+    "highlight": "#F7F4EC",
+    "accent1": "#1E7F8C",
+    "accent2": "#CC3D32"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Hand-painted Ottoman Iznik glazed ceramic tile panel featuring flowing cobalt-blue, turquoise, and vibrant coral-red tulip scrollwork on luminous quartz-white glaze. Warm angled gallery sunlight skimming glossy quartz glaze and casting soft arched window light across the panel. Full-frame luminous glazed ceramic panel animated by traveling warm sunlight and crisp paper-strip headlines. Rich non-monotone 60/30/10 palette anchored in #E4DFD4 and #F7F4EC with colored shadows #153058 and jewel accents #1E7F8C and #CC3D32. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep the quartz glaze bright and clean with authentic subtle ceramic sheen",
+    "Use T5 cream paper strip labels so headlines remain effortless against intricate brushwork"
+  ],
+  "neverRules": [
+    "Never add cracks, dirt, or dark grunge grout"
+  ],
+  "oklabHueSpreadDeg": 179.94,
+  "typographySpec": {
+    "label": "T5 · Tactile Paper Strip Label",
+    "fonts": "Italic high-contrast serif headline + small-caps tracked accent sub-line printed on a warm cream cotton-paper slip",
+    "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
+    "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

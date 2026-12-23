@@ -1,0 +1,41 @@
+{
+  "id": "021",
+  "slug": "two-ink-riso-botanical",
+  "name": "Vermilion & Cobalt Riso Plate",
+  "family": "sunprint-riso-collage",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Two-pass Risograph screenprint on warm cream uncoated stock combining slightly offset cobalt blue and bright vermilion botanical silhouettes",
+  "lighting": "Crisp even studio daylight highlighting tactile uncoated paper fibers and subtle soy-ink overprint richness",
+  "framing": "Clean poster composition with generous top cream band and bold overlapping two-ink lower emblem",
+  "transition": "Second ink registration pass sliding cleanly into alignment to form a fresh Act 2 composition",
+  "pacingFocus": "Micro-registration ink snap every 3s, subtle halftone grain breath, bold two-color poster headlines",
+  "worldSummary": "High-craft two-ink Risograph print pairing vibrant cobalt and vermilion soy inks with crisp purple-indigo overprint overlaps on cream stock.",
+  "palette": {
+    "shadow": "#24244E",
+    "base": "#E6E0D4",
+    "highlight": "#F6F1E6",
+    "accent1": "#1F56B0",
+    "accent2": "#E34A33"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Two-pass Risograph screenprint on warm cream uncoated stock combining slightly offset cobalt blue and bright vermilion botanical silhouettes. Crisp even studio daylight highlighting tactile uncoated paper fibers and subtle soy-ink overprint richness. Clean poster composition with generous top cream band and bold overlapping two-ink lower emblem. Rich non-monotone 60/30/10 palette anchored in #E6E0D4 and #F6F1E6 with colored shadows #24244E and jewel accents #1F56B0 and #E34A33. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Show real translucent overprint where cobalt and vermilion overlap into deep plum",
+    "Use T4 bold two-color poster typography echoing the exact ink passes"
+  ],
+  "neverRules": [
+    "Never add fake grunge distressed brush splatters"
+  ],
+  "oklabHueSpreadDeg": 131.43,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}

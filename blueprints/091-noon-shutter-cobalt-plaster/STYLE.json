@@ -1,0 +1,41 @@
+{
+  "id": "091",
+  "slug": "noon-shutter-cobalt-plaster",
+  "name": "Noon Shutter Chiaroscuro",
+  "family": "daylight-noir-shadow",
+  "typography": "T4",
+  "anchorImage": null,
+  "medium": "Spotless warm ivory limestone wall sliced diagonally by razor-sharp midday wooden-shutter shadow bars meeting a slim architectural band of glazed cobalt tile at the base",
+  "lighting": "High-contrast bright Mediterranean midday sun casting graphic diagonal daylight-noir light stripes with cool blue-gray ambient fill",
+  "framing": "Minimalist graphic architectural wall plane where crisp diagonal light stripes drive rhythm across the frame",
+  "transition": "Wooden shutter slats gently tilting 12° to sweep graphic sunlit bars cleanly into Act 2 geometry",
+  "pacingFocus": "Slow razor-sharp diagonal light-bar drift every 3s, cobalt base glaze glint, bold display headlines",
+  "worldSummary": "Graphic Mediterranean daylight-noir canvas where crisp midday shutter stripes slice across warm ivory limestone and glazed cobalt tile.",
+  "palette": {
+    "shadow": "#1E2D44",
+    "base": "#DDD5C6",
+    "highlight": "#F6F1E6",
+    "accent1": "#1F59A6",
+    "accent2": "#D69436"
+  },
+  "platePrompt": "Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Spotless warm ivory limestone wall sliced diagonally by razor-sharp midday wooden-shutter shadow bars meeting a slim architectural band of glazed cobalt tile at the base. High-contrast bright Mediterranean midday sun casting graphic diagonal daylight-noir light stripes with cool blue-gray ambient fill. Minimalist graphic architectural wall plane where crisp diagonal light stripes drive rhythm across the frame. Rich non-monotone 60/30/10 palette anchored in #DDD5C6 and #F6F1E6 with colored shadows #1E2D44 and jewel accents #1F59A6 and #D69436. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.",
+  "doRules": [
+    "Keep it a pure graphic architectural light canvas (no cluttered console objects)",
+    "Use high-contrast daylight shadows with cool slate-blue fill — never flat pitch black"
+  ],
+  "neverRules": [
+    "Never revert to dark muddy night noir interiors"
+  ],
+  "oklabHueSpreadDeg": 174.74,
+  "typographySpec": {
+    "label": "T4 · Bold Poster Display",
+    "fonts": "Tight-tracked bold grotesque/geometric uppercase display (Neue Haas / Helvetica Now / Liberation Sans Bold) with 2-color accent word",
+    "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
+    "feel": "Museum exhibition poster / Criterion graphic impact"
+  },
+  "files": {
+    "styleMarkdown": "STYLE.md",
+    "lut3d": "grade.cube",
+    "keyframe": null
+  }
+}
