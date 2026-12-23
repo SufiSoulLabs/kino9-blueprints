@@ -33,6 +33,29 @@
     "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
     "feel": "A24 / indie film poetic stillness"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real pastel twilight limestone arch & warm glowing paper lantern paired with airy dusk-lit vellum cards & brass wire tags",
+    "turnPolarity": "Warm apricot-lantern glow rising against airy periwinkle dusk (luminous pastel atmosphere, never muddy dark-brown gloom)",
+    "proceduralEdge": "Warm translucent lantern-paper edge glow, soft architectural limestone plaster bevel, delicate dusk rim-light",
+    "numberDevice": "Individually suspended glowing paper lantern-tags or lit architectural arch niches illuminating in stepped cadence",
+    "pixelDestruction": "Soft luminous lantern-light bloom wash sweeping warm amber exposure across the dusk plane",
+    "finaleImprint": "Warm lantern shadow silhouette settling smoothly over a clean golden typographic colophon",
+    "foleyTexture": "Soft paper-lantern sway, distant stone-courtyard breeze, gentle wooden chime tap, warm cloth rustle",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

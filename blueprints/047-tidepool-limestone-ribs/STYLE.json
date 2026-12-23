@@ -33,6 +33,29 @@
     "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
     "feel": "A24 / indie film poetic stillness"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real pale submerged limestone & dancing sunlit caustic floor paired with floating botanical petals & water-etched stone markers",
+    "turnPolarity": "Deepening pool refraction shifting from pale limestone shallows into luminous turquoise/cobalt clarity with golden caustic veins",
+    "proceduralEdge": "Soft liquid meniscus edges, subtle refractive displacement along object boundaries, wet stone micro-porosity",
+    "numberDevice": "Floating ruby petals or smooth river-stone counters drifting as independent physical bodies across caustic ripples",
+    "pixelDestruction": "Expanding concentric water-ripple displacement wave dissolving pixel surfaces cleanly into Act 2",
+    "finaleImprint": "Single water droplet impact settling into a crisp stone-carved seal beneath shimmering caustics",
+    "foleyTexture": "Clean water droplet plink, gentle stone-step lap, damp pebble clack, soft sunlit surface shimmer",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

@@ -33,6 +33,29 @@
     "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
     "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real sunlit architectural glass / botanical specimen behind glass paired with frosted refractive index plates & prism strips",
+    "turnPolarity": "Prism refraction shift sweeping chromatic marigold/cobalt caustics across the frame without collapsing into dark gloom",
+    "proceduralEdge": "Crisp vertical fluted glass refraction ribs, optical edge caustics, specular glass chamfer — never flat frosted CSS boxes",
+    "numberDevice": "Refracted vertical prism bars splitting light across ribbed columns or etched glass measurement ticks",
+    "pixelDestruction": "Optical fluted-lens shutter sweep physically shearing and refracting pixel bands into the next world plane",
+    "finaleImprint": "Focused caustic light beam burning a crisp etched glass monogram onto the frosted threshold",
+    "foleyTexture": "Crystal glass chime tap, smooth glass slide across stone, crisp optical aperture click, airy sunlit resonance",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

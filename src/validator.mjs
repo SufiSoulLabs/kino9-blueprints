@@ -27,6 +27,8 @@ export const BANNED_TEXT_PATTERNS = [
   { name: 'slop_ui', re: /\b(frosted glassmorphism|hud kicker|chapter 01|highlight pill|border-left ribbon)\b/i },
   { name: 'banned_typo', re: /\b(typewriter mono|courier font|vertical sideways spine)\b/i },
   { name: 'etsy_cliche', re: /\b(boho mountain sun|needle-felt hill|swirling marbled wallpaper|hovering forest lantern)\b/i },
+  { name: 'rejected_style_samples', re: /\b(shadow puppet|liquid light show|scratched 16mm film|scratched film overlay)\b/i },
+  { name: 'slideshow_slop', re: /\b(css border-radius slide|sine-wave beep|marimba synth beep)\b/i },
 ];
 
 export const VALID_FAMILIES = new Set([
@@ -82,7 +84,7 @@ export function validateTheme(theme) {
   // Scan prose fields for banned Graveyard patterns
   const blob = [
     theme.name, theme.medium, theme.lighting, theme.framing,
-    theme.transition, theme.worldSummary, theme.platePrompt,
+    theme.transition, theme.pacingFocus, theme.worldSummary, theme.platePrompt,
   ].join(' | ');
   for (const rule of BANNED_TEXT_PATTERNS) {
     if (rule.re.test(blob)) {

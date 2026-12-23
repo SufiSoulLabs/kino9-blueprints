@@ -33,6 +33,29 @@
     "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
     "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real sunlit travertine/plaster architectural plane cut by razor-sharp hard shadows paired with crisp editorial broadsheet slips",
+    "turnPolarity": "Hard diagonal sun-angle pivot flipping bright stone into dramatic high-contrast indigo-shadow geometry (noir vibe in daylight)",
+    "proceduralEdge": "Razor-sharp architectural cast-shadow edges, heavy uncoated newsprint/broadsheet paper fiber rim, crisp letterpress bite",
+    "numberDevice": "Shadow-cast sundial segments or cropped broadsheet ledger columns revealed as the light slat sweeps across",
+    "pixelDestruction": "Hard architectural venetian/shutter shadow wipe slicing cleanly across pixels into the new focal crop",
+    "finaleImprint": "Bold letterpress block shadow closing down to leave crisp dark ink debossed into sunlit stone/paper",
+    "foleyTexture": "Heavy broadsheet fold snap, crisp mechanical shutter click, solid limestone tap, dry letterpress stamp thud",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

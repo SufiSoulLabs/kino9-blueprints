@@ -33,6 +33,29 @@
     "placement": "Centered in lower or upper calm open space so the visual atmosphere owns 90% of the frame",
     "feel": "A24 / indie film poetic stillness"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real stretched raw linen / flowing dyed silk fabric anchor paired with stitched thread evidence swatches & woven selvage labels",
+    "turnPolarity": "Unpicked seam or lifted raw silk drape revealing saturated jewel-toned lining beneath sunlit woven linen",
+    "proceduralEdge": "3-pass directional thread stitches (shadow + dyed thread body + specular glint), real warp/weft weave, pinked cloth edges",
+    "numberDevice": "Sewn 12-mark thread dial, individually stitched fabric tally bands, or pinned tailor specimen cards",
+    "pixelDestruction": "Physical seam-rip unzipping pixel cloth halves along stitched grain to expose the hidden fabric lining",
+    "finaleImprint": "Tightly stitched woven collector monogram finishing its last pull-through knot cleanly on raw linen",
+    "foleyTexture": "Taut linen thread pull, soft wooden embroidery-hoop tap, crisp shears snip, flowing raw-silk brush",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

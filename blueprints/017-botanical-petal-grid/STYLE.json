@@ -33,6 +33,29 @@
     "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
     "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real raw cotton rag / translucent vellum desk anchor paired with deckle-edged archival specimen slips & pinned plates",
+    "turnPolarity": "Sheet tear or lifted translucent vellum layer revealing vivid crimson/ochre collector stock beneath (daylight revelation)",
+    "proceduralEdge": "Fractal torn & deckle paper borders with pale fiber rims, cotton weave grain, subtle 1–2px ink plate misregistration",
+    "numberDevice": "Torn sheet fraction (e.g. 22% ripped clean), hand-numbered archival ledger strips cropped off-frame, or stepped wax-seal tallies",
+    "pixelDestruction": "Physical deckle tear or live ember burn front eating ragged charred pixels straight through the top sheet alpha",
+    "finaleImprint": "Crisp blind-deboss press shadow closing down into cotton paper, leaving a clean ink/wax collector seal",
+    "foleyTexture": "Heavy cotton paper snap, crisp deckle tear, dry pencil scratch, soft brass-weight desk thud",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

@@ -33,6 +33,29 @@
     "placement": "Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line",
     "feel": "Monocle / Kinfolk / New Yorker quiet literary authority"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real handmade mulberry washi sheet anchor paired with controlled indigo sumi-ink plates & 24k gold-leaf accents",
+    "turnPolarity": "Concentrated indigo ink wash bleeding cleanly along wet paper fibers while warm gold leaf catches directional side-light",
+    "proceduralEdge": "Organic capillary ink feathering along mulberry fibers, jagged torn gold-leaf flakes with directional metallic sheen",
+    "numberDevice": "Individual brush-stroke tally marks or separate hand-torn gold-leaf squares landing on open washi breathing space",
+    "pixelDestruction": "Capillary wet-ink diffusion front expanding through paper fiber noise mask into the next plate",
+    "finaleImprint": "Carved stone hanko shadow pressing down to leave a crisp vermilion/gold wet-ink imprint on raw washi",
+    "foleyTexture": "Soft bamboo-brush stroke on mulberry paper, crisp washi sheet settle, tiny stone-seal press thud",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

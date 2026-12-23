@@ -21,14 +21,15 @@ Build **intentional, tactile, editorial design canvases** — surfaces, craft pl
 
 ---
 
-## 2. Color & Pacing Laws
+## 2. Color, Polarity & Pacing Laws
 - **Strictly Non-Monotone (60 / 30 / 10):** Every palette must carry warm/cool multi-hue richness (verified OKLab hue spread `>= 45°`). Colored shadows only — never flat `#000` black voids.
-- **30-Second Faceless Retention Grammar (10 Beats, ~3s each):**
-  - **Beat 1 (0–3s):** Clean, uncluttered opening hook — max 1–2 focal elements, zero visual crowding.
-  - **Beats 2–4 (3–12s):** Micro-physical motion every ~3s (raking light shift, paper/silk drift, caustic ripple, halftone registration slip, shadow sweep).
-  - **Beat 5 (12–15s) Midpoint Physical Shift:** Native transition made of the world (ember burn, silk curtain sweep, paper fold/peel, sliding registration block, fluted-glass refraction wipe, caustic ripple dissolve) — never a bare digital crossfade.
-  - **Beats 6–9 (15–27s):** Layered Act 2 depth & visual escalation every ~3s — never a dead static pause.
-  - **Beat 10 (27–30s):** Clean tactile closing seal / breath-out.
+- **Noir as Vibe, Not Mandatory Dark Mode:** Do **not** force a dark act on every reel by default. Let Act 2 turn on **physical/color revelation** (e.g. tearing onto vivid crimson stock, fracturing glazed tile, exposing a cyanotype negative, opening a warm textile lining); reserve deep nocturnal/twilight stages strictly when earned by the world.
+- **Flagship Reference Worlds Always Preserved:** **`Press Table`** (sunlit rag broadsheet + die-cut hero + cobalt halftone + live ember burn) and **`Shadow Lightbox`** (7-layer backlit cut-paper theatre + glowing lantern + paper curtain) sit alongside the 13 pinned `anchors/` as gold-standard craft references.
+- **30–45s High-Velocity Explainer Grammar (See `CINEMA_CRAFT_LAWS.md`):**
+  - **Frame 0:** Finished scroll-stopping composition (never fade from blank).
+  - **Every 1.5–2.5s:** A physical storytelling event on one persistent stage (15fps twos Z-drop landings, discrete stepped counters, evidence inserts cropped off-frame, carried-object seams) — zero dead holds `> 1.2s` outside a `260ms` dramatic silence vacuum.
+  - **Midpoint Turn:** Real pixel-level physical transformation made of the world (burn front, kintsugi fracture, seam rip, prism bleach) — never bare crossfades.
+  - **Finale:** Clean physical collector imprint (shadow of block/seal closing in + wet ink or embossed clay settling cleanly).
 
 ---
 
@@ -38,6 +39,7 @@ Text must be **horizontal, effortless to read on mobile in 1 second**, and feel 
 - **YES — `T4` Bold Poster Display:** Tight, crisp uppercase sans display with a 2-color accent highlight (*museum exhibition poster*).
 - **YES — `T5` Tactile Paper Strip Label:** Physical warm cream cotton-paper slip (`-1°` natural angle, crisp drop shadow) carrying italic serif ink + small caps.
 - **SECONDARY — `T2` Whispered Cinema Subtitle:** Small wide-tracked centered caption letting the frame own 90% of visual weight.
+- **Voice-Synced Active-Word Captions (Explainer Reels):** Horizontal crisp serif with a single punch word highlighted in crimson/terracotta (daylight) or warm gold/ochre (deep stage); words land via short transform offset + fast clear, never opacity-only fades.
 - **NEVER — `T3` Typewriter Mono** (cut: feels like lo-fi essay blog) and **NEVER — `T6` Vertical Sideways Spine** (cut: hurts fast mobile legibility).
 - **NEVER — Slop UI Overlays:** No frosted glassmorphism boxes, no corner HUD kickers (`CHAPTER 01 //`), no one-sided neon accent ribbons, no subtitle highlight pills.
 
@@ -53,7 +55,9 @@ Text must be **horizontal, effortless to read on mobile in 1 second**, and feel 
 | Urban neon glass blocks, roadside diners, asphalt (`M`, `R`) | 2026-12-22 | Harsh artificial city neon, parking lots, and roadside grit | Natural daylight, candlelight, lantern glow, and prism light |
 | Random lifestyle objects-on-tables & cheesy AI metaphors (`1`, `4`, `6`, `11`, `J`, `T`) | 2026-12-22 | Stock decor photos (rock on cloth, curtain + glass) or corny fantasy tropes (paper boat in pool, hovering forest lantern) | Grounded architectural thresholds & graphic editorial surfaces |
 | Etsy boho abstract paper hills, wool-felt hills, flat storybook bridge (`10`, `X`, `F`) | 2026-12-22 | Generic Pinterest boho wall-art clipart or cutesy craft-kit illustration | Adult sleek 3D cut-paper (`O`), riso collage (`S`), fine botanical etchings (`7`) |
+| Shadow puppets, liquid light show, scratched film (`exhibit-b/style_samples` #3, #5, #6) | 2026-12-22 | Rejected in owner style tests (gimmicky/psychedelic/noisy) | Confirmed YES mediums: Sun-print cyanotype (#1), refined embroidery (#2), Polish poster energy (#4) |
 | Formless swirling textures / full-frame paint smears (`P`, `12`) | 2026-12-22 | Wall-to-wall chaotic smears or decorative marbling without focal structure | Disciplined ink bloom with generous open paper breathing room (`V`) |
 | Sterile monotone models & harsh black-line mosaics (`U`, `W`) | 2026-12-22 | Near-monotone white plaster (`U`) or heavy black leadlines with clashing primaries (`W`) | Warm, harmonious, balanced glazed tilework (`Card 5`, `Card 8`) |
-| Crowded Scene 1 & slow 5-beat pacing | 2026-12-22 | Cluttered opening frame + dead stretches where nothing changes | Clean 1–2 element opener escalating into rich 10-beat rhythm |
+| CSS `border-radius` slides, bare crossfades & sine-wave synth beeps (`azulejo_30s` v1 `4/10`) | 2026-12-23 | Looked/sounded like an HTML slideshow with pasted layers & cheap beeps | Float-32 shared studio lamp, 15fps Z-drop shadows, procedural craft edges, band-pass organic Foley (`CINEMA_CRAFT_LAWS.md`) |
+| Crowded Scene 1 & slow 5-beat pacing | 2026-12-22 | Cluttered opening frame + dead stretches where nothing changes | Clean 1–2 element opener escalating into 1.5–2.5s kinetic rhythm |
 | Typewriter mono (`T3`) & vertical spine text (`T6`) | 2026-12-22 | Lo-fi blog vibe (`T3`) and sideways mobile reading friction (`T6`) | Crisp horizontal `T1` serif, `T4` poster, `T5` paper strip, `T2` subtitle |

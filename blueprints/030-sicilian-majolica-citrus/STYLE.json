@@ -33,6 +33,29 @@
     "placement": "Crisp upper graphic margin above focal craft subject; zero overlap with key hero geometry",
     "feel": "Museum exhibition poster / Criterion graphic impact"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real architectural stone/kiln-glazed hero tile plane paired with hand-chiseled ceramic evidence plaques & clay tokens",
+    "turnPolarity": "Physical kiln-glaze fracture revealing warm terracotta or deep cobalt slip beneath the sunlit glaze (no default dark blackout)",
+    "proceduralEdge": "Irregular hand-chiseled clay bevels, directional glaze specular wrap, grout micro-relief, zero CSS border-radius rectangles",
+    "numberDevice": "Individually angled glazed ceramic tiles landing on separate paths/settles or a kiln-stamped clay tally bar",
+    "pixelDestruction": "Voronoi ceramic fracture splitting real pixel shards apart with molten-gold alpha seam rims (Kintsugi reveal)",
+    "finaleImprint": "Clean wooden kiln-block shadow closing over wet clay, leaving an embossed ceramic maker mark (zero hovering clipart tool)",
+    "foleyTexture": "Ceramic tile clink, stone-brush scrape, terracotta tap, subtle kiln-crack snap (band-pass filtered organic impulses)",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

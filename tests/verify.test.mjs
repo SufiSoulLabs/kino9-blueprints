@@ -55,6 +55,12 @@ test('validator actively rejects Graveyard traps, monotone palettes, dead #000 s
   const graveyardProp = { ...base, medium: 'Antique brass globe and pocketwatch on crumbling plaster' };
   assert.ok(validateTheme(graveyardProp).some((e) => e.includes('Graveyard hard-ban')));
 
+  const rejectedSample = { ...base, medium: 'Psychedelic liquid light show with shadow puppet silhouettes' };
+  assert.ok(validateTheme(rejectedSample).some((e) => e.includes('rejected_style_samples')));
+
+  const slideshowSlop = { ...base, pacingFocus: 'CSS border-radius slide cards with sine-wave beep cues' };
+  assert.ok(validateTheme(slideshowSlop).some((e) => e.includes('slideshow_slop')));
+
   const clonePair = validateCatalog([base, { ...base, id: '999', slug: 'secret-clone', name: 'Secret Clone' }]);
   assert.equal(clonePair.ok, false);
   assert.ok(clonePair.errors.some((e) => e.includes('Clone alert')));
@@ -79,21 +85,44 @@ test('generated 33^3 Adobe .cube LUT has exact 35,937 valid RGB triplets and lif
   assert.ok(first.every((v) => v >= 0.005 && v <= 1.0), `Unexpected black floor triplet: ${first}`);
 });
 
-test('built blueprints/ folder contains all 100 STYLE.md, STYLE.json, grade.cube + 13 keyframe.jpg files', () => {
+test('CINEMA_CRAFT_LAWS.md exists and documents all 12 world-agnostic production laws', () => {
+  const lawsPath = path.join(ROOT, 'CINEMA_CRAFT_LAWS.md');
+  assert.equal(fs.existsSync(lawsPath), true, 'Missing CINEMA_CRAFT_LAWS.md');
+  const lawsText = fs.readFileSync(lawsPath, 'utf8');
+  for (let i = 1; i <= 12; i++) {
+    assert.ok(lawsText.includes(`## ${i}. `), `CINEMA_CRAFT_LAWS.md missing Law ${i}`);
+  }
+});
+
+test('built blueprints/ folder contains all 100 upgraded STYLE.md, STYLE.json, grade.cube + 13 keyframe.jpg files', () => {
   for (const t of catalog) {
     const dir = path.join(ROOT, 'blueprints', `${t.id}-${t.slug}`);
-    assert.equal(fs.existsSync(path.join(dir, 'STYLE.md')), true, `Missing STYLE.md for ${t.id}`);
-    assert.equal(fs.existsSync(path.join(dir, 'STYLE.json')), true, `Missing STYLE.json for ${t.id}`);
+    const mdPath = path.join(dir, 'STYLE.md');
+    const jsonPath = path.join(dir, 'STYLE.json');
+    assert.equal(fs.existsSync(mdPath), true, `Missing STYLE.md for ${t.id}`);
+    assert.equal(fs.existsSync(jsonPath), true, `Missing STYLE.json for ${t.id}`);
     assert.equal(fs.existsSync(path.join(dir, 'grade.cube')), true, `Missing grade.cube for ${t.id}`);
     if (t.anchorImage) {
       assert.equal(fs.existsSync(path.join(dir, 'keyframe.jpg')), true, `Missing keyframe.jpg for anchor ${t.id}`);
     }
     const spread = paletteHueSpread(t.palette);
     assert.ok(spread >= 45, `${t.id} hue spread ${spread} < 45`);
+
+    const parsed = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    assert.equal(parsed.cinemaCraft?.foregroundFpsOnTwos, 15, `${t.id} missing cinemaCraft twos fps`);
+    assert.equal(parsed.cinemaCraft?.silenceVacuumMs, 260, `${t.id} missing 260ms silence vacuum`);
+    assert.equal(parsed.cinemaCraft?.criticGateDefault, 'REVISE', `${t.id} missing REVISE critic default`);
+    assert.ok(parsed.cinemaCraft?.pixelDestruction, `${t.id} missing family pixelDestruction`);
   }
-  // Spot-check rendered STYLE.md contains all 7 sections
-  const sampleMd = renderStyleMarkdown(catalog[0]);
-  for (const heading of ['## 1.', '## 2.', '## 3.', '## 4.', '## 5.', '## 6.', '## 7.']) {
-    assert.ok(sampleMd.includes(heading), `STYLE.md missing ${heading}`);
+
+  // Verify on-disk rendered STYLE.md contains all 8 sections + key cinema craft clauses
+  const sampleDiskMd = fs.readFileSync(path.join(ROOT, 'blueprints', `${catalog[0].id}-${catalog[0].slug}`, 'STYLE.md'), 'utf8');
+  assert.equal(sampleDiskMd, renderStyleMarkdown(catalog[0]), 'On-disk STYLE.md out of sync with generator.mjs — run npm run build');
+  for (const token of [
+    '## 1.', '## 2.', '## 3.', '## 4.', '## 5.', '## 6.', '## 7.', '## 8.',
+    'Ambition Lock:', 'CINEMA_CRAFT_LAWS.md', 'floor(t * 15) / 15',
+    'lut3d=file=grade.cube:interp=tetrahedral', '260 ms', 'Starts at `REVISE`',
+  ]) {
+    assert.ok(sampleDiskMd.includes(token), `STYLE.md missing required craft token: ${token}`);
   }
 });

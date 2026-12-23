@@ -33,6 +33,29 @@
     "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
     "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real textured printmaker press bed / botanical specimen anchor paired with 2-ink Risograph halftone cut-outs & cyanotype proofs",
+    "turnPolarity": "UV exposure inversion or second-pass Riso drum overprint flipping paper stock into deep Prussian blue or fluorescent vermilion",
+    "proceduralEdge": "Rotated halftone ink dots, brushed cyanotype chemical wash edges, deckled newsprint cutouts with 1.5px color offset",
+    "numberDevice": "Overprinted halftone bar columns with visible ink misregistration or individually cut specimen index slips",
+    "pixelDestruction": "UV cyanotype bleach wave or physical stencil screen pull wiping pixel-level ink across the frame",
+    "finaleImprint": "Wet press-block shadow settling onto rag paper, leaving a sharp 2-ink collector colophon mark",
+    "foleyTexture": "Riso drum mechanical tick, heavy print-sheet flip, chemical tray brush wash, sharp wooden press thump",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",

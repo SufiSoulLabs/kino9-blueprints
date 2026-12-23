@@ -33,6 +33,29 @@
     "placement": "Physical paper strip resting at natural -1.2° angle with soft 2mm directional drop shadow inside clean upper third",
     "feel": "Archival specimen slip / physical printmaker label (never frosted digital glassmorphism)"
   },
+  "cinemaCraft": {
+    "anchorAndEvidence": "Real multi-plane backlit cotton-paper diorama box paired with hand-cut layered silhouette cards & paper theatre curtains",
+    "turnPolarity": "Warm internal lantern backlight blooming behind deep indigo/teal cut-paper layers (earned luminous depth, never flat black)",
+    "proceduralEdge": "1px lit knife-cut paper bevels, real physical paper thickness casting multi-plane colored shadows onto recessed layers",
+    "numberDevice": "Individually recessed cut-paper step risers or numbered theatre wing tabs landing on separate Z-planes",
+    "pixelDestruction": "Physical layered paper-curtain draw or knife-slit reveal peeling back pixel planes to expose the inner lantern chamber",
+    "finaleImprint": "Clean backlit paper aperture iris closing around a crisp embossed silhouette collector mark",
+    "foleyTexture": "Cardstock slide against paper channel, crisp craft-knife score, light cardboard tap, warm lantern-paper rustle",
+    "foregroundFpsOnTwos": 15,
+    "cameraFpsOnOnes": 30,
+    "silenceVacuumMs": 260,
+    "loudnessTargetLufs": -15,
+    "criticGateDefault": "REVISE",
+    "criticDimensions": [
+      "composition",
+      "light",
+      "type",
+      "texture",
+      "motion",
+      "props",
+      "sound"
+    ]
+  },
   "files": {
     "styleMarkdown": "STYLE.md",
     "lut3d": "grade.cube",
