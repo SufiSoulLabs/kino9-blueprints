@@ -1,28 +1,28 @@
-# Using Kino9 Blueprints in Claude or Antigravity
+# Handoff — Resume Exactly Here
 
-## Option 1 · Direct a `10/10` Explainer Reel Using Any Existing Blueprint (Fastest)
-Pick any theme from `blueprints/001-*` through `blueprints/100-*`, then paste this into **Claude** or **Antigravity**:
+**Updated:** 2026-12-24 (`SufiSoulLabs/kino9-blueprints`, `main`)
 
-```text
-Read TASTE_COMPASS.md, CINEMA_CRAFT_LAWS.md, and blueprints/013-sunlit-azulejo-pattern/STYLE.md
-(Also inspect blueprints/013-sunlit-azulejo-pattern/keyframe.jpg if present.)
-Goal: Direct and build a 30-second 9:16 faceless explainer reel on [YOUR TOPIC] strictly following that Style Blueprint and all 16 Cinema Craft Laws.
-Done when:
-- Multi-angle 35mm plates + surface-fused perspective typography (zero side-view cutouts pasted onto top-down tables, zero drawn solid-color tile boxes, zero floating subtitle bars), living in-frame motion, float-32 shared lamp, 15fps twos Z-drops, pixel-level midpoint turn, physical acoustic score + organic Foley (or broadcast-DSP voiceover) with 260ms silence vacuum, and FFmpeg grade.cube + bloom + shoulder + grain finishing.
-- Passed the Look-Test-First 8-beat Preflight Contact Sheet against keyframe.jpg AND audited on the final encoded BT.709 MP4 against the 7-dimension 0–4 Critic Gate (starting at REVISE).
-Constraints: Zero deviations into the Taste Compass Graveyard. Keep Frame 0 settled and uncluttered. Do not default Act 2 to dark mode unless earned by the world.
+## Where We Are on "Straight to Quality" (`exhibit-b/docs/handbook.md`)
+
+| Step | Status | Verified Result / Owner Verdict |
+|---|---|---|
+| **1. It runs** | **DONE** | Copied `starter/` cleanly from `exhibit-b` (`1059eb8`, with `/usr/bin/google-chrome` fallback in `starter/render.cjs`). `starter/example` rendered & passed `kit.py check`: **`-16.0 LUFS`, peak `-4.1 dB`, worst-frame IG SSIM `0.939`, `0` layout errors (`OK`)**. |
+| **2. It can speak** | **DONE** | Voiced via `Qwen3-TTS 1.7B` (`"Ryan"`, Modal `exhibit-b` `Voice.speak`) through `starter/kit.py` `DSP` (`2.10 words/s` on Line 1). Owner verdict: ***"Yes the voice works"***. |
+| **Part 5: Own Look (First 6 Stills)** | **DONE** | Made 6 radically different stills of one concrete subject/moment (**1822 Fresnel lighthouse lens: one flame bent into a 20-mile beam**) *before* opening Exhibit B's looks (`docs/stills/part5_six_stills_board.png`). Owner verdict (exact words): ***"Not at all 1 and 5. 3 and 4 are a maybe. 2 and 6 are nice"***. |
+| **3. One finished frame** | **AWAITING VERDICT** | Studied `exhibit-b/docs/experiments/README.md` *after* Part 5 verdict, then built BOTH winning finalists inside `starter/` with self-contained plates, dual-shadow weight, single-word caption marking, and `0` safe-zone layout errors (`docs/stills/step3_two_finished_frames.png`):<br>• **Finalist A (`starter/look_enamel/`):** Cloisonné Enamel & Brass Relief on real patinated wrought slate (`source/medallion_plate.jpg`).<br>• **Finalist B (`starter/look_vellum/`):** Architectural Vellum Shadow Stage (GrabCut silhouette) on real walnut workbench (`source/theatre_plate.jpg`). |
+| **4. Ten finished seconds** | **NEXT** | Once the owner picks **A (Enamel)** or **B (Vellum)** (or requests a tweak), build a 10-second finished floor inside `starter/` with: finished lit Frame 0 + abrupt event, real `Ryan` voice (`2.0–2.4 words/s`, joining short lines), **material-native turn** (Enamel: brass bezel hinges open like an astrolabe locket revealing stepped crystal cross-section; Vellum: outer arch & coastal layers slide apart on twos as concentric vellum rings ignite outward), recorded CC0 SFX from `assets/sfx/` (zero room-tone beds), `kit.py check` `OK`, and a **fresh independent critic** (`starter/critic.md`) verdict = `SHIP`. |
+| **5. Lock the floor** | **PENDING** | Save the approved 10s film as the file to beat; write its look down in 10 lines. |
+| **6. Experiment** | **PENDING** | Hold script, voice, and timing constant; change one look variable at a time (5s tests -> owner verdict). |
+
+## Quick Reproduce Commands (Next Session)
+
+```bash
+cd starter
+npm install && npm install --no-save playwright
+python3 look_enamel/assets.py && python3 kit.py time look_enamel && python3 kit.py still look_enamel 0,1.2
+python3 look_vellum/assets.py && python3 kit.py time look_vellum && python3 kit.py still look_vellum 0,1.2
 ```
 
-## Option 2 · Spin a Brand-New 101st Theme Aligned to Your Eye
-```text
-Read AGENTS.md, TASTE_COMPASS.md, and CINEMA_CRAFT_LAWS.md.
-Goal: Design 3 brand-new 9:16 faceless explainer Style Blueprints that are structurally distinct from everything in data/catalog-100.json.
-Done when: Adding them and running `npm run build && npm test` passes (Hard Bans, Observable Physics anti-slop prompt lint, OKLab hue spread >= 45°, No-Clone check, 42-verdict calibration, and 16-law Cinema Craft spec checks).
-Constraints: Match the 4 proven editorial canvas territories; zero Graveyard violations; use only T1, T4, T5, or secondary T2 typography.
-```
-
-## Session Handoff Snapshot (2026-12-23)
-- **Goal & definition of done:** Standalone portable 100-Theme Explainer Style Blueprint Kit (`kino9-blueprints`) aligned to 42 human calibration verdicts + 16 world-agnostic Cinema Craft Laws (adapted from `exhibit-b`, `reel-cinema-plates`, `still-to-film`, `banana3-25d-parallax`, and our live `v1 -> v2 -> v3` Azulejo builds without cloning any brand), emitting upgraded `STYLE.md`, `STYLE.json`, and `grade.cube` for all 100 themes plus 13 pinned `9:16` visual anchors.
-- **Constraints:** Zero runtime npm dependencies, no build step, `npm test` passes `<1s`, strict Taste Compass + 16-Law enforcement.
-- **Verified state:** See latest `npm run validate && npm run build && npm test` output and git log in `/home/antigravity/SufiSoulLabs/kino9-blueprints`.
-- **Next discriminating check:** Push craft quality to a true `10/10` on real rendered reels before packaging into a finalized Skill.
+- **Unit tests:** `npm test` (repo root — 7/7 passing).
+- **Voice studio:** Modal app `exhibit-b`, class `Voice.speak.remote(list_of_lines, speaker="Ryan", instruct=..., seed=...)` (uses `$MODAL_TOKEN_ID` / `$MODAL_TOKEN_SECRET` from env; auto-scales down in 60s).
+- **Hard constraint:** Keep **repo-only** — do NOT create `SKILL.md` or save a global Agent Skill until the owner confirms our craft hits `10/10`.

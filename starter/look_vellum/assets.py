@@ -9,12 +9,11 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from materials import W, H, f32, save, blur
 
-ART = Path("/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/a2855e05-aeff-46cd-b88a-71ed74231adc")
 HERE = Path(__file__).resolve().parent
 os.chdir(HERE)
 os.makedirs("assets", exist_ok=True)
 
-raw_bgr = cv2.imread(str(ART / "p5_s6_vellum_theatre_1798084576072.jpg"), cv2.IMREAD_COLOR)
+raw_bgr = cv2.imread(str(HERE / "source" / "theatre_plate.jpg"), cv2.IMREAD_COLOR)
 raw = raw_bgr[:, :, ::-1].astype(f32) / 255.0
 rh, rw = raw.shape[:2]  # 1344 x 756
 

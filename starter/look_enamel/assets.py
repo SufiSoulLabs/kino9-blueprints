@@ -9,13 +9,12 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from materials import W, H, f32, save, _noise, blur
 
-ART = Path("/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/a2855e05-aeff-46cd-b88a-71ed74231adc")
 HERE = Path(__file__).resolve().parent
 os.chdir(HERE)
 os.makedirs("assets", exist_ok=True)
 
-# 1. Ground: real patinated iron-slate workshop surface sampled from p5_s2_enamel_seachart (seamless, Instagram-safe)
-src = cv2.imread(str(ART / "p5_s2_enamel_seachart_1798084573881.jpg"), cv2.IMREAD_COLOR)
+# 1. Ground: real patinated iron-slate workshop surface sampled from source/medallion_plate.jpg (seamless, Instagram-safe)
+src = cv2.imread(str(HERE / "source" / "medallion_plate.jpg"), cv2.IMREAD_COLOR)
 src_rgb = src[:, :, ::-1].astype(f32) / 255.0
 top_slate = cv2.resize(src_rgb[0:300, :], (W, 960), interpolation=cv2.INTER_CUBIC) * 0.52
 bot_slate = cv2.resize(src_rgb[1035:1344, :], (W, 960), interpolation=cv2.INTER_CUBIC) * 0.88
