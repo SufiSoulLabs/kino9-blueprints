@@ -88,18 +88,12 @@ test('generated 33^3 Adobe .cube LUT has exact 35,937 valid RGB triplets and lif
   assert.ok(first.every((v) => v >= 0.005 && v <= 1.0), `Unexpected black floor triplet: ${first}`);
 });
 
-test('CINEMA_CRAFT_LAWS.md documents all 16 laws and portable SKILL.md exists for Antigravity & Claude', () => {
+test('CINEMA_CRAFT_LAWS.md exists and documents all 16 world-agnostic production laws', () => {
   const lawsPath = path.join(ROOT, 'CINEMA_CRAFT_LAWS.md');
   assert.equal(fs.existsSync(lawsPath), true, 'Missing CINEMA_CRAFT_LAWS.md');
   const lawsText = fs.readFileSync(lawsPath, 'utf8');
   for (let i = 1; i <= 16; i++) {
     assert.ok(lawsText.includes(`## ${i}. `), `CINEMA_CRAFT_LAWS.md missing Law ${i}`);
-  }
-  for (const rel of ['SKILL.md', '.agents/skills/kino9-reel-blueprints/SKILL.md']) {
-    const p = path.join(ROOT, rel);
-    assert.equal(fs.existsSync(p), true, `Missing ${rel}`);
-    const txt = fs.readFileSync(p, 'utf8');
-    assert.ok(txt.startsWith('---\nname: kino9-reel-blueprints\n'), `${rel} missing valid YAML frontmatter`);
   }
 });
 

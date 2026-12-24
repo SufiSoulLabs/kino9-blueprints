@@ -3,10 +3,9 @@
 Read [TASTE_COMPASS.md](TASTE_COMPASS.md) and [CINEMA_CRAFT_LAWS.md](CINEMA_CRAFT_LAWS.md) before designing, generating, or animating any 9:16 faceless explainer reel.
 
 ## What This Repo Is
-A portable, zero-dependency **100-Theme Explainer Style Blueprint Kit & Agent Skill** calibrated on **42 human visual/typography verdicts** + **16 battle-tested Cinema Craft Laws** (adapted from real production reels without cloning any single brand), built to direct `1080×1920` faceless reels in **Antigravity** or **Claude**.
+A portable, zero-dependency **100-Theme Explainer Style Blueprint Kit** calibrated on **42 human visual/typography verdicts** + **16 battle-tested Cinema Craft Laws** (adapted from real production reels without cloning any single brand), built to direct `1080×1920` faceless reels in **Antigravity** or **Claude**.
 
 ## Where Things Live
-- `SKILL.md` & `.agents/skills/kino9-reel-blueprints/SKILL.md` — Progressive-disclosure Agent Skill auto-discovered by Antigravity & Claude.
 - `TASTE_COMPASS.md` — Locked visual territories, typography rules, flagship anchor worlds (`Press Table`, `Shadow Lightbox`, + 13 pinned frames), and dated Graveyard (hard bans).
 - `CINEMA_CRAFT_LAWS.md` — The 16 non-negotiable multi-angle 35mm, surface-fusion, living-still 2.5D/3D, float-32 lighting, 15fps Z-drop, FFmpeg finishing, physical score/voice DSP, preflight, and `0–4` critic rules separating `10/10` cinema from `4/10` slides.
 - `anchors/` — 13 human-approved `9:16` visual anchor frames pinned in Git.
