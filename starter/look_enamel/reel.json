@@ -1,0 +1,25 @@
+{
+  "title": "Step 3 Finalist A: Cloisonne Enamel & Brass Relief",
+  "fonts": ["newsreader/700.css", "newsreader/700-italic.css", "ibm-plex-mono/600.css"],
+  "voice": {
+    "speaker": "Ryan",
+    "instruct": "A dry, deadpan narrator, slightly amused. Brisk and clipped, about 160 words per minute, never excited, never salesy. Clean consonants. No dramatic pauses; keep the lines moving."
+  },
+  "captions": {
+    "font": "700 54px Newsreader, serif",
+    "color": "#F4EDE0",
+    "mark": "#C8821A",
+    "markColor": "#14110D",
+    "halo": "rgba(18, 20, 24, 0.85)",
+    "y": 1248
+  },
+  "lead_in": 0.25,
+  "tail": 0.8,
+  "lines": [
+    {
+      "spoken": "How one candle flame crossed twenty miles of dark sea.",
+      "caption": "How one *candle* crossed twenty miles of dark sea."
+    }
+  ],
+  "sounds": []
+}

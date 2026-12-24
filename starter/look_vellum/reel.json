@@ -1,0 +1,25 @@
+{
+  "title": "Step 3 Finalist B: Architectural Vellum Shadow Stage",
+  "fonts": ["newsreader/700.css", "newsreader/700-italic.css", "ibm-plex-mono/600.css"],
+  "voice": {
+    "speaker": "Ryan",
+    "instruct": "A dry, deadpan narrator, slightly amused. Brisk and clipped, about 160 words per minute, never excited, never salesy. Clean consonants. No dramatic pauses; keep the lines moving."
+  },
+  "captions": {
+    "font": "700 54px Newsreader, serif",
+    "color": "#F7F1E5",
+    "mark": "#C97D2E",
+    "markColor": "#16120D",
+    "halo": "rgba(20, 15, 11, 0.88)",
+    "y": 1248
+  },
+  "lead_in": 0.25,
+  "tail": 0.8,
+  "lines": [
+    {
+      "spoken": "How one candle flame crossed twenty miles of dark sea.",
+      "caption": "How one *candle* crossed twenty miles of dark sea."
+    }
+  ],
+  "sounds": []
+}

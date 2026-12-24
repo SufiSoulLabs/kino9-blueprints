@@ -29,3 +29,11 @@
   - **One Rule:** Every object must earn its light physically (refraction, transmission, carved shadow, or fired glaze on a real material) — no digital glow overlays, no flat UI cards, no generic stock desks, and nothing borrowed from Exhibit B's paper/noir world.
   - **Six Stills Produced:** (1) Optical Bench (crown glass & brass macro, daylight caustics), (2) Enamel Seachart (cloisonné relief, nocturnal beacon), (3) Stained Glass (mouth-blown leaded window, backlit candle), (4) Terracotta Relief (carved clay & cobalt glaze, raking noon sun), (5) Woodblock Bokashi (carved kozo & stamped 24k gold leaf, flat gallery light), (6) Vellum Theatre (layered cut-paper stage, warm inner glow).
 - **Next:** Await owner's verdict (**like / maybe / no** + **what they noticed first**) before opening Exhibit B's worked looks, building Step 3's finished lit object, or rendering Step 4's 10-second floor.
+
+## 2026-12-24 — Owner Verdict on Step 2 (Voice) & Part 5 (Six Stills) + Exhibit B Study
+- **Voice (Step 2):** Owner confirmed: *"Yes the voice works"* (`Ryan`, dry/brisk through `starter/kit.py` DSP).
+- **Part 5 Six Stills Verdict (exact words):**
+  - *"Not at all 1 and 5."* (Dropped: Optical Bench daylight macro & flat Woodblock Bokashi print.)
+  - *"3 and 4 are a maybe."* (Parked: Stained Glass & Terracotta Relief.)
+  - *"2 and 6 are nice"* (Advancing to Step 3 finished lit frames: **#2 Cloisonné Enamel Seachart** and **#6 Vellum Shadow Theatre**.)
+- **Exhibit B Worked Examples Studied (only after Part 5 verdict):** Read `exhibit-b/docs/experiments/README.md`. Key transferable moves: one real hero object in a handmade world, weight from dual shadows aligned to one light source, ink/light the parts (never tint the whole frame), calm half-frame room for Phone Safe Zone captions, and a material-native turn where the next scene is already finished underneath.

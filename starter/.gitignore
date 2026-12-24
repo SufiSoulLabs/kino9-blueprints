@@ -5,3 +5,5 @@ vo/raw/
 *.mp4
 example/assets/
 example/vo/
+look_*/assets/
+look_*/vo/
