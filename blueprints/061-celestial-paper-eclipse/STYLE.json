@@ -44,11 +44,21 @@
     "cinemaCraftLawsCount": 16,
     "surfaceFusedType": true,
     "multiAngleFilmGrammar": true,
+    "phoneSafeZonePx": {
+      "xMin": 64,
+      "xMax": 888,
+      "yMin": 270,
+      "yMax": 1375,
+      "minFontPx": 19
+    },
+    "igReencodeSsimMin": 0.9,
+    "avoidRoomToneBed": true,
+    "phoneHighPassHz": 150,
     "jlCutLeadSeconds": -0.25,
     "foregroundFpsOnTwos": 15,
     "cameraFpsOnOnes": 30,
     "silenceVacuumMs": 260,
-    "loudnessTargetLufs": -15,
+    "loudnessTargetLufs": -16,
     "preflightBeatsRequired": 8,
     "criticGateDefault": "REVISE",
     "criticDimensions": [

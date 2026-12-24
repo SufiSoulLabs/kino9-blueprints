@@ -44,8 +44,10 @@ Turn magnitudes into physical craft geometry native to the world (real photograp
 - **Mid-reel climax transition:** Operate directly on pixel/alpha fields (anti-aliased 18-shard Voronoi ceramic shatter with molten-gold alpha rims, fractal burn front eating charred edges, seam rip peeling cloth, UV bleach wash) — **never** flat vector lines painted over moving rectangles.
 - **Finale mark:** Prefer a **clean physical imprint** (soft wooden block/seal shadow closing in and wet cobalt/gold ink or embossed clay settling into place without an awkward hovering clipart tool).
 
-## 11. Cinema FFmpeg Finishing Chain (Survives Mobile Re-Encode)
-Apply in post via FFmpeg (`libx264 -crf 20 -maxrate 5M -bufsize 10M -x264-params aq-mode=3 -pix_fmt yuv420p` BT.709, piped lossless RGB frames):
+## 11. Phone Safe Zone, Cinema Finishing & Instagram SSIM Gate (`tools/qc.py`)
+- **Phone Safe Zone (`1080×1920`, `30 fps`):** Keep ALL readable type & key evidence strictly inside **`x 64–888`, `y 270–1375`**, with zero readable text below **`19 px`** (clears Instagram top/bottom/right chrome).
+- **Ink the parts, not the whole frame** — never slap a tint filter over light sources and captions indiscriminately.
+- **FFmpeg Finishing (`libx264 -crf 20 -maxrate 5M -bufsize 10M -x264-params aq-mode=3 -pix_fmt yuv420p` BT.709):**
 ```text
 split[orig][tolut];[tolut]lut3d=file=grade.cube:interp=tetrahedral[lutted];
 [orig][lutted]blend=all_mode=normal:all_opacity=0.40,
@@ -58,25 +60,26 @@ vignette=angle=PI/6.5:dither=1,
 format=yuv420p,
 noise=c0s=6:c0f=t
 ```
+- **Instagram Compression Gate (`tools/qc.py`):** Re-encode at `3.2–3.5 Mbps` H.264 and enforce **worst-window `SSIM >= 0.90`** (fine grain/weave turns to mush first — soften or enlarge texture if SSIM dips).
 
-## 12. Organic Band-Pass Foley, `260 ms` Silence Vacuum & `0–4` Critic Gate
-- **Ban robotic sine/marimba synth beeps.** Use FFT band-pass noise impulses (`1–2 ms` attack, `8–16 ms` decay) or CC0 tabletop recordings convolved in one shared room IR, preceded by an **exact `260 ms` hard silence vacuum** right before the climax turn, mastered to `-15 ± 1 LUFS / <= -1.0 dBTP`.
-- **Critic Gate (Starts at `REVISE` — Must Earn `SHIP`):** Score the final encoded MP4 across **7 dimensions (`0–4`)**: `composition`, `light`, `type`, `texture`, `motion`, `props`, `sound`. Log the **worst defect + exact timestamp** and the **single fix that earns the next point**.
+## 12. Recorded CC0 Foley, No Room-Tone Static & `0–4` Critic Gate (`docs/critic_prompt.md`)
+- **Recorded sounds beat synthesized ones** (`assets/sfx/` CC0 library — keep licence files!). Use **1–3 chosen hits** per beat rather than a sound on every move. **Avoid room-tone beds** (they sound like static on phone speakers), high-pass everything above **`150 Hz`**, clear music/sound for **`260 ms`** right before the biggest turn, and master to **`-16 ± 1 LUFS` / `<= -1.0 dBTP`** (verified by `tools/qc.py`).
+- **Critic Gate (Starts at `REVISE` — Must Earn `SHIP`):** Score the final encoded MP4 + `tools/contact.py` sheet + `tools/qc.py` report across **7 dimensions (`0–4`)**: `composition`, `light`, `type`, `texture`, `motion`, `props`, `sound`. Read **every frame alone** so combined lines never flip meaning. Log the **worst defect + exact timestamp** and the **single fix that earns the next point**.
 
-## 13. Multi-Angle 35mm Film Grammar & Perspective Honesty (Zero Cutout Mashups)
-- **Never camp on one flat overhead angle for 20+ seconds**, and **never paste side-view cutouts onto a 90° top-down table** (your eye clocks perspective dishonesty in `0.2 s`).
-- Cut deliberately across varying `shot_size` (`ECU / CU / MS / WS`), `camera_angle` (`eye_level / angled_3q / overhead / low_angle`), and `focal_mm` (`24 / 35 / 50 / 85 mm`) — ban duplicate consecutive `(shot_size, camera_motion)` pairs and single `>= 4.5 s` sluggish push-ins.
+## 13. Multi-Angle 35mm Film Grammar, Perspective Honesty & Material Purpose
+- **Ask "What is the material FOR?"** Every visual medium must serve a narrative job (paper tears to expose hidden print; cloth seam rips to show lining; glaze fractures to reveal raw clay) — never decoration mistaken for an idea.
+- **Never camp on one flat overhead angle**, and **never paste side-view cutouts onto a 90° top-down table**. Vary `shot_size` (`ECU/CU/MS/WS`), `camera_angle` (`eye_level/angled_3q/overhead/low_angle`), and `focal_mm` (`24/35/50/85 mm`); ban duplicate consecutive pairs and `>= 4.5 s` sluggish push-ins.
 - **Observable Physics Prompting:** Ban hollow AI buzzwords (`cinematic`, `masterpiece`, `8k`, `hyperrealistic`, `epic`, `stunning`). Specify ONE primary light source + direction + what stays dark + real lens + real material craft.
 
 ## 14. Living Stills — In-Frame Life, 2.5D Multi-Plane Parallax & True-3D Boundaries
 - *"A still that is only zoomed reads as a slideshow."* Every shot needs **something genuinely alive inside the frame** (live water caustic refraction, swaying foreground foliage mask, drifting sunlit gobo, kinetic brush strokes, rising embers) plus restrained **2.5D multi-plane RGBA homography parallax** (`push/pull`, small truck `<= 10%`, optical DOF blur on foreground plane only — avoids rubbery monocular depth-map edge stretching).
 - **Hard 3D Boundary:** Never fake wide 3D orbits, 360° pans, or deep pull-backs from a flat 2D still — use real 3D geometry (Blender Cycles) or depth-guided I2V when the camera truly turns in 3D space.
 
-## 15. Physical Musical Soul, Broadcast Voice DSP & J/L-Cut Sync
-- Never leave a 30-second reel with an empty static drone. Pair organic Foley with **world-native physical acoustic music** (e.g. Karplus-Strong nylon guitar, bowed cello, upright felt piano matched to the world's culture) AND/OR a dry human/neural voiceover treated with the **broadcast voice strip** (`85 Hz` HPF + `+2.2 dB @ 3.2 kHz` phone-speaker clarity shelf + gentle optical RMS leveler).
-- Use **zero-ASR word-weighted timing** (`ffmpeg silencedetect` + weighted digit/syllable lengths) and **J/L-cut audio leads (`-0.25 s` before visual cuts)** so transitions breathe like cinema.
+## 15. Constant-Voice Testing, Broadcast Voice DSP & J/L-Cut Sync
+- **Look Testing Discipline:** When comparing aesthetics, hold **script, voice, music, and timings CONSTANT** (`same-moment stills -> 5-second moving tests of keepers -> 1 full champion piece`) so only the look is judged.
+- Pair recorded CC0 Foley with **world-native acoustic music** and/or real voiceover (`Qwen3-TTS 1.7B` Apache-2.0 / human recording) treated with the **broadcast voice strip** (`150 Hz` phone HPF / `85 Hz` rumble cut + `+2.2 dB @ 3.2 kHz` clarity shelf + gentle optical RMS leveler), **zero-ASR word-weighted timing** (`ffmpeg silencedetect`), and **J/L-cut audio leads (`-0.25 s`)**.
 
-## 16. Look-Test-First 8-Beat Preflight & Anti-Repetition Gate
-- **Never render 900 frames blind:** Always render an **8-beat Preflight Contact Sheet** with the exact FFmpeg finishing chain applied, inspect it side-by-side against the blueprint's pinned `keyframe.jpg` anchor (checking alignment, missing font glyphs, contrast, and framing), and fix defects before full encode.
-- Verify **zero cross-reel template repetition** (distinct shot/layout fingerprint per episode) and confirm every on-screen number matches the script.
+## 16. Look-Test-First Preflight, Commercial-Clean Licences & Anti-Repetition
+- **Cheap Checks First:** Render stills (`tools/contact.py`) side-by-side against `keyframe.jpg` → 5s moving look test → full render. Verify `tools/qc.py` exits `0` and watch the final MP4 on a real phone with sound.
+- **Strict Commercial-Clean Lock (`Apache-2.0 / MIT / OFL-1.1 / CC0`):** Ban `Depth-Anything-V2 Large`, `MMAudio`, `RMBG-2.0`, `p5.riso`, `onetake`, `DOVER`, AGPL/GPL code (`flim`, `spektrafilm`), and untracked music beds. Log verdicts in `docs/log.md` and rule changes in `docs/rules.yaml`.
 

@@ -1,0 +1,31 @@
+# Kino9 Style Blueprints — Rules Ledger (shape adapted from exhibit-b/docs/handbook.md)
+#
+# Every rule states WHAT it requires, WHY it exists, and WHO catches a breach:
+#   validator = src/validator.mjs (npm test)
+#   qc        = tools/qc.py on the final encoded MP4
+#   critic    = docs/critic_prompt.md (independent 0-4 scorecard, starts at REVISE)
+#   owner     = owner's eye on stills / 5s moving tests / real phone playback
+#
+# Retire rules (status: retired + date), never silently delete.
+
+taste_and_palette:
+  - {id: T1, rule: "Strictly non-monotone 60/30/10 palettes (OKLab hue spread >= 45 deg); shadows warm or colored (OKLab L >= 0.05), never pitch-black #000", why: "owner calibration + no-monotone rule", check: validator, where: TASTE_COMPASS.md}
+  - {id: T2, rule: "Every aesthetic material must have a narrative job ('what is the material FOR?'), never decoration mistaken for an idea", why: "handbook Part 1 & Part 7", check: critic, where: CINEMA_CRAFT_LAWS.md}
+  - {id: T3, rule: "Noir influences vibe, not mandatory dark-mode Act 2; default to physical/color revelation unless darkness is earned by the world", why: "owner exp3_no_dark ruling", check: critic, where: TASTE_COMPASS.md}
+  - {id: T4, rule: "Locked horizontal typography only: T1 Editorial Serif, T4 Bold Poster, T5 Paper Strip, secondary T2 Subtitle; never T3 Mono or T6 Sideways Spine", why: "Round 5A typography verdicts", check: validator, where: TASTE_COMPASS.md}
+  - {id: T5, rule: "Zero Graveyard traps (Archive Optics/globes, dirty grunge, dark-brown pub gloom, urban neon, lifestyle objects-on-tables, Etsy boho hills, shadow puppets, liquid light, scratched film, formless swirls, CSS border-radius slides, AI buzzwords)", why: "42-vote calibration + exhibit-b style_samples", check: validator, where: TASTE_COMPASS.md}
+
+phone_and_picture:
+  - {id: P1, rule: "Keep all readable type & key evidence inside Phone Safe Zone x 64-888, y 270-1375 (1080x1920); nothing readable under 19 px", why: "handbook Part 2 — Instagram UI overlay clearance", check: critic, where: CINEMA_CRAFT_LAWS.md}
+  - {id: P2, rule: "Frame 0 is finished, lit, and settled (never fade from black); one light and one sound land cleanly", why: "handbook Part 2 + Law 7", check: critic, where: CINEMA_CRAFT_LAWS.md}
+  - {id: P3, rule: "Multi-angle 35mm film grammar & perspective honesty: never paste side-view cutouts onto top-down surfaces, never camp on one angle, never draw flat solid-color tile boxes", why: "azulejo v2 6/10 diagnosis + v3 breakthrough", check: critic, where: CINEMA_CRAFT_LAWS.md}
+  - {id: P4, rule: "Ink the parts, not the whole frame; fuse typography physically into real surfaces (perspective warp + multiply preserving specular glare)", why: "handbook Part 5 + azulejo v3", check: critic, where: CINEMA_CRAFT_LAWS.md}
+  - {id: P5, rule: "Show the result, not the tool (wet print implies stamp; stitches imply needle; never hovering clipart tools)", why: "handbook Part 2 + Law 10", check: critic, where: CINEMA_CRAFT_LAWS.md}
+  - {id: P6, rule: "Read every frame alone — verify combined lines never say the opposite of the truth", why: "handbook Part 7", check: critic, where: docs/critic_prompt.md}
+  - {id: P7, rule: "Instagram 3.2-3.5 Mbps re-encode SSIM >= 0.90 on worst window (soften or enlarge fine grain/weave if SSIM dips)", why: "handbook Part 2 & Part 7", check: qc, where: tools/qc.py}
+
+sound_and_process:
+  - {id: A1, rule: "Recorded CC0 sounds (assets/sfx/) beat synthesized SFX; 1-3 chosen hits per beat; zero room-tone static beds; high-pass > 150 Hz for phone speakers", why: "handbook Part 2", check: critic, where: CINEMA_CRAFT_LAWS.md}
+  - {id: A2, rule: "Clear music/sound for 260 ms right before the climax turn; master to -16 +/- 1 LUFS and True Peak <= -1.0 dBTP", why: "handbook Part 2 + Law 12", check: qc, where: tools/qc.py}
+  - {id: W1, rule: "Find the look via same-moment stills -> 5-second moving tests of keepers -> 1 full champion piece with script/voice/timings held constant", why: "handbook Part 1", check: owner, where: docs/log.md}
+  - {id: W2, rule: "Commercial-clean licences only (Apache-2.0, MIT, OFL-1.1, CC0); ban Depth-Anything-V2 Large, MMAudio, RMBG-2.0, p5.riso, onetake, DOVER, AGPL/GPL code, and untracked music beds", why: "handbook Part 3 & Part 4", check: owner, where: CINEMA_CRAFT_LAWS.md}

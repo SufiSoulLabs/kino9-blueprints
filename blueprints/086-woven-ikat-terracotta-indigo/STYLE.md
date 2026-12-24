@@ -43,7 +43,8 @@
 - **Beats 6–9 (16.2–26.2 s) Act 2 Revelation:** Shift cleanly into the Act 2 turn polarity with a hand-stepped physical counter and living optical climax frame.
 - **Beat 10 (26.2–30.0 s) Clean Physical Close:** **Tightly stitched woven collector monogram finishing its last pull-through knot cleanly on raw linen** + crisp closing editorial line.
 
-## 6. Cinema Finishing Chain, Physical Score & Broadcast Audio
+## 6. Phone Safe Zone, Cinema Finishing & Recorded CC0 Audio
+- **Phone Safe Zone (`1080×1920`, `30 fps`):** Keep ALL readable text & key evidence inside **`x 64–888`, `y 270–1375`**, minimum **`19 px`** readable type.
 - **FFmpeg Post Chain (Piped Lossless RGB → `libx264 -crf 20 -maxrate 5M -bufsize 10M -x264-params aq-mode=3 -pix_fmt yuv420p` BT.709):**
 ```text
 split[orig][tolut];[tolut]lut3d=file=grade.cube:interp=tetrahedral[lutted];
@@ -57,22 +58,23 @@ vignette=angle=PI/6.5:dither=1,
 format=yuv420p,
 noise=c0s=6:c0f=t
 ```
-- **Physical Score, Broadcast Voice DSP & Organic Foley (Ban Synth Beeps):** Taut linen thread pull, soft wooden embroidery-hoop tap, crisp shears snip, flowing raw-silk brush. Pair organic FFT band-pass Foley (shared room IR) with **world-native physical acoustic music** (e.g. Karplus-Strong nylon guitar, bowed strings, felt piano) and/or dry narration treated with `85 Hz` HPF + `+2.2 dB @ 3.2 kHz` clarity shelf + gentle optical leveler. Use **J/L-cut audio leads (`-0.25 s`)**, an exact **`260 ms` hard silence vacuum** right before Beat 5, and master to `-15 ± 1 LUFS / <= -1.0 dBTP`.
+- **Recorded CC0 Foley, No Room-Tone Beds & Broadcast Audio:** Taut linen thread pull, soft wooden embroidery-hoop tap, crisp shears snip, flowing raw-silk brush. Prefer **recorded CC0 sounds (`assets/sfx/`)** over synthesized hits (1–3 chosen hits per beat); **never use room-tone static beds**; high-pass `> 150 Hz` for phone speakers; use **J/L-cut audio leads (`-0.25 s`)**, an exact **`260 ms` hard silence vacuum** right before Beat 5, and master to `-16 ± 1 LUFS / <= -1.0 dBTP`.
 
 ## 7. Image / Plate Generation Prompt (Observable Physics — Zero AI Buzzwords)
 ```text
 Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Authentic hand-dyed silk-and-cotton ikat textile displaying clean rhythmic diamond motifs in warm ivory, deep indigo, sunlit terracotta, and soft ochre under crisp daylight. Balanced warm directional window light revealing subtle hand-dyed feathered ikat thread alignment. Full-frame harmonious geometric textile surface animated by slow diagonal afternoon sunlight. Rich non-monotone 60/30/10 palette anchored in #DFD7C8 and #F4EEE2 with colored shadows #1C2F4C and jewel accents #C95A3A and #24558E. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.
 ```
 
-## 8. Taste Compass Guardrails, Preflight Gate & Independent `0–4` Critic
+## 8. Taste Compass Guardrails, QC Gate & Independent `0–4` Critic
 **DO:**
 - Maintain crisp, balanced, timeless ikat symmetry with warm sunlit rhythm
 - Anchor T5 cream paper-strip captions cleanly over the geometric fabric
 
 **NEVER DO:**
 - Never let pattern look blurry, faded, or muddy
-- Never paste side-view cutouts onto top-down surfaces, draw flat solid-color tile rectangles, overlay floating subtitle widgets, use hollow AI prompt buzzwords (`masterpiece`, `8k`, `hyperrealistic`), use bare crossfades, robotic synth beeps, monochrome palettes, muddy dark-brown gloom, urban neon/asphalt, lifestyle objects-on-tables, Etsy boho hills, shadow puppets, liquid light shows, scratched film, formless swirls, steampunk globes/pocketwatches, or floating HUD boxes.
+- Never place readable text outside Phone Safe Zone (`x 64–888, y 270–1375`), use room-tone static beds, paste side-view cutouts onto top-down surfaces, draw flat solid-color tile rectangles, overlay floating subtitle widgets, use hollow AI prompt buzzwords (`masterpiece`, `8k`, `hyperrealistic`), use bare crossfades, robotic synth beeps, monochrome palettes, muddy dark-brown gloom, urban neon/asphalt, lifestyle objects-on-tables, Etsy boho hills, shadow puppets, liquid light shows, scratched film, formless swirls, steampunk globes/pocketwatches, or floating HUD boxes.
 
-**Mandatory Look-Test-First Preflight & Independent Critic Gate (Starts at `REVISE`):**
-1. Render an **8-beat Preflight Contact Sheet** with the exact FFmpeg finishing chain applied and inspect it side-by-side against `keyframe.jpg` BEFORE encoding all 900 frames.
-2. Watch the final encoded MP4 end-to-end and score **7 dimensions (`0–4`)**: `composition`, `light`, `type`, `texture`, `motion`, `props`, `sound`. Log the **worst defect + exact timestamp** and the **single concrete fix that earns the next point**.
+**Mandatory Look-Test-First Preflight, `tools/qc.py` & Independent Critic Gate (Starts at `REVISE`):**
+1. Render an **8-beat Preflight Contact Sheet** (`tools/contact.py`) with the exact FFmpeg finishing chain applied and inspect it side-by-side against `keyframe.jpg` BEFORE encoding full video.
+2. Run `python3 tools/qc.py <reel.mp4>` — must pass `-16 ± 1 LUFS`, `True Peak <= -1.0 dBTP`, and **Instagram `3.5 Mbps` re-encode `SSIM >= 0.90`**.
+3. Watch the final encoded MP4 end-to-end (reading every frame alone so combined lines never flip meaning) and score **7 dimensions (`0–4`)** via `docs/critic_prompt.md`.

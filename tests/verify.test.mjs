@@ -88,13 +88,27 @@ test('generated 33^3 Adobe .cube LUT has exact 35,937 valid RGB triplets and lif
   assert.ok(first.every((v) => v >= 0.005 && v <= 1.0), `Unexpected black floor triplet: ${first}`);
 });
 
-test('CINEMA_CRAFT_LAWS.md exists and documents all 16 world-agnostic production laws', () => {
+test('CINEMA_CRAFT_LAWS.md, handbook Part 6 tools, CC0 SFX licenses, and docs/ ledgers exist cleanly', () => {
   const lawsPath = path.join(ROOT, 'CINEMA_CRAFT_LAWS.md');
   assert.equal(fs.existsSync(lawsPath), true, 'Missing CINEMA_CRAFT_LAWS.md');
   const lawsText = fs.readFileSync(lawsPath, 'utf8');
   for (let i = 1; i <= 16; i++) {
     assert.ok(lawsText.includes(`## ${i}. `), `CINEMA_CRAFT_LAWS.md missing Law ${i}`);
   }
+  for (const rel of [
+    'tools/contact.py',
+    'tools/qc.py',
+    'assets/sfx/LICENSES.md',
+    'assets/sfx/LICENSES-library.md',
+    'docs/rules.yaml',
+    'docs/critic_prompt.md',
+    'docs/log.md',
+  ]) {
+    assert.equal(fs.existsSync(path.join(ROOT, rel)), true, `Missing ${rel}`);
+  }
+  const sfxFiles = fs.readdirSync(path.join(ROOT, 'assets', 'sfx'));
+  assert.ok(sfxFiles.filter((f) => f.endsWith('.wav')).length >= 20, 'Expected CC0 WAV SFX library');
+  assert.equal(sfxFiles.some((f) => f.startsWith('whisper_')), false, 'Exhibit-B branded whispers must not be copied');
 });
 
 test('built blueprints/ folder contains all 100 upgraded STYLE.md, STYLE.json, grade.cube + 13 keyframe.jpg files', () => {
@@ -115,6 +129,9 @@ test('built blueprints/ folder contains all 100 upgraded STYLE.md, STYLE.json, g
     assert.equal(parsed.cinemaCraft?.cinemaCraftLawsCount, 16, `${t.id} expected 16 laws`);
     assert.equal(parsed.cinemaCraft?.surfaceFusedType, true, `${t.id} missing surfaceFusedType`);
     assert.equal(parsed.cinemaCraft?.multiAngleFilmGrammar, true, `${t.id} missing multiAngleFilmGrammar`);
+    assert.equal(parsed.cinemaCraft?.phoneSafeZonePx?.yMin, 270, `${t.id} missing phoneSafeZonePx`);
+    assert.equal(parsed.cinemaCraft?.igReencodeSsimMin, 0.90, `${t.id} missing igReencodeSsimMin`);
+    assert.equal(parsed.cinemaCraft?.loudnessTargetLufs, -16, `${t.id} expected -16 LUFS target`);
     assert.equal(parsed.cinemaCraft?.jlCutLeadSeconds, -0.25, `${t.id} missing J/L-cut lead`);
     assert.equal(parsed.cinemaCraft?.foregroundFpsOnTwos, 15, `${t.id} missing cinemaCraft twos fps`);
     assert.equal(parsed.cinemaCraft?.silenceVacuumMs, 260, `${t.id} missing 260ms silence vacuum`);
@@ -122,12 +139,13 @@ test('built blueprints/ folder contains all 100 upgraded STYLE.md, STYLE.json, g
     assert.ok(parsed.cinemaCraft?.pixelDestruction, `${t.id} missing family pixelDestruction`);
   }
 
-  // Verify on-disk rendered STYLE.md contains all 8 sections + key 16-law cinema craft clauses
+  // Verify on-disk rendered STYLE.md contains all 8 sections + key 16-law & handbook clauses
   const sampleDiskMd = fs.readFileSync(path.join(ROOT, 'blueprints', `${catalog[0].id}-${catalog[0].slug}`, 'STYLE.md'), 'utf8');
   assert.equal(sampleDiskMd, renderStyleMarkdown(catalog[0]), 'On-disk STYLE.md out of sync with generator.mjs — run npm run build');
   for (const token of [
     '## 1.', '## 2.', '## 3.', '## 4.', '## 5.', '## 6.', '## 7.', '## 8.',
     'Ambition Lock:', '16 rules', 'CINEMA_CRAFT_LAWS.md', 'cv2.warpPerspective()',
+    'x 64–888', 'y 270–1375', 'SSIM >= 0.90', '-16 ± 1 LUFS',
     'floor(t * 15) / 15', 'lut3d=file=grade.cube:interp=tetrahedral',
     '260 ms', '8-beat Preflight Contact Sheet', 'Starts at `REVISE`',
   ]) {
