@@ -15,3 +15,12 @@
 ## Things Usually Set Aside (Unless a Real Picture Proves Otherwise)
 - Impossible objects that break composition (floating chair vs. floating mountain) or details with accidental unpleasant implications (spilled wine).
 - Liquid lettering, digital dunes, wireframe Earth, melting reality, generic dream architecture, and indifferent nature-only beds with no focal mystery.
+
+## Also read: Exhibit B's taste atlas (owner's Drive, private, not committed)
+- Confident in both atlases: beautiful before it's explained · the one thing that matters gets its full due ("The matchstick still doesn't get its due.") · nothing without a reason ("Pretty but it should have the right situation.") · things that have lived (brass, leather, glass, wax, old paper; cute = "Not aesthetic.") · is it ours ("Isn't our thing.").
+- Composed but touched: imperfection is fine when the material causes it, never when it's faked or careless. No hand-drawn pen, nothing clinical, nothing that looks like slides.
+- Exhibit B's *look* stays off limits here. Only the principles carry over.
+
+## Cross-check with real pictures (Part 5)
+- Liked (2 Enamel, 6 Vellum) both hold **a whole landscape inside a small handmade object**. Rejected: 1 (object with no world), 5 (flat, no depth). Maybe: 3, 4 (rings, no place). Working guess: **a world inside the object**. It rests on four verdicts and hasn't been tested in motion.
+- Open: narration vs wordless, quick turn vs slow bloom, dark ground vs cream.
