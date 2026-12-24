@@ -61,6 +61,9 @@ test('validator actively rejects Graveyard traps, monotone palettes, dead #000 s
   const slideshowSlop = { ...base, pacingFocus: 'CSS border-radius slide cards with sine-wave beep cues' };
   assert.ok(validateTheme(slideshowSlop).some((e) => e.includes('slideshow_slop')));
 
+  const buzzwordSlop = { ...base, platePrompt: 'Hyperrealistic 8k masterpiece ceramic tile wall' };
+  assert.ok(validateTheme(buzzwordSlop).some((e) => e.includes('anti_slop_buzzwords')));
+
   const clonePair = validateCatalog([base, { ...base, id: '999', slug: 'secret-clone', name: 'Secret Clone' }]);
   assert.equal(clonePair.ok, false);
   assert.ok(clonePair.errors.some((e) => e.includes('Clone alert')));
@@ -85,12 +88,18 @@ test('generated 33^3 Adobe .cube LUT has exact 35,937 valid RGB triplets and lif
   assert.ok(first.every((v) => v >= 0.005 && v <= 1.0), `Unexpected black floor triplet: ${first}`);
 });
 
-test('CINEMA_CRAFT_LAWS.md exists and documents all 12 world-agnostic production laws', () => {
+test('CINEMA_CRAFT_LAWS.md documents all 16 laws and portable SKILL.md exists for Antigravity & Claude', () => {
   const lawsPath = path.join(ROOT, 'CINEMA_CRAFT_LAWS.md');
   assert.equal(fs.existsSync(lawsPath), true, 'Missing CINEMA_CRAFT_LAWS.md');
   const lawsText = fs.readFileSync(lawsPath, 'utf8');
-  for (let i = 1; i <= 12; i++) {
+  for (let i = 1; i <= 16; i++) {
     assert.ok(lawsText.includes(`## ${i}. `), `CINEMA_CRAFT_LAWS.md missing Law ${i}`);
+  }
+  for (const rel of ['SKILL.md', '.agents/skills/kino9-reel-blueprints/SKILL.md']) {
+    const p = path.join(ROOT, rel);
+    assert.equal(fs.existsSync(p), true, `Missing ${rel}`);
+    const txt = fs.readFileSync(p, 'utf8');
+    assert.ok(txt.startsWith('---\nname: kino9-reel-blueprints\n'), `${rel} missing valid YAML frontmatter`);
   }
 });
 
@@ -109,19 +118,24 @@ test('built blueprints/ folder contains all 100 upgraded STYLE.md, STYLE.json, g
     assert.ok(spread >= 45, `${t.id} hue spread ${spread} < 45`);
 
     const parsed = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    assert.equal(parsed.cinemaCraft?.cinemaCraftLawsCount, 16, `${t.id} expected 16 laws`);
+    assert.equal(parsed.cinemaCraft?.surfaceFusedType, true, `${t.id} missing surfaceFusedType`);
+    assert.equal(parsed.cinemaCraft?.multiAngleFilmGrammar, true, `${t.id} missing multiAngleFilmGrammar`);
+    assert.equal(parsed.cinemaCraft?.jlCutLeadSeconds, -0.25, `${t.id} missing J/L-cut lead`);
     assert.equal(parsed.cinemaCraft?.foregroundFpsOnTwos, 15, `${t.id} missing cinemaCraft twos fps`);
     assert.equal(parsed.cinemaCraft?.silenceVacuumMs, 260, `${t.id} missing 260ms silence vacuum`);
     assert.equal(parsed.cinemaCraft?.criticGateDefault, 'REVISE', `${t.id} missing REVISE critic default`);
     assert.ok(parsed.cinemaCraft?.pixelDestruction, `${t.id} missing family pixelDestruction`);
   }
 
-  // Verify on-disk rendered STYLE.md contains all 8 sections + key cinema craft clauses
+  // Verify on-disk rendered STYLE.md contains all 8 sections + key 16-law cinema craft clauses
   const sampleDiskMd = fs.readFileSync(path.join(ROOT, 'blueprints', `${catalog[0].id}-${catalog[0].slug}`, 'STYLE.md'), 'utf8');
   assert.equal(sampleDiskMd, renderStyleMarkdown(catalog[0]), 'On-disk STYLE.md out of sync with generator.mjs — run npm run build');
   for (const token of [
     '## 1.', '## 2.', '## 3.', '## 4.', '## 5.', '## 6.', '## 7.', '## 8.',
-    'Ambition Lock:', 'CINEMA_CRAFT_LAWS.md', 'floor(t * 15) / 15',
-    'lut3d=file=grade.cube:interp=tetrahedral', '260 ms', 'Starts at `REVISE`',
+    'Ambition Lock:', '16 rules', 'CINEMA_CRAFT_LAWS.md', 'cv2.warpPerspective()',
+    'floor(t * 15) / 15', 'lut3d=file=grade.cube:interp=tetrahedral',
+    '260 ms', '8-beat Preflight Contact Sheet', 'Starts at `REVISE`',
   ]) {
     assert.ok(sampleDiskMd.includes(token), `STYLE.md missing required craft token: ${token}`);
   }

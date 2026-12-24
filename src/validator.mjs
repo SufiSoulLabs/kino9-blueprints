@@ -29,6 +29,7 @@ export const BANNED_TEXT_PATTERNS = [
   { name: 'etsy_cliche', re: /\b(boho mountain sun|needle-felt hill|swirling marbled wallpaper|hovering forest lantern)\b/i },
   { name: 'rejected_style_samples', re: /\b(shadow puppet|liquid light show|scratched 16mm film|scratched film overlay)\b/i },
   { name: 'slideshow_slop', re: /\b(css border-radius slide|sine-wave beep|marimba synth beep)\b/i },
+  { name: 'anti_slop_buzzwords', re: /\b(masterpiece|8k|hyperrealistic|ultra[- ]?detailed|photorealistic masterpiece|epic cinematic)\b/i },
 ];
 
 export const VALID_FAMILIES = new Set([

@@ -1,6 +1,6 @@
 # STYLE BLUEPRINT · 069 · Celadon & Coral Wet-Edge Wash
 **Format:** `9:16` (`1080×1920`) Faceless Explainer Reel · **Family:** `ink-wash-gold-washi` · **Typography:** `T1`
-> **Ambition Lock:** This file sets the visual world, *never* the ambition ceiling. Apply all 12 rules in `CINEMA_CRAFT_LAWS.md` (float-32 shared lamp, 15fps twos Z-drop physics, zero CSS-box PowerPoints, organic Foley, `0–4` Critic Gate).
+> **Ambition Lock:** This file sets the visual world, *never* the ambition ceiling. Apply all **16 rules** in `CINEMA_CRAFT_LAWS.md` (multi-angle 35mm film grammar, surface-fused 3D perspective typography, living in-frame motion, float-32 shared lamp, 15fps twos Z-drops, physical acoustic score + organic Foley, Look-Test-First preflight, `0–4` Critic Gate).
 
 ---
 
@@ -17,60 +17,62 @@
 - **Luminous Highlight (30%):** `#F7F4EC`
 - **Jewel Accent 1 (7%):** `#3A8C7A`
 - **Jewel Accent 2 (3%):** `#E07258`
-- **Color File:** Apply `grade.cube` (`33×33×33` Adobe 3D LUT) via FFmpeg `lut3d=file=grade.cube:interp=tetrahedral` (or DaVinci Resolve / Premiere / CapCut).
+- **Color File:** Apply `grade.cube` (`33×33×33` Adobe 3D LUT) via FFmpeg `lut3d=file=grade.cube:interp=tetrahedral` blended cleanly at `0.35–0.45` opacity (or DaVinci Resolve / Premiere / CapCut).
 
-## 3. Shared Studio Lamp, Camera Grammar & 15 fps Z-Drop Physics
+## 3. Multi-Angle 35mm Camera Grammar, Shared Lamp & Living Motion
 - **Light Behavior:** Bright airy daylight highlighting clean cold-press watercolor valleys and luminous pigment transparency
-- **Shared Studio Lamp Field (Zero Pasted Layers):** Composite all plates and craft objects in linear/float color, then multiply the entire scene by **one shared directional studio lamp field** (warm key center → colored ambient shadow falloff toward `#1E3D4B`). Give every cutout **two-layer colored shadows** (tight contact shadow + soft cast shadow in tinted shadow color, never `#000`) plus AO pools where objects touch surfaces.
-- **Two-Clock Motion Separation:** Step foreground craft objects, drops, and ink marks **on twos (`15 fps`: `floor(t * 15) / 15`)** while camera moves, light sweeps, and captions glide smoothly **on ones (`30 fps`)**.
-- **Height-Coupled Z-Drop (`h: 1 → 0`):** Objects land *from nearer the lens* (`scale = 1 + 0.26h`, `tilt = 5°h`, `shadow_offset = (8+42h, 12+66h)`, `blur = 8+28h`, `alpha = 0.45-0.22h`) with a crisp `0.055` settle on contact; spend **at most 1 spring** per reel.
-- **Insert Grammar & Persistent Stage:** Crop evidence sheets off-frame on 1–2 sides (`2–7°` natural angle), or establish wide (`0.5 s`) → hard-cut to a **3× insert crop** of the single line that matters (`>= 64 px` cap height). Use locked-off multi-focal-length cuts on **one persistent physical desk**, carrying an anchor object across cuts within `2%` position (`object_carry`). **Zero `display: none` slide clears** and **zero bare crossfades**.
+- **Multi-Angle 35mm Film Grammar (Zero Perspective Dishonesty):** Cut across distinct `shot_size` (`ECU / CU / MS / WS`), `camera_angle` (`eye_level / angled_3q / overhead / low_angle`), and `focal_mm` (`24 / 35 / 50 / 85 mm`). Never camp on one flat overhead angle for 20+ seconds, never paste side-view cutouts onto a 90° top-down table, and ban duplicate consecutive `(shot_size, camera_motion)` pairs or `>= 4.5 s` sluggish push-ins.
+- **Living Stills & 2.5D/3D Boundary:** Every shot must have **something alive inside the frame** (live water caustics, swaying foreground foliage, drifting light gobos, kinetic brush strokes). Use restrained 2.5D multi-plane RGBA parallax (`<= 10%` truck/pan, optical DOF on foreground only); use real 3D geometry (Blender Cycles) or depth-guided I2V for true wide orbits or pull-backs.
+- **Shared Studio Lamp Field (Zero Pasted Layers):** Multiply the entire linear/float scene by **one shared directional lamp field** (warm key center → colored shadow falloff toward `#1E3D4B`), with two-layer colored shadows (tight contact + soft cast, never `#000`).
+- **Two-Clock Physics:** Step foreground craft drops & brush reveals **on twos (`15 fps`: `floor(t * 15) / 15`)** with height-coupled Z-drop (`scale = 1 + 0.26h`, `tilt = 5°h`, `shadow_offset = (8+42h, 12+66h)`, `blur = 8+28h`, `alpha = 0.45-0.22h`, `0.055` settle; max 1 spring/reel) while camera, light, and water glide **on ones (`30 fps`)**.
 
-## 4. Locked Typography (T1 · Editorial Magazine Serif) & Voice-Synced Captions
+## 4. Locked Typography (T1 · Editorial Magazine Serif) & Surface-Fused Integration
 - **Font Pairing:** Playfair Display / Cormorant Garamond / Bitstream Charter (Roman + italic contrast) + tracked uppercase sans sub-line
 - **Placement:** Upper or side clean breathing margin, left-aligned, thin 48px horizontal hairline separating headline and 3–5 word sub-line
 - **Mood:** Monocle / Kinfolk / New Yorker quiet literary authority
-- **Type That Lands + Stepped Counters:** Ban opacity-only text fades. Words land via short transform offset (`16–24 px`) + fast clear (`4–6 frames`) with uneven timing (longest beat right before the punch word); surviving words stay locked in place. Step numeric counters through `15–23` discrete hand-stepped values with shrinking increments.
-- **Voice-Synced Active-Word Captions:** Crisp horizontal serif with a single punch word highlighted in `#3A8C7A` / `#E07258` synced to word timestamps (max 1 highlight per 3–4 word chunk). Never use typewriter mono (`T3`), sideways vertical spine text (`T6`), frosted boxes, or corner HUD kickers.
+- **Surface-Fused Typography (Zero Floating Subtitle Widgets):** Prefer **real photographed blank craft surfaces** (blank glazed tiles, sunlit limestone arches, open vellum pages) and fuse ink physically INTO them via `cv2.warpPerspective()` + `multiply` blend with underlying specular glare preserved (`lum > 0.80`) so shadows and ceramic/paper sheen shine *through* the typography.
+- **Type That Lands + Stepped Counters:** Ban opacity-only text fades. Words land via short transform offset (`16–24 px`) + fast clear (`4–6 frames`) with uneven timing (longest beat right before the punch word). Step numeric counters through `15–23` discrete non-linear values. Never use typewriter mono (`T3`), sideways spine text (`T6`), frosted boxes, or corner HUD kickers.
 
 ## 5. 30-Second High-Velocity Explainer Choreography (7 Craft Engines)
-- **Core Visual Rhythm:** Gentle translucent color overlap shift every 3s, crisp paper fiber light, refined serif headlines — fresh physical storytelling event every **1.5–2.5 s** along **one directional current** (zero dead holds `> 1.2 s` outside the `260 ms` pre-turn silence vacuum).
-- **Procedural Zero-CSS-Box Craft:** Organic capillary ink feathering along mulberry fibers, jagged torn gold-leaf flakes with directional metallic sheen
+- **Core Visual Rhythm:** Gentle translucent color overlap shift every 3s, crisp paper fiber light, refined serif headlines — fresh physical event every **1.5–2.5 s** along **one directional current** (zero dead holds `> 1.2 s` outside the `260 ms` pre-turn silence vacuum).
+- **Procedural & Photographed Materiality:** Organic capillary ink feathering along mulberry fibers, jagged torn gold-leaf flakes with directional metallic sheen
 - **Physical Evidence / Number Device:** Individual brush-stroke tally marks or separate hand-torn gold-leaf squares landing on open washi breathing space
-- **Beat 1 (0–3 s) Settled Hook:** **Frame 0 is a finished scroll-stopping composition** (never fade from blank) on the primary surface + hero anchor; establish lamp direction immediately.
-- **Beats 2–4 (3–12 s) Kinetic Evidence Build:** Drop/slide cropped evidence objects onto the persistent stage on twos (15 fps Z-drops + 3× insert cut + stepped physical counter).
-- **Beat 5 (12–15 s) Real Pixel-Level Climax Turn:** **Translucent coral-and-celadon watercolor tide blooming cleanly into Act 2 framing** — executed directly on pixel/alpha fields via **Capillary wet-ink diffusion front expanding through paper fiber noise mask into the next plate**, preceded by a **`260 ms` hard silence vacuum**.
-- **Beats 6–9 (15–27 s) Act 2 Revelation:** Carry the hero anchor across the seam (`<= 2%` drift) into the Act 2 turn polarity while keeping palette, grain, and lamp continuity intact.
-- **Beat 10 (27–30 s) Clean Physical Close:** **Carved stone hanko shadow pressing down to leave a crisp vermilion/gold wet-ink imprint on raw washi** + crisp closing line.
+- **Beat 1 (0–3.5 s) Settled Architectural Hook:** **Frame 0 is already settled** (never fade from blank) on a multi-depth 35mm establishing shot with surface-fused title and foreground bokeh.
+- **Beats 2–4 (3.5–12.2 s) Angled Craft + Macro Insert:** Cut to an angled 3D macro workbench (perspective-mapped ink reveal) → photographed evidence grid → hard-cut **2–3× locked-off macro insert** of the single crucial line/number (`>= 64 px` cap height).
+- **Beat 5 (12.2–16.2 s) Real Pixel-Level Climax Turn:** **Translucent coral-and-celadon watercolor tide blooming cleanly into Act 2 framing** — preceded by an exact **`260 ms` hard silence vacuum**, executed directly on pixel/alpha fields via **Capillary wet-ink diffusion front expanding through paper fiber noise mask into the next plate**.
+- **Beats 6–9 (16.2–26.2 s) Act 2 Revelation:** Shift cleanly into the Act 2 turn polarity with a hand-stepped physical counter and living optical climax frame.
+- **Beat 10 (26.2–30.0 s) Clean Physical Close:** **Carved stone hanko shadow pressing down to leave a crisp vermilion/gold wet-ink imprint on raw washi** + crisp closing editorial line.
 
-## 6. Cinema Finishing Chain & Organic Foley Spec
-- **FFmpeg Post Chain (Lossless PNG Capture → `libx264 -crf 17 -x264-params aq-mode=3 -pix_fmt yuv420p` BT.709):**
+## 6. Cinema Finishing Chain, Physical Score & Broadcast Audio
+- **FFmpeg Post Chain (Piped Lossless RGB → `libx264 -crf 20 -maxrate 5M -bufsize 10M -x264-params aq-mode=3 -pix_fmt yuv420p` BT.709):**
 ```text
-lut3d=file=grade.cube:interp=tetrahedral,
+split[orig][tolut];[tolut]lut3d=file=grade.cube:interp=tetrahedral[lutted];
+[orig][lutted]blend=all_mode=normal:all_opacity=0.40,
 split[gx][gy];
-[gy]format=gbrp,curves=all='0/0 0.72/0 1/1',gblur=sigma=26,colorchannelmixer=rr=1:gg=0.78:bb=0.5[gh];
+[gy]format=gbrp,curves=all='0/0 0.74/0 1/1',gblur=sigma=24,colorchannelmixer=rr=1:gg=0.80:bb=0.52[gh];
 [gx]format=gbrp[gr];
-[gr][gh]blend=all_mode=screen:all_opacity=0.18,
-curves=master='0/0.015 0.25/0.235 0.75/0.775 1/0.985',
-vignette=angle=PI/5:dither=1,
+[gr][gh]blend=all_mode=screen:all_opacity=0.14,
+curves=master='0/0.014 0.25/0.248 0.75/0.785 1/0.986',
+vignette=angle=PI/6.5:dither=1,
 format=yuv420p,
-noise=c0s=7:c0f=t
+noise=c0s=6:c0f=t
 ```
-- **Organic Audio & Foley (Ban Synth Beeps):** Soft bamboo-brush stroke on mulberry paper, crisp washi sheet settle, tiny stone-seal press thud. Synthesize via FFT band-pass filtered noise impulses (`1–2 ms` attack, `8–16 ms` decay) or CC0 tabletop recordings high-passed ~200 Hz in one shared room reverb. Pair with real dry narration, a **`260 ms` hard silence vacuum** right before Beat 5, and master to `-15 ± 1 LUFS / <= -1.0 dBTP`.
+- **Physical Score, Broadcast Voice DSP & Organic Foley (Ban Synth Beeps):** Soft bamboo-brush stroke on mulberry paper, crisp washi sheet settle, tiny stone-seal press thud. Pair organic FFT band-pass Foley (shared room IR) with **world-native physical acoustic music** (e.g. Karplus-Strong nylon guitar, bowed strings, felt piano) and/or dry narration treated with `85 Hz` HPF + `+2.2 dB @ 3.2 kHz` clarity shelf + gentle optical leveler. Use **J/L-cut audio leads (`-0.25 s`)**, an exact **`260 ms` hard silence vacuum** right before Beat 5, and master to `-15 ± 1 LUFS / <= -1.0 dBTP`.
 
-## 7. Image / Plate Generation Prompt (Copy-Paste Ready)
+## 7. Image / Plate Generation Prompt (Observable Physics — Zero AI Buzzwords)
 ```text
 Faceless 9:16 vertical editorial design canvas, no people, no text, no letters, no logos. Crisp handmade archival rag paper hosting delicate overlapping translucent washes of luminous celadon green, warm coral-apricot, and soft Prussian-blue outlines. Bright airy daylight highlighting clean cold-press watercolor valleys and luminous pigment transparency. Balanced poetic fine-art layout with calm upper diagonal cream expanse and crisp lower botanical-abstract wash. Rich non-monotone 60/30/10 palette anchored in #E2DFD6 and #F7F4EC with colored shadows #1E3D4B and jewel accents #3A8C7A and #E07258. Spotless museum-grade tactile craft, zero grunge, zero pitch-black void, zero cluttered props.
 ```
 
-## 8. Taste Compass Guardrails & Independent `0–4` Critic Gate
+## 8. Taste Compass Guardrails, Preflight Gate & Independent `0–4` Critic
 **DO:**
 - Keep every wash transparent enough that the luminous cream rag glows straight through
 - Maintain clear negative space so typography breathes effortlessly
 
 **NEVER DO:**
 - Never overwork layers into dull brownish mud
-- Never use raw CSS `border-radius` slide cards, bare crossfades, disconnected unlit cutouts, robotic sine-wave synth beeps, monochrome palettes, muddy dark-brown gloom, urban neon/asphalt, lifestyle objects-on-tables, Etsy boho hills, shadow puppets, liquid light shows, scratched film, formless swirls, steampunk globes/pocketwatches, or floating HUD boxes.
+- Never paste side-view cutouts onto top-down surfaces, draw flat solid-color tile rectangles, overlay floating subtitle widgets, use hollow AI prompt buzzwords (`masterpiece`, `8k`, `hyperrealistic`), use bare crossfades, robotic synth beeps, monochrome palettes, muddy dark-brown gloom, urban neon/asphalt, lifestyle objects-on-tables, Etsy boho hills, shadow puppets, liquid light shows, scratched film, formless swirls, steampunk globes/pocketwatches, or floating HUD boxes.
 
-**Independent Critic Gate (Fresh Context — Starts at `REVISE`, Must Earn `SHIP`):**
-Score the final encoded MP4 across **7 dimensions (`0–4`)**: `composition`, `light`, `type`, `texture`, `motion`, `props`, `sound`. Log the **worst defect + exact timestamp** and the **single concrete fix that earns the next point**.
+**Mandatory Look-Test-First Preflight & Independent Critic Gate (Starts at `REVISE`):**
+1. Render an **8-beat Preflight Contact Sheet** with the exact FFmpeg finishing chain applied and inspect it side-by-side against `keyframe.jpg` BEFORE encoding all 900 frames.
+2. Watch the final encoded MP4 end-to-end and score **7 dimensions (`0–4`)**: `composition`, `light`, `type`, `texture`, `motion`, `props`, `sound`. Log the **worst defect + exact timestamp** and the **single concrete fix that earns the next point**.
