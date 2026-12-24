@@ -24,5 +24,6 @@ python3 look_vellum/assets.py && python3 kit.py time look_vellum && python3 kit.
 ```
 
 - **Unit tests:** `npm test` (repo root — 7/7 passing).
+- **Taste starting guess:** Read `docs/taste_guess.md` (distilled from owner's `Creative-Taste-Atlas.pdf` — treat as a starting guess only; the owner's reaction to a real picture always wins).
 - **Voice studio:** Modal app `exhibit-b`, class `Voice.speak.remote(list_of_lines, speaker="Ryan", instruct=..., seed=...)` (uses `$MODAL_TOKEN_ID` / `$MODAL_TOKEN_SECRET` from env; auto-scales down in 60s).
 - **Hard constraint:** Keep **repo-only** — do NOT create `SKILL.md` or save a global Agent Skill until the owner confirms our craft hits `10/10`.
